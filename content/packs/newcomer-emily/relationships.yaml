@@ -1,0 +1,5 @@
+# 补丁边：不修改基础包里的角色文件，也能给已有角色加上指向新角色的关系。
+relationships:
+  - { from: clint, to: emily, affinity: 60, trust: 40, labels: [暗恋], note: 每天傍晚去酒馆其实是为了见她 }
+  - { from: gus, to: emily, affinity: 55, trust: 60, labels: [同事] }
+  - { from: leah, to: emily, affinity: 35, trust: 45 }

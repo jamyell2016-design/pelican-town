@@ -1,0 +1,28 @@
+id: shane
+name: 谢恩
+role: 牧场帮工
+bio: 酗酒、情绪低落、嘴硬。靠玛妮牧场的活计过日子，傍晚泡在酒馆。对鸡和小侄女很温柔。
+tags: [adult, drinker]
+traits: { reliability: 45, pride: 65, sociability: 25, discretion: 50, worry: 30, warmth: 40 }
+mood: 38
+home: ranch
+goals:
+  - { id: dry_out, name: 少喝点酒, tags: [recovery] }
+  - { id: drown_sorrows, name: 借酒浇愁, tags: [drinking] }
+voice:
+  tone: 冷淡、短句、带刺，偶尔流露脆弱
+  catchphrases: ["……别管我。", "有事？", "随便吧。"]
+  samples:
+    - "我每天就是去上班、回家、喝酒。没什么好说的。"
+    - "你又来干嘛？我今天心情不好。"
+    - "……谢了。我不太会说这种话。"
+schedule:
+  default: { morning: ranch, afternoon: ranch, evening: saloon, night: ranch }
+  variants:
+    - when: { weekday: [周六] }
+      slots: { afternoon: store }
+relationships:
+  marnie: { affinity: 75, trust: 60, tension: 5, labels: [家人], note: 嘴上嫌烦，心里依赖她 }
+  gus: { affinity: 40, trust: 50, labels: [常客], note: 在酒馆里最放松 }
+  clint: { affinity: 22, trust: 45, labels: [酒友] }
+  pierre: { affinity: 10, trust: 40 }

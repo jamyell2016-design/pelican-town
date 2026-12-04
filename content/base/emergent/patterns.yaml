@@ -1,0 +1,143 @@
+# 涌现晋升模板：自发事件热度过阈值、且主导事件的标签命中 matchTags 时，用这里的骨架生成新剧情弧。
+# 角色 a = 事件发起者，b = 对象；可以再声明额外角色槽（按 cast 条件选角）。
+# 模板文本里的 {incident} 是触发事件的原文；如启用了 LLM，标题和节拍描述会被润色。
+patterns:
+  - id: grudge
+    matchTags: [conflict]
+    arc:
+      title: "{a}与{b}的心结"
+      kind: arc
+      tags: [conflict, emergent]
+      beats:
+        - id: brooding
+          title: 耿耿于怀
+          participants: [$a]
+          location: $a
+          gapDays: [0, 1]
+          tension: 2
+          mustHappen: "{a}还在想着那件事：{incident}"
+          text: ["{a}一整天都在{loc}心不在焉，那件事怎么也放不下。"]
+        - id: confront
+          title: 再次碰面
+          participants: [$a, $b]
+          location: $b
+          gapDays: [1, 3]
+          tension: 4
+          mustHappen: "{a}去找{b}，想把那件事说清楚"
+          text: ["{a}在{loc}找到{b}，两人都想起了前几天的事。"]
+          choice:
+            chooser: $b
+            options:
+              - id: make_up
+                label: 先低头
+                utility: { base: 0.6, terms: [{ trait: warmth, w: 0.012 }, { rel: affinity, to: $a, w: 0.01 }] }
+                text: ["「那天是我不对。」"]
+                effects:
+                  - rel: { from: $a, to: $b, tension: -15, affinity: 5, mutual: true }
+              - id: hold
+                label: 不肯让步
+                utility: { base: 0.6, terms: [{ trait: pride, w: 0.012, center: 50 }, { rel: tension, to: $a, w: 0.015 }] }
+                text: ["「我没什么好道歉的。」"]
+                effects:
+                  - rel: { from: $a, to: $b, tension: 8, mutual: true }
+      endings:
+        - id: patched
+          title: 心结解开了
+          when: { arcChose: { beat: confront, choice: make_up } }
+          text: ["{a}和{b}之间那点别扭，总算过去了。"]
+        - id: grudge
+          title: 结下了梁子
+          text: ["从那以后，{a}和{b}在镇上碰见都绕着走。"]
+          effects:
+            - label: { from: $a, to: $b, add: 心结, mutual: true }
+
+  - id: bond
+    matchTags: [warm]
+    arc:
+      title: "{a}和{b}越走越近"
+      kind: arc
+      tags: [friendship, emergent]
+      beats:
+        - id: again
+          title: 又碰上了
+          participants: [$a, $b]
+          location: $a
+          gapDays: [1, 2]
+          tension: 1
+          mustHappen: "{a}和{b}又一次聊到了一起，想起了前几天的事：{incident}"
+          text: ["{a}和{b}在{loc}又碰上了，这次两人聊得比上回更久。"]
+          choice:
+            chooser: $b
+            options:
+              - id: open_up
+                label: 说起自己的事
+                utility: { base: 0.6, terms: [{ rel: trust, to: $a, w: 0.015 }, { trait: sociability, w: 0.008 }] }
+                text: ["「其实我一直想找人说说……」"]
+                effects:
+                  - rel: { from: $a, to: $b, trust: 6, affinity: 5, mutual: true }
+              - id: keep_distance
+                label: 客客气气
+                utility: { base: 0.5, terms: [{ trait: discretion, w: 0.01, center: 50 }] }
+                text: ["「嗯，改天再聊吧。」"]
+        - id: favor
+          title: 一点心意
+          participants: [$a, $b]
+          location: $b
+          gapDays: [1, 3]
+          tension: 2
+          mustHappen: "{a}给{b}带了一点小东西"
+          text: ["{a}特意去{loc}给{b}送了点小东西。"]
+          effects:
+            - rel: { from: $b, to: $a, affinity: 4 }
+      endings:
+        - id: friends
+          title: 成了朋友
+          when: { arcChose: { beat: again, choice: open_up } }
+          text: ["镇上的人开始常看见{a}和{b}走在一起。"]
+          effects:
+            - label: { from: $a, to: $b, add: 朋友, mutual: true }
+        - id: acquaintances
+          title: 点头之交
+          text: ["{a}和{b}还是客客气气的，但见面时会多聊两句。"]
+
+  - id: rumor_storm
+    matchTags: [rumor]
+    arc:
+      title: "{a}说漏的话"
+      kind: arc
+      tags: [rumor, emergent]
+      beats:
+        - id: spreading
+          title: 话传开了
+          participants: [$a, $b]
+          location: $a
+          gapDays: [1, 2]
+          tension: 3
+          mustHappen: "{a}发现自己跟{b}说的话已经传开了：{incident}"
+          text: ["{a}在{loc}听见别人在议论自己跟{b}说过的事，脸一下子白了。"]
+          choice:
+            chooser: $a
+            options:
+              - id: own_it
+                label: 主动去澄清
+                utility: { base: 0.5, terms: [{ trait: reliability, w: 0.012, center: 50 }] }
+                text: ["「是我嘴快了，我去跟人家说清楚。」"]
+                effects:
+                  - arcVar: { key: owned, add: 1 }
+                  - rel: { from: $b, to: $a, trust: 4 }
+              - id: blame
+                label: 怪{b}到处乱说
+                utility: { base: 0.5, terms: [{ trait: pride, w: 0.012, center: 50 }] }
+                text: ["「肯定是{b}说出去的！」"]
+                effects:
+                  - rel: { from: $a, to: $b, tension: 10, mutual: true }
+      endings:
+        - id: owned
+          title: 认了错
+          when: { arcVar: { key: owned, gte: 1 } }
+          text: ["{a}挨家挨户解释了一遍，这阵风声总算平息了。"]
+          effects:
+            - trait: { who: $a, name: discretion, delta: 10 }
+        - id: blame
+          title: 互相埋怨
+          text: ["{a}和{b}为这件事互相埋怨，谁也不理谁。"]

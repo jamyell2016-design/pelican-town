@@ -1,0 +1,37 @@
+storylets:
+  - id: rainy_confession
+    title: 雨天的倾诉
+    tags: [weather, warm]
+    cooldownDays: 7
+    roles:
+      a: { cast: { mood: { who: $self, lte: 50 } } }
+      b: { cast: { rel: { from: $a, to: $self, dim: trust, gte: 50 } } }
+    trigger: { weather: rain }
+    beats:
+      - id: shelter
+        title: 屋檐下
+        participants: [$a, $b]
+        location: saloon
+        slots: [afternoon, evening]
+        tension: 2
+        importance: 6
+        mustHappen: "下雨天，{a}和{b}在{loc}里躲雨，聊起了心事"
+        text: ["雨下个不停，{a}和{b}在{loc}的窗边坐了很久。"]
+        choice:
+          chooser: $a
+          options:
+            - id: open_up
+              label: 说出心里的烦恼
+              utility: { base: 0.6, terms: [{ rel: trust, to: $b, w: 0.015 }] }
+              text: ["「其实……我最近一直睡不好。」"]
+              effects:
+                - rel: { from: $a, to: $b, trust: 6, affinity: 4, mutual: true }
+                - mood: { who: $a, delta: 8 }
+            - id: small_talk
+              label: 只聊聊天气
+              utility: { base: 0.6, terms: [{ trait: discretion, w: 0.01, center: 50 }] }
+              text: ["「这雨……明天该停了吧。」"]
+    endings:
+      - id: done
+        title: 雨停了
+        text: ["雨停的时候，{a}觉得心里轻了一点。"]

@@ -1,0 +1,86 @@
+id: exhibit
+title: 小屋里的作品
+tags: [art, courage]
+priority: 1.2
+cooldownDays: 28
+roles:
+  artist: { cast: { tag: { who: $self, has: artist } } }
+  friend: { cast: { rel: { from: $self, to: $artist, dim: affinity, gte: 30 } } }
+  patron: { cast: { goal: { who: $self, has: community } } }
+beats:
+  - id: hesitation
+    title: 犹豫
+    participants: [$friend, $artist]
+    location: home:$artist
+    slots: [afternoon, evening]
+    gapDays: [0, 1]
+    tension: 2
+    mustHappen: "{friend}劝{artist}把作品拿出来给大家看"
+    text: ["{friend}来{loc}做客，看着满屋子的木雕，忍不住劝{artist}办个小展。"]
+    choice:
+      chooser: $artist
+      options:
+        - id: agree
+          label: 鼓起勇气答应
+          utility: { base: 0.6, terms: [{ rel: trust, to: $friend, w: 0.015 }, { mood: true, w: 0.01 }, { goal: courage, add: 0.4 }] }
+          text: ["「……好吧，就在广场上，摆一个下午。」"]
+        - id: not_ready
+          label: 还没准备好
+          utility: { base: 0.6, terms: [{ trait: worry, w: 0.012, center: 40 }, { trait: pride, w: 0.008, center: 50 }] }
+          text: ["「再等等，它们还不够好。」"]
+  - id: preparing
+    title: 熬夜
+    participants: [$artist]
+    location: home:$artist
+    slots: [night]
+    gapDays: [1, 2]
+    tension: 1
+    skipUnless: { arcChose: { beat: hesitation, choice: agree } }
+    mustHappen: "{artist}熬夜挑出要展出的木雕"
+    text: ["{loc}的灯亮到很晚，{artist}把木雕一件件擦干净，又放回去，又拿出来。"]
+  - id: show
+    title: 广场上的小展
+    participants: [$artist, $patron, $friend]
+    location: square
+    slots: [afternoon]
+    gapDays: [1, 2]
+    tension: 4
+    skipUnless: { arcChose: { beat: hesitation, choice: agree } }
+    mustHappen: "{artist}在{loc}摆出了自己的作品，{patron}也来了"
+    text: ["{loc}的长椅边摆了一排木雕。{friend}一早就来帮忙，{patron}背着手一件件看过去。"]
+    choice:
+      chooser: $patron
+      options:
+        - id: praise
+          label: 当众称赞并买下一件
+          utility: { base: 0.8, terms: [{ rel: affinity, to: $artist, w: 0.015 }, { goal: community, add: 0.4 }] }
+          text: ["「这件我要了！鹈鹕镇就需要这样的东西。」"]
+          effects:
+            - rel: { from: $artist, to: $patron, affinity: 8, trust: 5 }
+            - mood: { who: $artist, delta: 15 }
+        - id: polite
+          label: 客气地点点头
+          utility: { base: 0.6, terms: [{ trait: pride, w: 0.008, center: 50 }] }
+          text: ["「嗯，不错，不错。」"]
+          effects:
+            - mood: { who: $artist, delta: -4 }
+endings:
+  - id: success
+    title: 一炮而红
+    when: { arcChose: { beat: show, choice: praise } }
+    text: ["那个下午之后，镇上不少人去{artist}的小屋订木雕。{artist}第一次觉得自己属于这里。"]
+    effects:
+      - tag: { who: $artist, add: exhibited }
+      - rel: { from: $artist, to: $friend, affinity: 6, trust: 4 }
+  - id: quiet_show
+    title: 冷清的下午
+    when: { arcChose: { beat: show, choice: polite } }
+    text: ["展子冷冷清清地收了场。{friend}帮{artist}把木雕一件件搬回小屋，两个人一路都没说话。"]
+    effects:
+      - mood: { who: $artist, delta: -6 }
+      - rel: { from: $artist, to: $friend, trust: 5 }
+  - id: not_yet
+    title: 还在小屋里
+    text: ["作品还留在{artist}的小屋里。{friend}没再提，但{artist}记住了这番话。"]
+    effects:
+      - rel: { from: $artist, to: $friend, trust: 3 }

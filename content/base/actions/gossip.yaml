@@ -1,0 +1,22 @@
+actions:
+  - id: gossip
+    name: 八卦
+    tags: [rumor]
+    requires: { all: [{ rel: { dim: trust, gte: 35 } }, { hasNews: { from: $actor, to: $target } }] }
+    utility:
+      base: 0.15
+      terms:
+        - { trait: discretion, w: -0.012 }
+        - { trait: sociability, w: 0.008 }
+        - { rel: trust, w: 0.006 }
+    cooldownSlots: 8
+    outcomes:
+      - id: shared
+        weight: { base: 1 }
+        text: ["{actor}凑近{target}压低声音：「听说{fact}。」", "{actor}跟{target}嚼起了舌根——{fact}。"]
+        importance: 5
+        valence: 0
+        tags: [rumor]
+        effects:
+          - gossip: { from: $actor, to: $target, fallback: 镇上最近的一些琐事 }
+          - rel: { familiarity: 2, mutual: true }

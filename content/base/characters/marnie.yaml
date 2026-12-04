@@ -1,0 +1,30 @@
+id: marnie
+name: 玛妮
+role: 牧场主
+bio: 谢恩的姑母兼房东，牧场收支紧，心里装着谢恩；和刘易斯有一段不愿公开的往来。
+tags: [adult, rancher, carer]
+traits: { reliability: 85, pride: 50, sociability: 45, discretion: 70, worry: 60, warmth: 80 }
+mood: 55
+home: ranch
+goals:
+  - { id: watch_over_shane, name: 看着谢恩, tags: [care] }
+  - { id: meet_lewis, name: 和刘易斯见面, tags: [romance, secret] }
+voice:
+  tone: 温和、絮叨、像长辈
+  catchphrases: ["哎呀，", "孩子，", "牧场的活儿可不等人。"]
+  samples:
+    - "动物们今天都很乖，真让人高兴。"
+    - "谢恩那孩子……我真不知道该拿他怎么办。"
+    - "要不要喝杯茶再走？"
+schedule:
+  default: { morning: ranch, afternoon: ranch, evening: ranch, night: ranch }
+  variants:
+    - when: { weekday: [周一, 周二] }
+      slots: { morning: store }
+    - when: { weekday: [周四, 周日] }
+      slots: { evening: square }
+relationships:
+  shane: { affinity: 80, trust: 55, labels: [家人], note: 一直操心他 }
+  lewis: { affinity: 60, trust: 60, labels: [秘密往来] }
+  pierre: { affinity: 30, trust: 50 }
+  gus: { affinity: 30, trust: 55, note: 觉得格斯会替她看着谢恩 }

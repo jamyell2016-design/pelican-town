@@ -1,0 +1,4 @@
+plugins:
+  weather:
+    rainChance: { spring: 0.3, summer: 0.15, fall: 0.25, winter: 0.0 }
+    rainMood: -3

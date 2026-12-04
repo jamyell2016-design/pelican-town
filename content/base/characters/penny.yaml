@@ -1,0 +1,27 @@
+id: penny
+name: 佩妮
+role: 家庭教师
+bio: 害羞、体面，靠给镇上的孩子上课挣点钱，不爱接受施舍。
+tags: [adult, teacher, shy]
+traits: { reliability: 80, pride: 70, sociability: 30, discretion: 60, worry: 55, warmth: 70 }
+mood: 50
+home: trailer
+goals:
+  - { id: find_students, name: 多收几个学生, tags: [work] }
+  - { id: keep_to_self, name: 安安静静待着, tags: [solitude] }
+voice:
+  tone: 轻声细语、礼貌、容易脸红
+  catchphrases: ["啊，那个……", "谢谢你。", "我、我没事的。"]
+  samples:
+    - "今天在河边读了一下午书。"
+    - "孩子们其实都很聪明，只是需要耐心。"
+    - "不用麻烦了，我自己可以的。"
+schedule:
+  default: { morning: square, afternoon: river, evening: trailer, night: trailer }
+  wander: 0.15
+  variants:
+    - when: { weekday: [周二, 周四] }
+      slots: { afternoon: square }
+relationships:
+  leah: { affinity: 40, trust: 50, labels: [朋友] }
+  lewis: { affinity: 25, trust: 50 }

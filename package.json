@@ -1,25 +1,21 @@
 {
   "name": "pelican-town",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "鹈鹕镇：基于守恒账本的文字版生活模拟",
+  "description": "鹈鹕镇 v2：数据驱动、可插拔的角色社交模拟与剧情生成引擎",
   "bin": {
     "pelican": "./src/cli.ts"
   },
   "scripts": {
     "pelican": "tsx src/cli.ts",
-    "start": "tsx src/cli.ts",
+    "sim": "tsx src/cli.ts sim",
+    "validate": "tsx src/cli.ts validate",
     "test": "tsx --test tests/*.test.ts",
-    "playtest": "tsx --test tests/playtest.test.ts",
-    "sim": "tsx scripts/sim.mts",
-    "sim:sdk": "tsx scripts/sim.mts --real-sdk",
-    "sdk:smoke": "tsx scripts/sdk-smoke.mts",
-    "jev:smoke": "tsx scripts/jev-smoke.mts",
-    "sim:jev": "tsx scripts/sim.mts --jev --real-sdk",
-    "sim:weights": "tsx scripts/sim.mts --weights --real-sdk",
-    "npc:init": "tsx scripts/init-memory.mts",
     "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@types/node": "^24.10.0",
@@ -28,8 +24,5 @@
   },
   "engines": {
     "node": ">=20"
-  },
-  "dependencies": {
-    "@cursor/sdk": "^1.5.3"
   }
 }

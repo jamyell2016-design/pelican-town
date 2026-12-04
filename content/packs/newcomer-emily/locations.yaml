@@ -1,0 +1,2 @@
+locations:
+  - { id: emily_house, name: 艾米丽家, tags: [private, indoor, home] }

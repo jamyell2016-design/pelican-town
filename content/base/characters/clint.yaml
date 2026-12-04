@@ -1,0 +1,24 @@
+id: clint
+name: 克林特
+role: 铁匠
+bio: 沉默、害羞，几乎不出铁匠铺；傍晚去酒馆坐坐，心里有个不敢说的暗恋对象。
+tags: [adult, shy, artisan]
+traits: { reliability: 80, pride: 55, sociability: 15, discretion: 85, worry: 45, warmth: 50 }
+mood: 45
+home: forge
+goals:
+  - { id: come_out_of_the_forge, name: 走出铁匠铺, tags: [courage, social] }
+  - { id: stay_in_forge, name: 埋头打铁, tags: [work] }
+voice:
+  tone: 吞吞吐吐、自卑、话少
+  catchphrases: ["呃……", "我还有活要干。", "算了，没什么。"]
+  samples:
+    - "打铁的时候我就不用想别的事了。"
+    - "我……我不太会跟人聊天。"
+    - "要是能像别人那样说话就好了。"
+schedule:
+  default: { morning: forge, afternoon: forge, evening: saloon, night: forge }
+relationships:
+  gus: { affinity: 40, trust: 55, labels: [常客] }
+  lewis: { affinity: 25, trust: 50 }
+  shane: { affinity: 20, trust: 45, labels: [酒友] }

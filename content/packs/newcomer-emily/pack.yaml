@@ -1,0 +1,5 @@
+id: newcomer-emily
+name: 示例包·新角色艾米丽
+version: 1.0.0
+description: 纯数据扩展示例：新增一个角色和她的住处、给已有角色补关系、覆盖基础包里的一条事实、新增一条恋爱剧情弧。没有改任何代码。
+requires: [base]

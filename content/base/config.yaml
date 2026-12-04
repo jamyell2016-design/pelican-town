@@ -1,0 +1,47 @@
+# 在核心默认配置（src/core/config.ts）之上深度合并；数组整体替换。
+relationship:
+  dims:
+    - { id: affinity, name: 好感, min: -100, max: 100, default: 0, decay: 0.03, dailyCap: 6 }
+    - { id: trust, name: 信任, min: 0, max: 100, default: 40, decay: 0.03, dailyCap: 6 }
+    - { id: tension, name: 紧张, min: 0, max: 100, default: 0, decay: 0.06, dailyCap: 20 }
+    - { id: familiarity, name: 熟悉, min: 0, max: 100, default: 10, decay: 0, dailyCap: 4 }
+  floors:
+    家人: { affinity: 30 }
+
+memory:
+  reflectThreshold: 40
+
+emergent:
+  threshold: 2.2
+
+chronicle:
+  minImportance: 4
+
+social:
+  initiativeTrait: sociability
+  wanderSlots: [afternoon]
+
+calendar:
+  slots:
+    - { id: morning, name: 上午 }
+    - { id: afternoon, name: 下午 }
+    - { id: evening, name: 傍晚 }
+    - { id: night, name: 夜里, social: false }
+
+guardrails:
+  - id: romance-adults-only
+    arcTag: romance
+    eachParticipant: { tag: { who: $self, has: adult } }
+  - id: romance-not-family
+    arcTag: romance
+    eachPair: { not: { label: { from: $x, to: $y, has: 家人 } } }
+
+reflection:
+  positive:
+    - "{other}其实是个靠得住的人。"
+    - "和{other}待在一起，心里踏实些。"
+    - "{other}比我想的要好说话。"
+  negative:
+    - "{other}最近总让人心里不舒服。"
+    - "跟{other}之间好像有道坎，过不去。"
+    - "{other}是不是对我有什么意见？"

@@ -1,0 +1,31 @@
+id: pierre
+name: 皮埃尔
+role: 杂货店主
+bio: 精打细算的店主，担心被大公司抢客人。守店，想拉拢镇长，又嫌他总在别人面前打圆场。
+tags: [adult, shopkeeper, merchant]
+traits: { reliability: 70, pride: 55, sociability: 40, discretion: 40, worry: 50, warmth: 45 }
+mood: 50
+home: store
+goals:
+  - { id: mind_the_shop, name: 守好小店, tags: [business] }
+  - { id: court_the_mayor, name: 拉拢镇长, tags: [reputation] }
+voice:
+  tone: 热络的生意腔，碰到 Joja 就酸
+  catchphrases: ["欢迎光临！", "我们这儿的种子最新鲜。", "说到底还是得靠老主顾。"]
+  samples:
+    - "今天的生意……嗯，还过得去。"
+    - "那家大超市迟早要把我们挤垮。"
+    - "镇长要是多关照关照小店就好了。"
+schedule:
+  default: { morning: store, afternoon: store, evening: store, night: store }
+  variants:
+    - when: { weekday: [周三, 周五] }
+      slots: { evening: saloon }
+    - when: { weekday: [周日] }
+      slots: { evening: square }
+relationships:
+  lewis: { affinity: 30, trust: 40, tension: 8 }
+  marnie: { affinity: 28, trust: 50 }
+  leah: { affinity: 25, trust: 50 }
+  gus: { affinity: 28, trust: 50 }
+  shane: { affinity: 10, trust: 40 }

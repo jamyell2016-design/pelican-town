@@ -1,0 +1,31 @@
+id: gus
+name: 格斯
+role: 酒馆老板
+bio: 热心、做生意讲分寸。会看着谢恩，但酒馆要营业；知道克林特有心事，选择不问。
+tags: [adult, barkeep, carer]
+traits: { reliability: 80, pride: 40, sociability: 70, discretion: 60, worry: 40, warmth: 75 }
+mood: 60
+home: saloon
+goals:
+  - { id: look_after_shane, name: 看顾谢恩, tags: [care] }
+  - { id: keep_bar_lively, name: 让酒馆热闹, tags: [business, social] }
+voice:
+  tone: 爽朗、热情、爱招呼人
+  catchphrases: ["来来来，坐！", "今天的汤不错。", "朋友，"]
+  samples:
+    - "星之果实酒馆永远给你留个位子。"
+    - "喝慢点，酒又不会跑。"
+    - "厨房里还有些剩的，别客气。"
+schedule:
+  default: { morning: saloon, afternoon: saloon, evening: saloon, night: saloon }
+  variants:
+    - when: { weekday: [周一] }
+      slots: { morning: store }
+    - when: { weekday: [周三, 周六] }
+      slots: { afternoon: square }
+relationships:
+  shane: { affinity: 45, trust: 50, labels: [常客] }
+  clint: { affinity: 42, trust: 55, labels: [常客] }
+  leah: { affinity: 30, trust: 45 }
+  pierre: { affinity: 28, trust: 50 }
+  marnie: { affinity: 25, trust: 50 }

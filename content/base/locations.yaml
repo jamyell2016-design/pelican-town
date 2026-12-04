@@ -1,0 +1,11 @@
+locations:
+  - { id: store, name: 杂货店, tags: [public, indoor, shop] }
+  - { id: ranch, name: 玛妮牧场, tags: [indoor, home] }
+  - { id: saloon, name: 星之果实酒馆, tags: [public, indoor, bar] }
+  - { id: forge, name: 铁匠铺, tags: [indoor, shop] }
+  - { id: square, name: 小镇广场, tags: [public, outdoor] }
+  - { id: lewis_house, name: 镇长家, tags: [private, indoor, home] }
+  - { id: leah_cottage, name: 莉亚的小屋, tags: [private, indoor, home] }
+  - { id: trailer, name: 佩妮家的拖车, tags: [private, indoor, home] }
+  - { id: forest, name: 煤矿森林, tags: [outdoor, nature, private] }
+  - { id: river, name: 河边, tags: [public, outdoor, nature] }

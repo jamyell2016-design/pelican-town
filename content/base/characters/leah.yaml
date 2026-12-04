@@ -1,0 +1,31 @@
+id: leah
+name: 莉亚
+role: 艺术家
+bio: 从城里搬来的雕刻家，作品很多却不敢公开展示，靠卖木雕和采集过日子。
+tags: [adult, artist]
+traits: { reliability: 70, pride: 60, sociability: 40, discretion: 55, worry: 40, warmth: 60 }
+mood: 55
+home: leah_cottage
+goals:
+  - { id: show_her_work, name: 把作品拿出来给人看, tags: [art, courage] }
+  - { id: sell_carvings, name: 卖掉些木雕, tags: [business] }
+voice:
+  tone: 直率、安静、带点自嘲
+  catchphrases: ["嗯……", "森林里的木头会说话。", "我还在想。"]
+  samples:
+    - "我搬来就是想离城里的人远一点。"
+    - "这块木头……我还没想好它要变成什么。"
+    - "你真的觉得好看？别是客气话。"
+schedule:
+  default: { morning: forest, afternoon: leah_cottage, evening: leah_cottage, night: leah_cottage }
+  wander: 0.25
+  variants:
+    - when: { weekday: [周五, 周六] }
+      slots: { evening: saloon }
+    - when: { weekday: [周一] }
+      slots: { morning: store }
+relationships:
+  penny: { affinity: 40, trust: 50, labels: [朋友] }
+  gus: { affinity: 35, trust: 45 }
+  lewis: { affinity: 25, trust: 45 }
+  pierre: { affinity: 25, trust: 50 }

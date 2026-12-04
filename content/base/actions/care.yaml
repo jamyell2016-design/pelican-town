@@ -1,0 +1,67 @@
+# 和角色标签挂钩的行动：只要角色带 drinker / carer 等标签就会生效，新角色同样适用。
+actions:
+  - id: persuade_sober
+    name: 劝少喝点
+    tags: [care]
+    requires:
+      all:
+        - { tag: { who: $target, has: drinker } }
+        - { rel: { dim: affinity, gte: 35 } }
+        - { slot: [evening, night] }
+    utility:
+      base: 0.3
+      terms:
+        - { rel: affinity, w: 0.012 }
+        - { trait: worry, w: 0.01 }
+        - { goal: care, add: 0.5 }
+    cooldownSlots: 6
+    outcomes:
+      - id: listened
+        weight: { base: 0.6, terms: [{ relBack: trust, w: 0.015 }, { mood: true, who: $target, w: 0.01 }] }
+        text: ["{actor}按住了{target}的酒杯：「今晚就到这儿吧。」{target}居然没反驳。"]
+        importance: 5
+        valence: 0.4
+        tags: [warm]
+        effects:
+          - rel: { from: $target, to: $actor, trust: 3 }
+          - mood: { who: $actor, delta: 4 }
+      - id: snapped
+        weight: { base: 1, terms: [{ trait: pride, who: $target, w: 0.015, center: 40 }] }
+        text: ["{actor}劝{target}少喝点，{target}把杯子一顿：「{target.phrase}」"]
+        importance: 5
+        valence: -0.5
+        tags: [conflict]
+        effects:
+          - rel: { from: $target, to: $actor, tension: 8 }
+          - mood: { who: $actor, delta: -4 }
+
+  - id: treat
+    name: 请客
+    tags: [care, warm]
+    requires:
+      all:
+        - { tag: { who: $actor, has: [barkeep, carer] } }
+        - { mood: { who: $target, lte: 45 } }
+    utility:
+      base: 0.2
+      terms:
+        - { trait: warmth, w: 0.01 }
+        - { mood: true, who: $target, w: -0.01 }
+    cooldownSlots: 12
+    outcomes:
+      - id: grateful
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }] }
+        text: ["{actor}把一碗热汤推到{target}面前：「趁热，不收钱。」"]
+        importance: 5
+        valence: 0.6
+        tags: [warm]
+        effects:
+          - rel: { from: $target, to: $actor, affinity: 6, trust: 3 }
+          - mood: { who: $target, delta: 8 }
+      - id: proud
+        weight: { base: 0.4, terms: [{ trait: pride, who: $target, w: 0.015, center: 50 }] }
+        text: ["{actor}想请{target}吃点东西，{target}硬是把钱拍在了桌上。"]
+        importance: 4
+        valence: -0.2
+        effects:
+          - rel: { from: $target, to: $actor, tension: 3 }

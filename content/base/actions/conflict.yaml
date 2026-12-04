@@ -1,0 +1,78 @@
+actions:
+  - id: argue
+    name: 争执
+    tags: [conflict]
+    requires: { any: [{ rel: { dim: tension, gte: 20 } }, { mood: { who: $actor, lte: 30 } }] }
+    utility:
+      base: 0.05
+      terms:
+        - { rel: tension, w: 0.02 }
+        - { mood: true, w: -0.012 }
+        - { trait: pride, w: 0.006 }
+        - { trait: warmth, w: -0.006 }
+    outcomes:
+      - id: blowup
+        weight: { base: 1, terms: [{ trait: pride, who: $target, w: 0.01 }] }
+        text: ["{actor}和{target}在{loc}吵了起来，声音大得旁人都回了头。", "{actor}冲{target}发了一通火，{target}也不甘示弱。"]
+        importance: 7
+        valence: -0.8
+        tags: [conflict]
+        effects:
+          - rel: { affinity: -6, tension: 12, mutual: true }
+          - mood: { who: [$actor, $target], delta: -10 }
+      - id: cooled
+        weight: { base: 0.6, terms: [{ trait: warmth, who: $target, w: 0.01 }] }
+        text: ["{actor}憋着火想找{target}理论，{target}一句软话让气氛缓了下来。"]
+        importance: 5
+        valence: -0.1
+        effects:
+          - rel: { tension: -6, mutual: true }
+
+  - id: apologize
+    name: 道歉
+    tags: [repair]
+    requires: { rel: { dim: tension, gte: 15 } }
+    utility:
+      base: 0.05
+      terms:
+        - { rel: tension, w: 0.012 }
+        - { rel: affinity, w: 0.01 }
+        - { trait: warmth, w: 0.01 }
+        - { trait: pride, w: -0.01 }
+    outcomes:
+      - id: forgiven
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }, { trait: warmth, who: $target, w: 0.01 }] }
+        text: ["{actor}低声向{target}道了歉，{target}沉默了一会儿，点了点头。"]
+        importance: 6
+        valence: 0.6
+        tags: [warm, repair]
+        effects:
+          - rel: { tension: -15, affinity: 5, mutual: true }
+          - mood: { who: [$actor, $target], delta: 5 }
+      - id: rebuffed
+        weight: { base: 0.5, terms: [{ trait: pride, who: $target, w: 0.012 }, { relBack: tension, w: 0.01 }] }
+        text: ["{actor}想跟{target}道歉，{target}却转身走开了。"]
+        importance: 6
+        valence: -0.6
+        tags: [conflict]
+        effects:
+          - rel: { from: $actor, to: $target, affinity: -3 }
+          - mood: { who: $actor, delta: -8 }
+
+  - id: avoid
+    name: 回避
+    tags: [conflict]
+    requires: { rel: { dim: tension, gte: 30 } }
+    utility:
+      base: 0.1
+      terms:
+        - { rel: tension, w: 0.015 }
+        - { trait: sociability, w: -0.008 }
+    outcomes:
+      - id: avoided
+        text: ["{actor}在{loc}看见{target}，装作没看见，绕开了。"]
+        importance: 4
+        valence: -0.3
+        tags: [conflict]
+        effects:
+          - rel: { familiarity: -1, tension: 2, mutual: true }

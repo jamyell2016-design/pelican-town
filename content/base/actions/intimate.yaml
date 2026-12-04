@@ -1,0 +1,87 @@
+actions:
+  - id: confide
+    name: 倾诉
+    tags: [intimate]
+    requires: { rel: { dim: trust, gte: 50 } }
+    utility:
+      base: 0.1
+      terms:
+        - { rel: trust, w: 0.01, center: 40 }
+        - { mood: true, w: -0.015 }
+        - { trait: worry, w: 0.006 }
+    outcomes:
+      - id: heard
+        weight: { base: 1, terms: [{ trait: warmth, who: $target, w: 0.015 }] }
+        text: ["{actor}把心里的烦心事一股脑倒给了{target}，{target}一直安静地听着。", "{actor}在{loc}的角落里对{target}说了好些平时不说的话。"]
+        importance: 6
+        valence: 0.7
+        tags: [warm]
+        effects:
+          - rel: { trust: 5, affinity: 4, mutual: true }
+          - mood: { who: $actor, delta: 10 }
+      - id: brushed_off
+        weight: { base: 0.3, terms: [{ trait: warmth, who: $target, w: -0.01, center: 50 }] }
+        text: ["{actor}想跟{target}说说心事，{target}却心不在焉。"]
+        importance: 5
+        valence: -0.5
+        tags: [conflict]
+        effects:
+          - rel: { trust: -5, tension: 4 }
+          - mood: { who: $actor, delta: -6 }
+
+  - id: ask_help
+    name: 求助
+    tags: [intimate]
+    requires: { rel: { dim: trust, gte: 40 } }
+    utility:
+      base: 0.12
+      terms:
+        - { trait: worry, w: 0.008 }
+        - { trait: pride, w: -0.008 }
+        - { rel: trust, w: 0.006 }
+    outcomes:
+      - id: helped
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }, { trait: reliability, who: $target, w: 0.01 }] }
+        text: ["{actor}找{target}帮忙，{target}二话不说就答应了。", "{target}放下手里的事，陪{actor}忙了好一阵。"]
+        importance: 5
+        valence: 0.6
+        tags: [warm]
+        effects:
+          - rel: { from: $actor, to: $target, affinity: 6, trust: 4 }
+          - mood: { who: $actor, delta: 5 }
+      - id: refused
+        weight: { base: 0.5, terms: [{ relBack: tension, w: 0.02 }] }
+        text: ["{actor}开口求{target}帮忙，被{target}以忙为由推掉了。"]
+        importance: 5
+        valence: -0.5
+        tags: [conflict]
+        effects:
+          - rel: { from: $actor, to: $target, affinity: -4, tension: 6 }
+
+  - id: invite
+    name: 邀约
+    tags: [intimate]
+    requires: { rel: { dim: affinity, gte: 25 } }
+    utility:
+      base: 0.12
+      terms:
+        - { rel: affinity, w: 0.008 }
+        - { trait: sociability, w: 0.008 }
+        - { goal: social, add: 0.3 }
+    outcomes:
+      - id: accepted
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }, { trait: sociability, who: $target, w: 0.01 }] }
+        text: ["{actor}约{target}周末一起去河边走走，{target}答应了。", "{actor}约{target}改天去酒馆坐坐，{target}笑着说好。"]
+        importance: 4
+        valence: 0.5
+        tags: [warm]
+        effects:
+          - rel: { affinity: 4, familiarity: 3, mutual: true }
+      - id: declined
+        weight: { base: 0.6 }
+        text: ["{actor}约{target}出去走走，{target}犹豫了一下还是婉拒了。"]
+        importance: 4
+        valence: -0.3
+        effects:
+          - rel: { from: $actor, to: $target, affinity: -2 }
+          - mood: { who: $actor, delta: -4 }

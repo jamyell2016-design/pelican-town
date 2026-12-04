@@ -1,0 +1,5 @@
+festivals:
+  - { id: egg_festival, name: 复活节彩蛋节, season: spring, day: 13, slot: afternoon, location: square, text: "复活节彩蛋节，广场上挂满了彩旗，全镇的人都来了。" }
+  - { id: flower_dance, name: 花舞节, season: spring, day: 24, slot: afternoon, location: forest, text: "花舞节，大家穿着节日的衣服聚到了森林空地。" }
+  - { id: luau, name: 夏威夷宴会, season: summer, day: 11, slot: afternoon, location: river, text: "夏威夷宴会，河边架起了一口大汤锅。" }
+  - { id: moonlight_jellies, name: 月光水母起舞, season: summer, day: 28, slot: evening, location: river, text: "月光水母起舞的夜晚，镇上的人都站在岸边看海。" }

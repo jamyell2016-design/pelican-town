@@ -1,0 +1,153 @@
+# 故事片：只有一个节拍的小剧情，和剧情弧同一套结构（kind 默认 storylet）。
+storylets:
+  - id: warm_soup
+    title: 一碗热汤
+    tags: [care]
+    cooldownDays: 6
+    roles:
+      host: { cast: { tag: { who: $self, has: barkeep } } }
+      guest: { cast: { mood: { who: $self, lte: 42 } } }
+    beats:
+      - id: soup
+        title: 打烊前
+        participants: [$host, $guest]
+        location: home:$host
+        slots: [evening]
+        tension: 1
+        importance: 6
+        mustHappen: "{host}在打烊前给心情低落的{guest}端上一碗汤"
+        text: ["快打烊时，{host}把一碗冒着热气的汤放到{guest}面前。"]
+        choice:
+          chooser: $guest
+          options:
+            - id: accept
+              label: 收下，道谢
+              utility: { base: 0.8, terms: [{ rel: affinity, to: $host, w: 0.015 }, { trait: warmth, w: 0.01 }] }
+              text: ["「……谢谢。真的。」"]
+              effects:
+                - rel: { from: $guest, to: $host, affinity: 6, trust: 4 }
+                - mood: { who: $guest, delta: 8 }
+            - id: refuse
+              label: 推回去
+              utility: { base: 0.5, terms: [{ trait: pride, w: 0.015, center: 50 }] }
+              text: ["「我不需要别人可怜。」"]
+              effects:
+                - rel: { from: $host, to: $guest, tension: 4 }
+    endings:
+      - id: done
+        title: 余温
+        text: ["那碗汤的热气，{guest}记了好几天。"]
+
+  - id: courting_the_mayor
+    title: 小店的难处
+    tags: [business, reputation]
+    cooldownDays: 10
+    roles:
+      merchant: { cast: { all: [{ tag: { who: $self, has: merchant } }, { goal: { who: $self, has: reputation } }] } }
+      mayor: { cast: { tag: { who: $self, has: mayor } } }
+    beats:
+      - id: pitch
+        title: 柜台前的寒暄
+        participants: [$merchant, $mayor]
+        location: home:$merchant
+        slots: [morning]
+        tension: 2
+        importance: 6
+        mustHappen: "{merchant}拦住来买东西的{mayor}，旁敲侧击地提起小店的难处"
+        text: ["{mayor}来{loc}买咖啡，{merchant}一边找零一边叹起了生意难做。"]
+        choice:
+          chooser: $mayor
+          options:
+            - id: support
+              label: 答应在镇务会上替小店说话
+              utility: { base: 0.6, terms: [{ rel: affinity, to: $merchant, w: 0.015 }, { goal: community, add: 0.3 }] }
+              text: ["「咳咳，小店是镇上的根，这事我放在心上。」"]
+              effects:
+                - rel: { from: $merchant, to: $mayor, affinity: 6, tension: -5 }
+            - id: dodge
+              label: 打个哈哈
+              utility: { base: 0.7, terms: [{ rel: tension, to: $merchant, w: 0.02 }, { trait: pride, w: 0.008, center: 50 }] }
+              text: ["「作为镇长，我得一碗水端平嘛。」"]
+              effects:
+                - rel: { from: $merchant, to: $mayor, tension: 8, affinity: -3 }
+    endings:
+      - id: done
+        title: 各怀心思
+        text: ["{mayor}走后，{merchant}盯着门口看了好一会儿。"]
+
+  - id: tutoring_help
+    title: 招学生
+    tags: [work, courage]
+    cooldownDays: 14
+    roles:
+      teacher: { cast: { tag: { who: $self, has: teacher } } }
+      helper: { cast: { rel: { from: $self, to: $teacher, dim: affinity, gte: 20 } } }
+    beats:
+      - id: ask
+        title: 鼓起勇气
+        participants: [$teacher, $helper]
+        location: square
+        slots: [morning, afternoon]
+        tension: 1
+        importance: 6
+        mustHappen: "{teacher}请{helper}帮忙在镇上问问谁家需要补课"
+        text: ["{teacher}在{loc}叫住了{helper}，脸涨得通红。"]
+        choice:
+          chooser: $helper
+          options:
+            - id: help
+              label: 一口答应
+              utility: { base: 0.7, terms: [{ trait: warmth, w: 0.015 }, { rel: affinity, to: $teacher, w: 0.01 }] }
+              text: ["「包在我身上，我认识不少人。」"]
+              effects:
+                - rel: { from: $teacher, to: $helper, affinity: 6, trust: 6 }
+                - mood: { who: $teacher, delta: 8 }
+            - id: busy
+              label: 说最近太忙
+              utility: { base: 0.5, terms: [{ trait: sociability, w: -0.01, center: 50 }] }
+              text: ["「最近实在抽不开身，抱歉啊。」"]
+              effects:
+                - mood: { who: $teacher, delta: -6 }
+    endings:
+      - id: done
+        title: 一点进展
+        text: ["{teacher}回去以后，把课本又整理了一遍。"]
+
+  - id: festival_dance
+    title: 花舞节的邀请
+    tags: [festival]
+    cooldownDays: 60
+    roles:
+      shy: { cast: { tag: { who: $self, has: shy } } }
+      other: { cast: { rel: { from: $shy, to: $self, dim: affinity, gte: 25 } } }
+    trigger: { festival: flower_dance }
+    beats:
+      - id: ask
+        title: 舞池边
+        participants: [$shy, $other]
+        location: $shy
+        slots: [afternoon]
+        tension: 3
+        importance: 7
+        mustHappen: "花舞节上，{shy}站在舞池边想邀请{other}跳舞"
+        text: ["音乐响起，{shy}攥着衣角在舞池边站了很久，目光一直落在{other}身上。"]
+        choice:
+          chooser: $shy
+          options:
+            - id: ask
+              label: 走过去邀请
+              utility: { base: 0.4, terms: [{ rel: affinity, to: $other, w: 0.015 }, { goal: courage, add: 0.5 }] }
+              text: ["「那、那个……可以请你跳一支舞吗？」"]
+              effects:
+                - rel: { from: $other, to: $shy, affinity: 8, familiarity: 6 }
+                - mood: { who: $shy, delta: 12 }
+            - id: stay_aside
+              label: 还是算了
+              utility: { base: 0.7, terms: [{ trait: sociability, w: -0.012, center: 50 }] }
+              text: ["{shy}低头喝了口果汁，什么也没说。"]
+              effects:
+                - mood: { who: $shy, delta: -5 }
+    endings:
+      - id: done
+        title: 花舞节之后
+        text: ["那天的音乐，{shy}后来想起过很多次。"]

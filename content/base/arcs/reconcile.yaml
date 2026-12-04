@@ -1,0 +1,80 @@
+# 通用矛盾弧：任意两人之间紧张度过高就可能被选中，由一位与双方都交好的人调解。
+id: reconcile
+title: 和好还是决裂
+tags: [conflict, repair]
+priority: 1.3
+cooldownDays: 10
+roles:
+  a: {}
+  b: { cast: { rel: { from: $a, to: $self, dim: tension, gte: 18 } } }
+  mediator:
+    cast:
+      all:
+        - { rel: { from: $self, to: $a, dim: affinity, gte: 25 } }
+        - { rel: { from: $self, to: $b, dim: affinity, gte: 20 } }
+beats:
+  - id: cold_war
+    title: 冷战
+    participants: [$a]
+    location: $a
+    gapDays: [0, 1]
+    tension: 2
+    mustHappen: "{a}想起和{b}的不愉快，一整天都闷闷不乐"
+    text: ["{a}在{loc}干活时一直心不在焉，脑子里全是和{b}的那点事。"]
+    effects:
+      - mood: { who: $a, delta: -4 }
+  - id: mediation
+    title: 有人从中说和
+    participants: [$mediator, $a]
+    location: $mediator
+    gapDays: [1, 2]
+    tension: 3
+    mustHappen: "{mediator}劝{a}找{b}把话说开"
+    text: ["{mediator}看出了{a}的心事，把他拉到一边聊了很久。"]
+    choice:
+      chooser: $a
+      options:
+        - id: listen
+          label: 听进去了
+          utility: { base: 0.7, terms: [{ rel: trust, to: $mediator, w: 0.015 }, { trait: warmth, w: 0.01 }] }
+          text: ["「……你说得对，我去找{b}谈谈。」"]
+          effects: [{ rel: { from: $a, to: $b, tension: -8 } }]
+        - id: stubborn
+          label: 不肯低头
+          utility: { base: 0.6, terms: [{ trait: pride, w: 0.015, center: 50 }, { rel: tension, to: $b, w: 0.015 }] }
+          text: ["「凭什么是我先开口？」"]
+  - id: face_to_face
+    title: 当面
+    participants: [$a, $b]
+    location: $b
+    gapDays: [1, 2]
+    tension: 5
+    mustHappen: "{a}和{b}终于面对面把话说开"
+    text: ["{a}在{loc}找到了{b}。两人站着，谁也没先开口。"]
+    choice:
+      chooser: $b
+      options:
+        - id: accept
+          label: 伸出手
+          utility: { base: 0.6, terms: [{ when: { arcChose: { beat: mediation, choice: listen } }, add: 0.8 }, { trait: warmth, w: 0.012 }, { rel: affinity, to: $a, w: 0.01 }] }
+          text: ["「算了，过去的就过去吧。」"]
+          effects:
+            - rel: { from: $a, to: $b, tension: -20, affinity: 6, mutual: true }
+        - id: reject
+          label: 冷着脸走开
+          utility: { base: 0.5, terms: [{ trait: pride, w: 0.012, center: 50 }, { rel: tension, to: $a, w: 0.015 }] }
+          text: ["「现在说这些，晚了。」"]
+          effects:
+            - rel: { from: $a, to: $b, tension: 10, affinity: -6, mutual: true }
+endings:
+  - id: reconciled
+    title: 握手言和
+    when: { arcChose: { beat: face_to_face, choice: accept } }
+    text: ["{a}和{b}又能在{mediator}面前说说笑笑了。{mediator}功不可没。"]
+    effects:
+      - rel: { from: [$a, $b], to: $mediator, affinity: 5, trust: 4 }
+  - id: broken
+    title: 渐行渐远
+    text: ["{a}和{b}之后在路上碰到，都只是点点头。"]
+    effects:
+      - label: { from: $a, to: $b, add: 心结, mutual: true }

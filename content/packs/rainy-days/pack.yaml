@@ -1,0 +1,6 @@
+id: rainy-days
+name: 示例包·天气
+version: 1.0.0
+description: 代码插件 + 数据扩展示例：插件注册新条件算子 weather、天气系统和避雨系统；数据里加一个只在雨天触发的故事片。
+requires: [base]
+plugins: [./weather.plugin.ts]

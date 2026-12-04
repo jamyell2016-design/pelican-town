@@ -1,0 +1,32 @@
+id: lewis
+name: 刘易斯
+role: 镇长
+bio: 当了二十多年镇长，极在意体面；和玛妮的往来不想被人知道。愿意让镇上多点艺术气息。
+tags: [adult, mayor]
+traits: { reliability: 65, pride: 75, sociability: 55, discretion: 60, worry: 45, warmth: 55 }
+mood: 55
+home: lewis_house
+goals:
+  - { id: meet_marnie, name: 和玛妮见面, tags: [romance, secret] }
+  - { id: keep_face, name: 保住面子, tags: [reputation] }
+  - { id: patronize_arts, name: 扶持镇上的艺术, tags: [community] }
+voice:
+  tone: 官腔里带点慈祥，爱讲镇上的事
+  catchphrases: ["咳咳，", "作为镇长，", "鹈鹕镇是个好地方。"]
+  samples:
+    - "镇上的事，我总得多操点心。"
+    - "这个嘛……我们私下说就好。"
+    - "年轻人有想法是好事。"
+schedule:
+  default: { morning: square, afternoon: lewis_house, evening: saloon, night: lewis_house }
+  variants:
+    - when: { weekday: [周三] }
+      slots: { morning: forge }
+    - when: { weekday: [周二, 周五] }
+      slots: { evening: lewis_house }
+relationships:
+  marnie: { affinity: 62, trust: 60, labels: [秘密往来] }
+  pierre: { affinity: 35, trust: 45, tension: 5 }
+  clint: { affinity: 28, trust: 50 }
+  penny: { affinity: 30, trust: 50 }
+  leah: { affinity: 30, trust: 50 }

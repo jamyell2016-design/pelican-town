@@ -1,0 +1,104 @@
+# 日常社交。utility 决定"想不想做"，outcomes 的 weight 决定"结果如何"。
+# 绑定：$actor 发起者、$target 对象；文本里用 {actor} {target} {loc}。
+actions:
+  - id: greet
+    name: 打招呼
+    tags: [everyday]
+    requires: { rel: { dim: familiarity, lt: 40 } }
+    utility:
+      base: 0.6
+      terms:
+        - { trait: sociability, w: 0.01 }
+    outcomes:
+      - id: ok
+        text: ["{actor}在{loc}和{target}点头打了个招呼。", "{actor}朝{target}挥了挥手。"]
+        importance: 1
+        valence: 0.1
+        effects:
+          - rel: { familiarity: 3, mutual: true }
+
+  - id: chat
+    name: 闲聊
+    tags: [everyday]
+    utility:
+      base: 0.7
+      terms:
+        - { rel: affinity, w: 0.012 }
+        - { trait: sociability, w: 0.012 }
+        - { mood: true, w: 0.01 }
+    outcomes:
+      - id: pleasant
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02, center: -20 }, { trait: warmth, who: $target, w: 0.01 }] }
+        text: ["{actor}和{target}在{loc}聊了会儿天气和收成。", "{actor}跟{target}闲扯了几句，两人都笑了。"]
+        importance: 2
+        valence: 0.3
+        effects:
+          - rel: { affinity: 2, familiarity: 2, mutual: true }
+          - mood: { who: [$actor, $target], delta: 2 }
+      - id: awkward
+        weight: { base: 0.4, terms: [{ relBack: tension, w: 0.03 }] }
+        text: ["{actor}想跟{target}搭话，{target}只是敷衍了两句。"]
+        importance: 3
+        valence: -0.2
+        effects:
+          - rel: { affinity: -2 }
+          - mood: { who: $actor, delta: -3 }
+
+  - id: compliment
+    name: 示好
+    tags: [everyday, warm]
+    requires: { rel: { dim: affinity, gte: 15 } }
+    utility:
+      base: 0.25
+      terms:
+        - { rel: affinity, w: 0.01 }
+        - { trait: warmth, w: 0.01 }
+    outcomes:
+      - id: touched
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }] }
+        text:
+          - "{actor}真心夸了{target}几句，{target}有点不好意思。"
+          - "{actor}对{target}说：「有你在，镇上热闹多了。」"
+          - "{actor}说起前几天的事，特意谢了{target}一句。"
+          - "{actor}注意到{target}今天气色不错，笑着提了一句。"
+        importance: 4
+        valence: 0.6
+        tags: [warm]
+        effects:
+          - rel: { from: $target, to: $actor, affinity: 5, trust: 2 }
+          - mood: { who: $target, delta: 6 }
+      - id: suspicious
+        weight: { base: 0.3, terms: [{ trait: pride, who: $target, w: 0.01, center: 50 }] }
+        text: ["{actor}夸了{target}两句，{target}却怀疑他另有所图。"]
+        importance: 3
+        valence: -0.2
+        effects:
+          - rel: { from: $target, to: $actor, trust: -3 }
+
+  - id: tease
+    name: 调侃
+    tags: [everyday]
+    requires: { rel: { dim: familiarity, gte: 15 } }
+    utility:
+      base: 0.15
+      terms:
+        - { trait: pride, w: 0.008 }
+        - { rel: familiarity, w: 0.006 }
+        - { trait: warmth, w: -0.006 }
+    outcomes:
+      - id: laugh
+        weight: { base: 1, terms: [{ relBack: affinity, w: 0.02 }] }
+        text: ["{actor}拿{target}开了个玩笑，{target}笑着回嘴。"]
+        importance: 2
+        valence: 0.3
+        effects:
+          - rel: { familiarity: 3, affinity: 1, mutual: true }
+      - id: offended
+        weight: { base: 0.5, terms: [{ trait: pride, who: $target, w: 0.015, center: 40 }, { relBack: tension, w: 0.02 }] }
+        text: ["{actor}的玩笑开过了头，{target}当场沉下了脸。", "{actor}一句玩笑戳到了{target}的痛处，{loc}里一下安静了。"]
+        importance: 5
+        valence: -0.6
+        tags: [conflict]
+        effects:
+          - rel: { from: $target, to: $actor, affinity: -6, tension: 10 }
+          - mood: { who: $target, delta: -6 }

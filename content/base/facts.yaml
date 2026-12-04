@@ -1,0 +1,42 @@
+# 事实/秘密：八卦（gossip 效果）传播的素材。valence 是听到后对当事人观感的偏向。
+facts:
+  - id: lewis_marnie
+    text: 刘易斯和玛妮私下有往来，只是不想让镇上知道
+    about: [lewis, marnie]
+    knownBy: [lewis, marnie]
+    secret: true
+    valence: -0.3
+    tags: [secret, romance]
+  - id: shane_drinking
+    text: 谢恩几乎每晚都在酒馆喝到很晚
+    about: [shane]
+    knownBy: [gus, clint, marnie]
+    valence: -0.4
+    tags: [drinking]
+  - id: leah_hidden_art
+    text: 莉亚的小屋里堆满了从没给人看过的木雕
+    about: [leah]
+    knownBy: [leah, penny]
+    secret: true
+    valence: 0.3
+    tags: [art]
+  - id: clint_crush
+    text: 克林特心里暗恋着一个人，就是不敢开口
+    about: [clint]
+    knownBy: [clint, gus]
+    secret: true
+    valence: 0.1
+    tags: [secret, romance]
+  - id: pierre_stock
+    text: 皮埃尔这个月进货压了不少钱，正为生意发愁
+    about: [pierre]
+    knownBy: [pierre]
+    secret: true
+    valence: -0.1
+    tags: [business]
+  - id: penny_students
+    text: 佩妮想多收几个学生，又不好意思开口
+    about: [penny]
+    knownBy: [penny, leah]
+    valence: 0.2
+    tags: [work]

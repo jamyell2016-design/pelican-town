@@ -1,0 +1,26 @@
+id: emily
+name: 艾米丽
+role: 酒馆服务员 / 裁缝
+bio: 热情、相信水晶和能量，傍晚在酒馆帮格斯招呼客人，白天在家做衣服。
+tags: [adult, artistic]
+traits: { reliability: 70, pride: 35, sociability: 80, discretion: 45, worry: 35, warmth: 85 }
+mood: 65
+home: emily_house
+goals:
+  - { id: sew_outfits, name: 做新衣服, tags: [art] }
+  - { id: spread_good_energy, name: 给大家带去好能量, tags: [social, care] }
+voice:
+  tone: 明亮、跳跃、爱用"能量""气场"这类词
+  catchphrases: ["你今天的气场很不错哦！", "嗯~", "水晶会帮你的。"]
+  samples:
+    - "我刚做完一条新裙子，颜色像夏天的海！"
+    - "你看起来有点累，要不要喝杯花草茶？"
+    - "每个人身上都有自己的光。"
+schedule:
+  default: { morning: emily_house, afternoon: square, evening: saloon, night: emily_house }
+  wander: 0.2
+relationships:
+  gus: { affinity: 55, trust: 60, labels: [同事] }
+  clint: { affinity: 25, trust: 45 }
+  leah: { affinity: 35, trust: 45 }
+  penny: { affinity: 30, trust: 45 }

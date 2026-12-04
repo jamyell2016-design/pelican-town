@@ -1,0 +1,110 @@
+# 剧情弧骨架：角色槽按条件选角（不写死谢恩），任何带 drinker 标签的角色都能成为主角。
+# 节拍里 mustHappen 是"必须发生的事"，choice 是人格 Agent 可以做的小选择，结局按弧变量与选择判定。
+id: dry_out
+title: 戒酒的承诺
+tags: [recovery, care]
+priority: 1.5
+cooldownDays: 21
+roles:
+  drinker: { cast: { tag: { who: $self, has: drinker } } }
+  carer: { cast: { rel: { from: $self, to: $drinker, dim: affinity, gte: 40 } } }
+trigger: { mood: { who: $drinker, lte: 55 } }
+vars: { resolve: 0 }
+beats:
+  - id: plea
+    title: 劝说
+    participants: [$carer, $drinker]
+    location: $drinker
+    slots: [evening]
+    gapDays: [0, 1]
+    tension: 3
+    mustHappen: "{carer}当面劝{drinker}把酒戒了"
+    text: ["{carer}在{loc}拉了把椅子坐到{drinker}旁边，开门见山地提起了喝酒的事。"]
+    choice:
+      chooser: $drinker
+      options:
+        - id: promise
+          label: 答应试试看
+          utility: { base: 0.8, terms: [{ rel: affinity, to: $carer, w: 0.015 }, { trait: reliability, w: 0.01, center: 50 }, { mood: true, w: 0.01 }] }
+          text: ["「……行。我试试。别指望太多。」"]
+          effects:
+            - arcVar: { key: resolve, add: 1 }
+            - rel: { from: $carer, to: $drinker, trust: 4 }
+        - id: refuse
+          label: 嘴硬拒绝
+          utility: { base: 0.8, terms: [{ trait: pride, w: 0.015, center: 50 }, { rel: tension, to: $carer, w: 0.02 }] }
+          text: ["「我的事不用你管。」"]
+          effects:
+            - arcVar: { key: resolve, add: -1 }
+            - rel: { from: $drinker, to: $carer, tension: 6 }
+  - id: temptation
+    title: 酒馆里的诱惑
+    participants: [$drinker]
+    location: saloon
+    slots: [evening]
+    gapDays: [1, 3]
+    tension: 4
+    mustHappen: "{drinker}独自坐在酒馆吧台前，面前摆着一杯酒"
+    text: ["{drinker}一个人坐在吧台前，盯着面前那杯酒看了很久。"]
+    choice:
+      chooser: $drinker
+      options:
+        - id: push_away
+          label: 把酒推开
+          utility: { base: 0.5, terms: [{ when: { arcVar: { key: resolve, gte: 1 } }, add: 0.8 }, { trait: reliability, w: 0.01, center: 50 }, { mood: true, w: 0.01 }] }
+          text: ["他把杯子推远了些：「……今天不喝。」"]
+          effects:
+            - arcVar: { key: resolve, add: 1 }
+            - mood: { who: $drinker, delta: 4 }
+        - id: drink
+          label: 一饮而尽
+          utility: { base: 0.8, terms: [{ mood: true, w: -0.015 }, { goal: drinking, add: 0.4 }] }
+          text: ["「就这一杯。」他仰头喝干了。"]
+          effects:
+            - arcVar: { key: resolve, add: -1 }
+            - mood: { who: $drinker, delta: -5 }
+  - id: reckoning
+    title: 摊牌
+    participants: [$carer, $drinker]
+    location: home:$drinker
+    slots: [night]
+    gapDays: [1, 2]
+    tension: 5
+    mustHappen: "{carer}和{drinker}为这几天的事谈了一次"
+    text: ["夜里，{carer}在{loc}等到了{drinker}，两人终于把话摊开说了。"]
+    choice:
+      chooser: $carer
+      options:
+        - id: encourage
+          label: 鼓励他
+          utility: { base: 0.8, terms: [{ trait: warmth, w: 0.015 }, { when: { arcVar: { key: resolve, gte: 1 } }, add: 0.6 }] }
+          text: ["「我看见你在努力。慢慢来，我陪着你。」"]
+          effects:
+            - rel: { from: $drinker, to: $carer, affinity: 6, trust: 5 }
+        - id: scold
+          label: 狠狠说他一顿
+          utility: { base: 0.5, terms: [{ when: { arcVar: { key: resolve, lte: 0 } }, add: 0.8 }, { trait: worry, w: 0.01 }] }
+          text: ["「你到底要让我操心到什么时候？」"]
+          effects:
+            - rel: { from: $drinker, to: $carer, tension: 10 }
+            - rel: { from: $carer, to: $drinker, tension: 6 }
+endings:
+  - id: sober
+    title: 重新站起来
+    when: { all: [{ arcVar: { key: resolve, gte: 2 } }, { arcChose: { beat: reckoning, choice: encourage } }] }
+    text: ["{drinker}开始在傍晚去河边散步，而不是去酒馆。{carer}嘴上不说，心里松了口气。"]
+    effects:
+      - trait: { who: $drinker, name: reliability, delta: 8 }
+      - tag: { who: $drinker, remove: drinker, add: recovering }
+      - rel: { from: $drinker, to: $carer, affinity: 8 }
+  - id: relapse_forgiven
+    title: 摔倒了也有人扶
+    when: { arcChose: { beat: reckoning, choice: encourage } }
+    text: ["{drinker}还是没能戒掉，但他知道{carer}没有放弃他。"]
+    effects:
+      - rel: { from: $drinker, to: $carer, trust: 5 }
+  - id: estranged
+    title: 心结更深了
+    text: ["{drinker}和{carer}之后几天都没怎么说话，酒馆的灯照旧亮到很晚。"]
+    effects:
+      - rel: { from: $drinker, to: $carer, affinity: -8, tension: 10, mutual: true }

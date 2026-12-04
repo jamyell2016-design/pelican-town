@@ -1,0 +1,9 @@
+# 与基础包同 id 的条目会覆盖它：这里把"克林特暗恋着一个人"具体化为艾米丽。
+facts:
+  - id: clint_crush
+    text: 克林特暗恋艾米丽，每天傍晚去酒馆其实是为了见她
+    about: [clint, emily]
+    knownBy: [clint, gus]
+    secret: true
+    valence: 0.1
+    tags: [secret, romance]
