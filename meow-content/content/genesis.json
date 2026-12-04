@@ -1,0 +1,488 @@
+{
+  "config": {
+    "t1_ms": 1000,
+    "equipment_retire_depreciation": 100,
+    "stack_merge": "contiguous_only",
+    "id_block_reserve": 1024
+  },
+  "classes": [
+    {
+      "class_id": "official.substance.stamina",
+      "layer": "official",
+      "mass": 0,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.gold",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.parsnip_seed",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.parsnip",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.parsnip_poor",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.hay",
+      "layer": "official",
+      "mass": 2,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.egg",
+      "layer": "official",
+      "mass": 2,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.beer",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.soup",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.meal",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.bread",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.wood",
+      "layer": "official",
+      "mass": 3,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.wood_carving",
+      "layer": "official",
+      "mass": 3,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.salad",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.copper_ore",
+      "layer": "official",
+      "mass": 5,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_bread",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_parsnip",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_parsnip_poor",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_egg",
+      "layer": "official",
+      "mass": 2,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_beer",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_soup",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_meal",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.substance.spoiled_salad",
+      "layer": "official",
+      "mass": 1,
+      "stackable": true
+    },
+    {
+      "class_id": "official.device.hoe",
+      "layer": "official",
+      "mass": 5,
+      "stackable": false
+    },
+    {
+      "class_id": "official.device.hoe_copper",
+      "layer": "official",
+      "mass": 10,
+      "stackable": false
+    },
+    {
+      "class_id": "official.device.watering_can",
+      "layer": "official",
+      "mass": 5,
+      "stackable": false
+    },
+    {
+      "class_id": "official.device.watering_can_copper",
+      "layer": "official",
+      "mass": 10,
+      "stackable": false
+    },
+    {
+      "class_id": "official.device.empty_plot",
+      "layer": "official",
+      "mass": 0,
+      "stackable": false
+    },
+    {
+      "class_id": "official.device.chicken",
+      "layer": "official",
+      "mass": 20,
+      "stackable": false
+    }
+  ],
+  "owners": [
+    {
+      "owner_id": "farmer",
+      "kind": "human_player"
+    },
+    {
+      "owner_id": "pierre",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "marnie",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "shane",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "gus",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "clint",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "leah",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "penny",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "lewis",
+      "kind": "agentic_npc"
+    },
+    {
+      "owner_id": "official",
+      "kind": "official"
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "farm",
+      "kind": "farm",
+      "owner_id": "farmer"
+    },
+    {
+      "entity_id": "store",
+      "kind": "shop",
+      "owner_id": "pierre"
+    },
+    {
+      "entity_id": "ranch",
+      "kind": "ranch",
+      "owner_id": "marnie"
+    },
+    {
+      "entity_id": "saloon",
+      "kind": "saloon",
+      "owner_id": "gus"
+    },
+    {
+      "entity_id": "forge",
+      "kind": "forge",
+      "owner_id": "clint"
+    },
+    {
+      "entity_id": "square",
+      "kind": "square",
+      "owner_id": "lewis"
+    }
+  ],
+  "genesis_stacks": [
+    {
+      "class": "official.substance.gold",
+      "count": 500,
+      "custody": "owner:farmer"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:farmer"
+    },
+    {
+      "class": "official.substance.parsnip_seed",
+      "count": 15,
+      "custody": "owner:farmer"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:pierre"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 2000,
+      "custody": "entity:store"
+    },
+    {
+      "class": "official.substance.parsnip_seed",
+      "count": 40,
+      "custody": "entity:store"
+    },
+    {
+      "class": "official.substance.bread",
+      "count": 12,
+      "custody": "entity:store"
+    },
+    {
+      "class": "official.substance.copper_ore",
+      "count": 6,
+      "custody": "entity:store"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:marnie"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 700,
+      "custody": "entity:ranch"
+    },
+    {
+      "class": "official.substance.hay",
+      "count": 24,
+      "custody": "entity:ranch"
+    },
+    {
+      "class": "official.substance.egg",
+      "count": 2,
+      "custody": "entity:ranch"
+    },
+    {
+      "class": "official.substance.bread",
+      "count": 4,
+      "custody": "owner:marnie"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 20,
+      "custody": "owner:shane"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:shane"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:gus"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 900,
+      "custody": "entity:saloon"
+    },
+    {
+      "class": "official.substance.beer",
+      "count": 24,
+      "custody": "entity:saloon"
+    },
+    {
+      "class": "official.substance.soup",
+      "count": 12,
+      "custody": "entity:saloon"
+    },
+    {
+      "class": "official.substance.meal",
+      "count": 8,
+      "custody": "entity:saloon"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 500,
+      "custody": "owner:clint"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:clint"
+    },
+    {
+      "class": "official.substance.copper_ore",
+      "count": 4,
+      "custody": "owner:clint"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 180,
+      "custody": "owner:leah"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:leah"
+    },
+    {
+      "class": "official.substance.wood",
+      "count": 8,
+      "custody": "owner:leah"
+    },
+    {
+      "class": "official.substance.salad",
+      "count": 3,
+      "custody": "owner:leah"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 25,
+      "custody": "owner:penny"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:penny"
+    },
+    {
+      "class": "official.substance.gold",
+      "count": 350,
+      "custody": "owner:lewis"
+    },
+    {
+      "class": "official.substance.stamina",
+      "count": 100,
+      "custody": "owner:lewis"
+    },
+    {
+      "class": "official.substance.bread",
+      "count": 2,
+      "custody": "owner:lewis"
+    }
+  ],
+  "genesis_instances": [
+    {
+      "class": "official.device.hoe",
+      "custody": "owner:farmer",
+      "attrs": {
+        "depreciation": "0"
+      }
+    },
+    {
+      "class": "official.device.watering_can",
+      "custody": "owner:farmer",
+      "attrs": {
+        "depreciation": "0"
+      }
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.empty_plot",
+      "custody": "owner:farmer",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.chicken",
+      "custody": "owner:marnie",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.chicken",
+      "custody": "owner:marnie",
+      "attrs": {}
+    },
+    {
+      "class": "official.device.chicken",
+      "custody": "owner:marnie",
+      "attrs": {}
+    }
+  ],
+  "accounts": [],
+  "field_registry": {
+    "account": {},
+    "instance_attr": {
+      "depreciation": "bigint"
+    }
+  }
+}

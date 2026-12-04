@@ -1,0 +1,188 @@
+{
+  "note": "day finished",
+  "day": 4,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 1100296,
+  "mindStats": {
+    "calls": 76,
+    "byStatus": {
+      "ok": 76
+    },
+    "totalMs": 2048721,
+    "avgMs": 26957,
+    "tokens": 4640146,
+    "memoryChangedRuns": 32,
+    "used": {
+      "total": 76,
+      "decide": 32,
+      "reflect": 32,
+      "speak": 12
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 76,
+  "memory": {
+    "day": 4,
+    "at": "2026-12-02T11:15:53.108Z",
+    "totalBytes": 22204,
+    "npcs": {
+      "pierre": {
+        "bytes": 2369,
+        "files": {
+          "memories.md": 466,
+          "profile.md": 552,
+          "relationships.md": 1351
+        }
+      },
+      "marnie": {
+        "bytes": 2754,
+        "files": {
+          "memories.md": 755,
+          "profile.md": 595,
+          "relationships.md": 1404
+        }
+      },
+      "shane": {
+        "bytes": 2573,
+        "files": {
+          "memories.md": 868,
+          "profile.md": 526,
+          "relationships.md": 1179
+        }
+      },
+      "gus": {
+        "bytes": 2867,
+        "files": {
+          "memories.md": 855,
+          "profile.md": 531,
+          "relationships.md": 1481
+        }
+      },
+      "clint": {
+        "bytes": 2807,
+        "files": {
+          "memories.md": 1247,
+          "profile.md": 519,
+          "relationships.md": 1041
+        }
+      },
+      "leah": {
+        "bytes": 2768,
+        "files": {
+          "memories.md": 1058,
+          "profile.md": 496,
+          "relationships.md": 1214
+        }
+      },
+      "penny": {
+        "bytes": 2536,
+        "files": {
+          "memories.md": 1298,
+          "profile.md": 501,
+          "relationships.md": 737
+        }
+      },
+      "lewis": {
+        "bytes": 3530,
+        "files": {
+          "memories.md": 1452,
+          "profile.md": 519,
+          "relationships.md": 1559
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 3,
+    "persuade_refused": 2,
+    "invite_declined": 3,
+    "invite_accepted": 6,
+    "invite_missed": 1,
+    "meeting_arranged": 2,
+    "art_bought": 2,
+    "lesson_taken": 2,
+    "drink_together": 2,
+    "secret_meeting": 1,
+    "ranch_neglected": 2,
+    "drinking_streak": 2,
+    "exhibit_attended": 1
+  },
+  "lastIntents": [
+    {
+      "day": 4,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "连着两天没见着格斯，货和钱没动，今天先守店。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "他昨夜宿醉上工，少了一枚蛋，今早我看着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "蛋少了一枚。不认错，但今晚想忍一忍。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "连着几天先顾店，谢恩的事挂着，今天看着他，汤也备着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天没自己走成，今天还是守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "手里还剩一件，卖得动，今天再拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课酬够几天，朋友刚上过课，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "出了农场就该当没这回事，今天少冒险。",
+      "source": "cursor"
+    }
+  ]
+}

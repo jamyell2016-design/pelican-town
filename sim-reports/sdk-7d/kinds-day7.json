@@ -1,0 +1,20 @@
+{
+  "persuade_refused": 5,
+  "invite_accepted": 9,
+  "meeting_arranged": 2,
+  "exhibit_attended": 3,
+  "wander": 4,
+  "drink_together": 3,
+  "secret_meeting": 2,
+  "persuade_accepted": 1,
+  "invite_declined": 9,
+  "invite_missed": 2,
+  "promise_kept": 1,
+  "goods_accepted": 1,
+  "art_bought": 2,
+  "meeting_declined": 1,
+  "ranch_neglected": 3,
+  "drinking_streak": 3,
+  "lesson_taken": 1,
+  "shift_missed": 1
+}

@@ -1,0 +1,71 @@
+{
+  "day": 13,
+  "at": "2026-12-02T12:03:36.038Z",
+  "totalBytes": 37634,
+  "npcs": {
+    "pierre": {
+      "bytes": 2756,
+      "files": {
+        "memories.md": 839,
+        "profile.md": 561,
+        "relationships.md": 1356
+      }
+    },
+    "marnie": {
+      "bytes": 4799,
+      "files": {
+        "memories.md": 2814,
+        "profile.md": 577,
+        "relationships.md": 1408
+      }
+    },
+    "shane": {
+      "bytes": 5454,
+      "files": {
+        "memories.md": 3765,
+        "profile.md": 505,
+        "relationships.md": 1184
+      }
+    },
+    "gus": {
+      "bytes": 4422,
+      "files": {
+        "memories.md": 2414,
+        "profile.md": 522,
+        "relationships.md": 1486
+      }
+    },
+    "clint": {
+      "bytes": 4586,
+      "files": {
+        "memories.md": 3014,
+        "profile.md": 528,
+        "relationships.md": 1044
+      }
+    },
+    "leah": {
+      "bytes": 4870,
+      "files": {
+        "memories.md": 3156,
+        "profile.md": 496,
+        "relationships.md": 1218
+      }
+    },
+    "penny": {
+      "bytes": 4778,
+      "files": {
+        "memories.md": 3642,
+        "profile.md": 495,
+        "relationships.md": 641
+      }
+    },
+    "lewis": {
+      "bytes": 5969,
+      "files": {
+        "memories.md": 3874,
+        "profile.md": 531,
+        "relationships.md": 1564
+      }
+    }
+  }
+}

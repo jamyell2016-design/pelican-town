@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "layer": "official",
+  "inputs": [
+    {
+      "selector": {
+        "class": "official.substance.gold",
+        "count": "60"
+      },
+      "role": "fee"
+    }
+  ],
+  "entity_provides": [
+    {
+      "class": "official.substance.egg",
+      "count": "1"
+    }
+  ],
+  "outputs": [],
+  "guards": [
+    {
+      "kind": "co_location"
+    }
+  ],
+  "effects": [],
+  "params": {},
+  "required_context": [],
+  "rule_id": "official.exchange.ranch_buy_egg.v1",
+  "verb": "exchange",
+  "mounted_on": "entity"
+}

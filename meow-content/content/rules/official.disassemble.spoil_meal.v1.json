@@ -1,0 +1,32 @@
+{
+  "version": "1",
+  "layer": "official",
+  "inputs": [
+    {
+      "selector": {
+        "class": "official.substance.meal",
+        "count": "1"
+      },
+      "role": "material"
+    }
+  ],
+  "entity_provides": [],
+  "outputs": [
+    {
+      "class": "official.substance.spoiled_meal",
+      "count": "1"
+    }
+  ],
+  "guards": [
+    {
+      "kind": "age_over",
+      "ticks": "32"
+    }
+  ],
+  "effects": [],
+  "params": {},
+  "required_context": [],
+  "rule_id": "official.disassemble.spoil_meal.v1",
+  "verb": "disassemble",
+  "mounted_on": "portable"
+}

@@ -1,0 +1,27 @@
+{
+  "version": "1",
+  "layer": "official",
+  "inputs": [
+    {
+      "selector": {
+        "open": true,
+        "max_mass": "100000",
+        "max_count": "1000"
+      },
+      "role": "cargo"
+    }
+  ],
+  "entity_provides": [],
+  "outputs": [],
+  "guards": [],
+  "effects": [],
+  "params": {
+    "escrow_timeout_ticks": "32"
+  },
+  "required_context": [
+    "ask"
+  ],
+  "rule_id": "official.trade.offer.v1",
+  "verb": "offer",
+  "mounted_on": "portable"
+}

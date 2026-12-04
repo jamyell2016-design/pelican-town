@@ -1,0 +1,3846 @@
+{
+  "goldConserved": true,
+  "mindStats": {
+    "calls": 265,
+    "byStatus": {
+      "ok": 263,
+      "timeout": 2
+    },
+    "totalMs": 6806873,
+    "avgMs": 25686,
+    "tokens": 38172186,
+    "memoryChangedRuns": 111,
+    "used": {
+      "total": 265,
+      "decide": 113,
+      "reflect": 112,
+      "speak": 40
+    },
+    "agents": []
+  },
+  "kinds": {
+    "wander": 10,
+    "persuade_refused": 9,
+    "invite_declined": 7,
+    "invite_accepted": 19,
+    "invite_missed": 3,
+    "meeting_arranged": 5,
+    "art_bought": 4,
+    "lesson_taken": 4,
+    "drink_together": 10,
+    "secret_meeting": 4,
+    "ranch_neglected": 7,
+    "drinking_streak": 9,
+    "exhibit_attended": 2,
+    "shifts_cut": 2,
+    "sell_refused": 1,
+    "rumor_started": 1,
+    "gossip": 7,
+    "tab_given": 1,
+    "shifts_resumed": 2,
+    "goods_accepted": 2,
+    "tab_repaid": 1,
+    "sale_refused": 1,
+    "secret_witnessed": 1,
+    "secret_promised": 1
+  },
+  "intents": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "第一天早上店里没人，先守柜台、盘点货。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "谢恩就在牧场，今早先盯着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "人就在牧场，不想跟玛妮多话，干活就行。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "早上店里空着，存货齐，先把酒馆撑热闹。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "早上铺里有铜矿，就该守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "不敢公开展，靠卖木雕过日子，先把作品卖出去。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "钱不多，靠教课过活，得找人来上课。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "一天才起头，想找空私下见玛妮。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "pierre",
+      "id": "seek_company",
+      "reason": "昨天答应格斯没去，今天得找他把话圆上。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋攒了五枚，手头又紧，今天先拿去换成钱。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "她昨天劝过酒，今天更不想开口，干活就行。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨天有人爽约，店还是得开口邀人，先把位子坐满。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "铜矿还在手里，人多的地方昨天就够了。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两件木雕还攥在手里，钱没动，今天得卖出去。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天邀课被拒，今天先别张罗，一个人待着。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "lewis",
+      "id": "patronize_arts",
+      "reason": "广场上有莉亚，买件木雕也算给镇上长脸。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "pierre",
+      "id": "seek_company",
+      "reason": "昨天没碰上格斯，欠的话今天还得当面说。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆到八枚，钱更紧，今天先拿去卖掉。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "少说话昨天就过了，今天还是自己干活。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨天克林特肯坐，今天还是开门邀人，婉拒就不勉强。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "昨天被拉去，自己说不清。今天想自己走出铺子。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "镇长买走一件，手里还有两件，今天继续卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "课酬到手，心里踏实些，可还得再找人上课。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "她应了牧场的约，得找没人的时候去。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "连着两天没见着格斯，货和钱没动，今天先守店。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "他昨夜宿醉上工，少了一枚蛋，今早我看着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "蛋少了一枚。不认错，但今晚想忍一忍。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "连着几天先顾店，谢恩的事挂着，今天看着他，汤也备着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天没自己走成，今天还是守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "手里还剩一件，卖得动，今天再拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课酬够几天，朋友刚上过课，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "出了农场就该当没这回事，今天少冒险。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "店空着，怕大公司抢客人，得找镇长说上话。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆了十一枚，钱只剩三百八，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "昨晚没忍住，她又劝。心里堵，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "昨天汤没送出去，谢恩的事不能只搁心里，今天还看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "自己走不出去。守着炉子，格斯来拉再说。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "镇长看过，心里亮了一点，今天还想让人看见。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "昨天没上课，心里有点空，今天想再找人来学。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "农场的事搁着。今天照旧少冒险，当个寻常镇长。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天没见着镇长，货还压着，今天先把店守住。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十二枚蛋堆着，钱只剩三百，今天得卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "连着五天了，堵没散。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "店昨晚热闹了，汤还没给谢恩。今天还是先看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "昨晚没人来拉，铺子空了一晚。今天想自己走到门口。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "昨天没看成。佩妮在，作品还在手里，想给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天答应了却没来，今天不想追问，也不再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "爽约比冒险更丢面子。佩妮在，我今天该露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "守店没人来，大公司的事得当面跟镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十二枚蛋还在，钱只剩二百二，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "这两天没班，人更堵。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨晚话已点到，今天不追。店照开，人来了就招呼。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天步子还是别人的。今天守着炉子就好。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两天没看成，心里淡了。两件还在手里，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课约不敢再当真，人就在眼前，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "佩妮的课还没补上。她在广场，我今天该露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天蛋没收成，货还压着，今天守柜台看收什么。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆到十五枚，钱还是二百二，再去试试。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "钱少了，班也停着。堵着，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "少喝的话两回了，到此为止。今天只把店招呼热闹。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "又空了一晚，松快没留住。今天想自己走到门口。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两件还在手里。传闻只半信，今天还是拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课约不敢当真，闲话也不想讲，今天还是不张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "光想没用。佩妮就在广场，今天得真露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "门没响，货没动。大公司的事今天得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十八枚蛋堆着，钱还停在二百二，今天再卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "班恢复了，账今晚要结。想忍一忍，别再记账。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "谢恩的账今天傍晚到期，话已说清。店照开，少喝的事不提。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天说要出门，脚没动，更空。今天守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "传闻说过了。两件还在手里，今天专心拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天不该讲那句话，今天想少见人、少开口。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "玛妮的名字进了传闻。今天少说话，绝不能附和。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天花了钱，多了八个蛋，今天守店把货看住。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "夜里他又宿醉，少了三枚蛋。今早我看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "昨晚没忍住。身上没酒，账刚清，今晚再忍忍。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "账清了。今天还是开门邀人，婉拒就放过。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "昨天推了格斯，人更紧。今天别特意守，也别硬出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "还剩一件。昨天卖得出去，今天把这件也拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天刚上完课，课酬也够，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "口袋空了，木雕不能再买。佩妮的课还欠着，今天得露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "蛋摆了一天没卖出。大公司的事得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "嘴又漏了。谢恩歇班在家，我今天少出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "又停班了。忍了也没用，心里堵，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "木雕摆上了。今天还是开门，婉拒的不拉。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "昨天答应了就松了。今天照旧，话还是不外传。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "格斯买走一件，心里松了。手里这件，今天也拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "歇了一天有点空，对着肯来的朋友，还想再教一节。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "昨天杂货店太险。今天少冒险，别再被人撞见。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "谢恩在传拒货的话。今天守柜台，少出去添嘴。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "谢恩还歇着，蛋只有三枚。今天照常过。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "班还停着。格斯不卖也堵。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "话他不接，啤酒我没卖。今天看着他，汤备着，少念。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "格斯的邀推了两次。今天别死守在炉后。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "昨天没卖成，课酬付了。手里两件，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天莉亚刚上过课，课酬够用，今天先不张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "安稳不等于补课。佩妮在广场，今天得真露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "木雕和蛋都压着，钱又少了。今天继续守柜台。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "marnie",
+      "id": "meet_lewis",
+      "reason": "刘易斯约在酒馆，我应了，想私下见他，得瞒着。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "班恢复了，也不谢。堵还在，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "昨天想看着他，硬凑不上。今天店照开，不特意找人。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天说要出门，脚还在炉边。今天守着。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "手里还剩一件。佩妮还没看过，今天想给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "昨天没上课有点空，对着肯来的朋友，还想再教一节。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "酒馆太敞，不该私下见。今天少冒险，别被人撞见。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "连着守店货不动。大公司的事今天得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "格斯知道了。今天少出门，少说话，这事瞒着。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "堵是轻了点。酒在手里，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "答应了的话烂在肚子里。今天店照开，不找人说话。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "答应了也没松。今天不硬守，也不硬出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "镇长又看了，心里亮着。佩妮还没看过，今天给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天他没钱没应下，我不追问，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "酒馆那场得装作没有。口袋空，今天少冒险。",
+      "source": "cursor"
+    }
+  ],
+  "snaps": [
+    {
+      "day": 1,
+      "rel": {
+        "marnie>shane": [
+          80,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          75,
+          60,
+          9
+        ],
+        "marnie>lewis": [
+          60,
+          60,
+          0
+        ],
+        "lewis>marnie": [
+          62,
+          60,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          0
+        ],
+        "leah>penny": [
+          40,
+          50,
+          0
+        ],
+        "penny>leah": [
+          40,
+          50,
+          0
+        ],
+        "leah>gus": [
+          35,
+          45,
+          0
+        ],
+        "gus>leah": [
+          30,
+          45,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          5
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          7
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          40,
+          55,
+          0
+        ],
+        "gus>clint": [
+          42,
+          55,
+          0
+        ],
+        "clint>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          28,
+          50,
+          0
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>penny": [
+          30,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          25,
+          45,
+          0
+        ],
+        "lewis>leah": [
+          30,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          46,
+          6
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 55,
+          "stress": 42,
+          "reliability": 85,
+          "gold": 620
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 59,
+          "reliability": 45,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 56,
+          "stress": 32,
+          "reliability": 80,
+          "gold": 980
+        },
+        "clint": {
+          "mood": 45,
+          "stress": 40,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 55,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 180
+        },
+        "penny": {
+          "mood": 49,
+          "stress": 47,
+          "reliability": 80,
+          "gold": 25
+        },
+        "lewis": {
+          "mood": 55,
+          "stress": 40,
+          "reliability": 65,
+          "gold": 350
+        }
+      }
+    },
+    {
+      "day": 2,
+      "rel": {
+        "marnie>shane": [
+          84,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          87,
+          60,
+          8
+        ],
+        "marnie>lewis": [
+          60,
+          60,
+          0
+        ],
+        "lewis>marnie": [
+          62,
+          60,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          0
+        ],
+        "leah>penny": [
+          40,
+          50,
+          0
+        ],
+        "penny>leah": [
+          40,
+          50,
+          0
+        ],
+        "leah>gus": [
+          35,
+          45,
+          0
+        ],
+        "gus>leah": [
+          30,
+          45,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          4
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          7
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          44,
+          55,
+          0
+        ],
+        "gus>clint": [
+          46,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          27,
+          50,
+          2
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          38,
+          52,
+          0
+        ],
+        "lewis>penny": [
+          38,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          31,
+          45,
+          0
+        ],
+        "lewis>leah": [
+          36,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          46,
+          5
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 55,
+          "stress": 42,
+          "reliability": 85,
+          "gold": 540
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 60,
+          "reliability": 45,
+          "gold": 60
+        },
+        "gus": {
+          "mood": 58,
+          "stress": 33,
+          "reliability": 80,
+          "gold": 1020
+        },
+        "clint": {
+          "mood": 48,
+          "stress": 37,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 59,
+          "stress": 33,
+          "reliability": 70,
+          "gold": 280
+        },
+        "penny": {
+          "mood": 53,
+          "stress": 44,
+          "reliability": 80,
+          "gold": 75
+        },
+        "lewis": {
+          "mood": 54,
+          "stress": 42,
+          "reliability": 65,
+          "gold": 200
+        }
+      }
+    },
+    {
+      "day": 3,
+      "rel": {
+        "marnie>shane": [
+          84,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          87,
+          60,
+          8
+        ],
+        "marnie>lewis": [
+          63,
+          62,
+          0
+        ],
+        "lewis>marnie": [
+          65,
+          62,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          0
+        ],
+        "leah>penny": [
+          48,
+          50,
+          0
+        ],
+        "penny>leah": [
+          53,
+          52,
+          0
+        ],
+        "leah>gus": [
+          35,
+          45,
+          0
+        ],
+        "gus>leah": [
+          30,
+          45,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          4
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          6
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          44,
+          55,
+          0
+        ],
+        "gus>clint": [
+          46,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          27,
+          50,
+          2
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          37,
+          52,
+          0
+        ],
+        "lewis>penny": [
+          38,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          37,
+          45,
+          0
+        ],
+        "lewis>leah": [
+          42,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          46,
+          5
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 61,
+          "stress": 37,
+          "reliability": 85,
+          "gold": 460
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 62,
+          "reliability": 44,
+          "gold": 60
+        },
+        "gus": {
+          "mood": 58,
+          "stress": 32,
+          "reliability": 80,
+          "gold": 1100
+        },
+        "clint": {
+          "mood": 47,
+          "stress": 38,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 62,
+          "stress": 31,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 56,
+          "stress": 42,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 60,
+          "stress": 37,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 4,
+      "rel": {
+        "marnie>shane": [
+          84,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          86,
+          60,
+          11
+        ],
+        "marnie>lewis": [
+          63,
+          62,
+          0
+        ],
+        "lewis>marnie": [
+          65,
+          62,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          0
+        ],
+        "leah>penny": [
+          48,
+          50,
+          0
+        ],
+        "penny>leah": [
+          52,
+          52,
+          0
+        ],
+        "leah>gus": [
+          35,
+          45,
+          0
+        ],
+        "gus>leah": [
+          30,
+          45,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          4
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          6
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          48,
+          55,
+          0
+        ],
+        "gus>clint": [
+          50,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          27,
+          50,
+          2
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          37,
+          52,
+          0
+        ],
+        "lewis>penny": [
+          38,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          41,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          44,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          47,
+          4
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 60,
+          "stress": 40,
+          "reliability": 85,
+          "gold": 380
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 67,
+          "reliability": 43,
+          "gold": 100
+        },
+        "gus": {
+          "mood": 61,
+          "stress": 32,
+          "reliability": 80,
+          "gold": 1140
+        },
+        "clint": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 66,
+          "stress": 30,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 54,
+          "stress": 43,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 60,
+          "stress": 37,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 5,
+      "rel": {
+        "marnie>shane": [
+          88,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          98,
+          60,
+          11
+        ],
+        "marnie>lewis": [
+          63,
+          62,
+          0
+        ],
+        "lewis>marnie": [
+          65,
+          62,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          0
+        ],
+        "leah>penny": [
+          48,
+          50,
+          0
+        ],
+        "penny>leah": [
+          52,
+          52,
+          0
+        ],
+        "leah>gus": [
+          39,
+          45,
+          0
+        ],
+        "gus>leah": [
+          34,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          3
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          6
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          48,
+          55,
+          0
+        ],
+        "gus>clint": [
+          50,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          25,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          27,
+          50,
+          2
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          37,
+          48,
+          6
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          41,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          44,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          47,
+          4
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 58,
+          "stress": 40,
+          "reliability": 85,
+          "gold": 300
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 69,
+          "reliability": 43,
+          "gold": 100
+        },
+        "gus": {
+          "mood": 63,
+          "stress": 31,
+          "reliability": 80,
+          "gold": 1220
+        },
+        "clint": {
+          "mood": 49,
+          "stress": 36,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 66,
+          "stress": 28,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 49,
+          "stress": 46,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 59,
+          "stress": 38,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 6,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          97,
+          60,
+          14
+        ],
+        "marnie>lewis": [
+          66,
+          64,
+          0
+        ],
+        "lewis>marnie": [
+          68,
+          64,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          4
+        ],
+        "leah>penny": [
+          47,
+          50,
+          0
+        ],
+        "penny>leah": [
+          52,
+          52,
+          0
+        ],
+        "leah>gus": [
+          39,
+          45,
+          0
+        ],
+        "gus>leah": [
+          34,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          3
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          5
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          0
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          49,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          29,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          31,
+          51,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          37,
+          48,
+          5
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          41,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          44,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          50,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          47,
+          4
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 64,
+          "stress": 38,
+          "reliability": 85,
+          "gold": 220
+        },
+        "shane": {
+          "mood": 40,
+          "stress": 77,
+          "reliability": 42,
+          "gold": 100
+        },
+        "gus": {
+          "mood": 65,
+          "stress": 33,
+          "reliability": 80,
+          "gold": 1300
+        },
+        "clint": {
+          "mood": 51,
+          "stress": 34,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 63,
+          "stress": 30,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 53,
+          "stress": 42,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 66,
+          "stress": 34,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 7,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          97,
+          58,
+          16
+        ],
+        "marnie>lewis": [
+          66,
+          63,
+          0
+        ],
+        "lewis>marnie": [
+          68,
+          63,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          8
+        ],
+        "leah>penny": [
+          47,
+          50,
+          0
+        ],
+        "penny>leah": [
+          52,
+          52,
+          0
+        ],
+        "leah>gus": [
+          39,
+          45,
+          0
+        ],
+        "gus>leah": [
+          34,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          3
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          5
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          3
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          49,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          29,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          31,
+          51,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          37,
+          48,
+          5
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          40,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          44,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          47,
+          4
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 58,
+          "stress": 40,
+          "reliability": 85,
+          "gold": 220
+        },
+        "shane": {
+          "mood": 37,
+          "stress": 83,
+          "reliability": 41,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 63,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 1380
+        },
+        "clint": {
+          "mood": 49,
+          "stress": 36,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 61,
+          "stress": 31,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 52,
+          "stress": 43,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 63,
+          "stress": 36,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 8,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          96,
+          58,
+          19
+        ],
+        "marnie>lewis": [
+          65,
+          63,
+          0
+        ],
+        "lewis>marnie": [
+          67,
+          63,
+          0
+        ],
+        "gus>shane": [
+          45,
+          50,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          8
+        ],
+        "leah>penny": [
+          47,
+          50,
+          0
+        ],
+        "penny>leah": [
+          52,
+          52,
+          0
+        ],
+        "leah>gus": [
+          39,
+          45,
+          0
+        ],
+        "gus>leah": [
+          34,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          44,
+          3
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          4
+        ],
+        "marnie>pierre": [
+          30,
+          50,
+          3
+        ],
+        "pierre>marnie": [
+          28,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          49,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          29,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          31,
+          51,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          36,
+          48,
+          4
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          40,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          43,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          28,
+          47,
+          3
+        ],
+        "pierre>gus": [
+          28,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          39,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 70,
+          "gold": 2000
+        },
+        "marnie": {
+          "mood": 58,
+          "stress": 43,
+          "reliability": 85,
+          "gold": 220
+        },
+        "shane": {
+          "mood": 38,
+          "stress": 84,
+          "reliability": 40,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 65,
+          "stress": 34,
+          "reliability": 80,
+          "gold": 1380
+        },
+        "clint": {
+          "mood": 48,
+          "stress": 37,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 60,
+          "stress": 32,
+          "reliability": 70,
+          "gold": 330
+        },
+        "penny": {
+          "mood": 54,
+          "stress": 41,
+          "reliability": 80,
+          "gold": 125
+        },
+        "lewis": {
+          "mood": 61,
+          "stress": 37,
+          "reliability": 65,
+          "gold": 100
+        }
+      }
+    },
+    {
+      "day": 9,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          96,
+          58,
+          18
+        ],
+        "marnie>lewis": [
+          65,
+          63,
+          0
+        ],
+        "lewis>marnie": [
+          67,
+          63,
+          0
+        ],
+        "gus>shane": [
+          45,
+          53,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          7
+        ],
+        "leah>penny": [
+          55,
+          50,
+          0
+        ],
+        "penny>leah": [
+          64,
+          53,
+          0
+        ],
+        "leah>gus": [
+          39,
+          45,
+          0
+        ],
+        "gus>leah": [
+          34,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          44,
+          3
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          4
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          48,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          29,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          31,
+          51,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          36,
+          48,
+          4
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          46,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          49,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          48,
+          3
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          39,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 53,
+          "stress": 32,
+          "reliability": 70,
+          "gold": 1680
+        },
+        "marnie": {
+          "mood": 57,
+          "stress": 42,
+          "reliability": 85,
+          "gold": 460
+        },
+        "shane": {
+          "mood": 38,
+          "stress": 82,
+          "reliability": 40,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 64,
+          "stress": 34,
+          "reliability": 80,
+          "gold": 1460
+        },
+        "clint": {
+          "mood": 47,
+          "stress": 38,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 62,
+          "stress": 31,
+          "reliability": 70,
+          "gold": 380
+        },
+        "penny": {
+          "mood": 57,
+          "stress": 39,
+          "reliability": 80,
+          "gold": 175
+        },
+        "lewis": {
+          "mood": 60,
+          "stress": 38,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    },
+    {
+      "day": 10,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          96,
+          58,
+          21
+        ],
+        "marnie>lewis": [
+          68,
+          65,
+          0
+        ],
+        "lewis>marnie": [
+          70,
+          65,
+          0
+        ],
+        "gus>shane": [
+          45,
+          53,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          7
+        ],
+        "leah>penny": [
+          54,
+          50,
+          0
+        ],
+        "penny>leah": [
+          64,
+          53,
+          0
+        ],
+        "leah>gus": [
+          44,
+          45,
+          0
+        ],
+        "gus>leah": [
+          39,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          44,
+          2
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          4
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          48,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          33,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          35,
+          52,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          36,
+          48,
+          4
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          45,
+          47,
+          0
+        ],
+        "lewis>leah": [
+          48,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          48,
+          3
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          0
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 52,
+          "stress": 33,
+          "reliability": 70,
+          "gold": 1680
+        },
+        "marnie": {
+          "mood": 62,
+          "stress": 39,
+          "reliability": 85,
+          "gold": 380
+        },
+        "shane": {
+          "mood": 39,
+          "stress": 83,
+          "reliability": 39,
+          "gold": 60
+        },
+        "gus": {
+          "mood": 62,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 1400
+        },
+        "clint": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 64,
+          "stress": 29,
+          "reliability": 70,
+          "gold": 480
+        },
+        "penny": {
+          "mood": 55,
+          "stress": 41,
+          "reliability": 80,
+          "gold": 175
+        },
+        "lewis": {
+          "mood": 67,
+          "stress": 34,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    },
+    {
+      "day": 11,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          95,
+          56,
+          22
+        ],
+        "marnie>lewis": [
+          68,
+          65,
+          0
+        ],
+        "lewis>marnie": [
+          70,
+          65,
+          0
+        ],
+        "gus>shane": [
+          45,
+          53,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          14
+        ],
+        "leah>penny": [
+          62,
+          50,
+          0
+        ],
+        "penny>leah": [
+          76,
+          55,
+          0
+        ],
+        "leah>gus": [
+          44,
+          45,
+          0
+        ],
+        "gus>leah": [
+          39,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          2
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          4
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          47,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          32,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          35,
+          52,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          36,
+          48,
+          4
+        ],
+        "lewis>penny": [
+          37,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          45,
+          46,
+          0
+        ],
+        "lewis>leah": [
+          48,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          25,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          25,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          48,
+          3
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          2
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 49,
+          "stress": 36,
+          "reliability": 70,
+          "gold": 1680
+        },
+        "marnie": {
+          "mood": 61,
+          "stress": 39,
+          "reliability": 85,
+          "gold": 380
+        },
+        "shane": {
+          "mood": 32,
+          "stress": 87,
+          "reliability": 39,
+          "gold": 60
+        },
+        "gus": {
+          "mood": 60,
+          "stress": 37,
+          "reliability": 80,
+          "gold": 1400
+        },
+        "clint": {
+          "mood": 49,
+          "stress": 36,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 62,
+          "stress": 31,
+          "reliability": 70,
+          "gold": 430
+        },
+        "penny": {
+          "mood": 58,
+          "stress": 40,
+          "reliability": 80,
+          "gold": 225
+        },
+        "lewis": {
+          "mood": 64,
+          "stress": 35,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    },
+    {
+      "day": 12,
+      "rel": {
+        "marnie>shane": [
+          87,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          95,
+          57,
+          21
+        ],
+        "marnie>lewis": [
+          68,
+          65,
+          0
+        ],
+        "lewis>marnie": [
+          70,
+          65,
+          0
+        ],
+        "gus>shane": [
+          45,
+          53,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          13
+        ],
+        "leah>penny": [
+          62,
+          50,
+          0
+        ],
+        "penny>leah": [
+          75,
+          55,
+          0
+        ],
+        "leah>gus": [
+          44,
+          45,
+          0
+        ],
+        "gus>leah": [
+          39,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          2
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          3
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          47,
+          55,
+          0
+        ],
+        "gus>clint": [
+          47,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          32,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          34,
+          52,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          35,
+          48,
+          3
+        ],
+        "lewis>penny": [
+          36,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          44,
+          46,
+          0
+        ],
+        "lewis>leah": [
+          48,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          26,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          26,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          48,
+          3
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          2
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 36,
+          "reliability": 70,
+          "gold": 1580
+        },
+        "marnie": {
+          "mood": 59,
+          "stress": 40,
+          "reliability": 85,
+          "gold": 380
+        },
+        "shane": {
+          "mood": 34,
+          "stress": 80,
+          "reliability": 39,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 60,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 1440
+        },
+        "clint": {
+          "mood": 48,
+          "stress": 37,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 60,
+          "stress": 32,
+          "reliability": 70,
+          "gold": 530
+        },
+        "penny": {
+          "mood": 56,
+          "stress": 41,
+          "reliability": 80,
+          "gold": 225
+        },
+        "lewis": {
+          "mood": 62,
+          "stress": 36,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    },
+    {
+      "day": 13,
+      "rel": {
+        "marnie>shane": [
+          86,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          94,
+          57,
+          19
+        ],
+        "marnie>lewis": [
+          71,
+          66,
+          0
+        ],
+        "lewis>marnie": [
+          73,
+          66,
+          0
+        ],
+        "gus>shane": [
+          45,
+          52,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          12
+        ],
+        "leah>penny": [
+          61,
+          50,
+          0
+        ],
+        "penny>leah": [
+          74,
+          55,
+          0
+        ],
+        "leah>gus": [
+          44,
+          45,
+          0
+        ],
+        "gus>leah": [
+          39,
+          46,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          2
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          3
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          46,
+          55,
+          0
+        ],
+        "gus>clint": [
+          47,
+          56,
+          0
+        ],
+        "clint>lewis": [
+          32,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          34,
+          52,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          34,
+          48,
+          5
+        ],
+        "lewis>penny": [
+          36,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          49,
+          48,
+          0
+        ],
+        "lewis>leah": [
+          50,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          26,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          26,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          48,
+          2
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          2
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 36,
+          "reliability": 70,
+          "gold": 1580
+        },
+        "marnie": {
+          "mood": 64,
+          "stress": 35,
+          "reliability": 85,
+          "gold": 300
+        },
+        "shane": {
+          "mood": 36,
+          "stress": 75,
+          "reliability": 39,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 60,
+          "stress": 34,
+          "reliability": 80,
+          "gold": 1520
+        },
+        "clint": {
+          "mood": 47,
+          "stress": 38,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 65,
+          "stress": 30,
+          "reliability": 70,
+          "gold": 530
+        },
+        "penny": {
+          "mood": 53,
+          "stress": 43,
+          "reliability": 80,
+          "gold": 225
+        },
+        "lewis": {
+          "mood": 67,
+          "stress": 33,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    },
+    {
+      "day": 14,
+      "rel": {
+        "marnie>shane": [
+          86,
+          55,
+          0
+        ],
+        "shane>marnie": [
+          94,
+          57,
+          22
+        ],
+        "marnie>lewis": [
+          70,
+          66,
+          0
+        ],
+        "lewis>marnie": [
+          72,
+          66,
+          0
+        ],
+        "gus>shane": [
+          45,
+          52,
+          0
+        ],
+        "shane>gus": [
+          40,
+          50,
+          11
+        ],
+        "leah>penny": [
+          61,
+          50,
+          0
+        ],
+        "penny>leah": [
+          74,
+          54,
+          0
+        ],
+        "leah>gus": [
+          48,
+          45,
+          0
+        ],
+        "gus>leah": [
+          43,
+          47,
+          0
+        ],
+        "lewis>pierre": [
+          35,
+          45,
+          2
+        ],
+        "pierre>lewis": [
+          30,
+          40,
+          3
+        ],
+        "marnie>pierre": [
+          31,
+          50,
+          2
+        ],
+        "pierre>marnie": [
+          29,
+          50,
+          0
+        ],
+        "clint>gus": [
+          50,
+          55,
+          0
+        ],
+        "gus>clint": [
+          50,
+          57,
+          0
+        ],
+        "clint>lewis": [
+          32,
+          50,
+          0
+        ],
+        "lewis>clint": [
+          34,
+          52,
+          1
+        ],
+        "clint>shane": [
+          20,
+          45,
+          0
+        ],
+        "shane>clint": [
+          22,
+          45,
+          0
+        ],
+        "penny>lewis": [
+          34,
+          49,
+          5
+        ],
+        "lewis>penny": [
+          36,
+          50,
+          0
+        ],
+        "leah>lewis": [
+          48,
+          48,
+          0
+        ],
+        "lewis>leah": [
+          50,
+          50,
+          0
+        ],
+        "pierre>leah": [
+          26,
+          50,
+          0
+        ],
+        "leah>pierre": [
+          26,
+          49,
+          0
+        ],
+        "gus>pierre": [
+          32,
+          44,
+          8
+        ],
+        "pierre>gus": [
+          32,
+          50,
+          0
+        ],
+        "gus>marnie": [
+          25,
+          50,
+          0
+        ],
+        "marnie>gus": [
+          30,
+          55,
+          0
+        ],
+        "pierre>shane": [
+          10,
+          40,
+          2
+        ],
+        "shane>pierre": [
+          10,
+          40,
+          0
+        ]
+      },
+      "npc": {
+        "pierre": {
+          "mood": 50,
+          "stress": 36,
+          "reliability": 70,
+          "gold": 1580
+        },
+        "marnie": {
+          "mood": 62,
+          "stress": 39,
+          "reliability": 85,
+          "gold": 220
+        },
+        "shane": {
+          "mood": 37,
+          "stress": 76,
+          "reliability": 39,
+          "gold": 20
+        },
+        "gus": {
+          "mood": 61,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 1600
+        },
+        "clint": {
+          "mood": 50,
+          "stress": 35,
+          "reliability": 80,
+          "gold": 500
+        },
+        "leah": {
+          "mood": 65,
+          "stress": 29,
+          "reliability": 70,
+          "gold": 530
+        },
+        "penny": {
+          "mood": 52,
+          "stress": 44,
+          "reliability": 80,
+          "gold": 225
+        },
+        "lewis": {
+          "mood": 64,
+          "stress": 35,
+          "reliability": 65,
+          "gold": 0
+        }
+      }
+    }
+  ],
+  "wall": 4080705
+}

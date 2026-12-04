@@ -1,0 +1,200 @@
+{
+  "note": "day finished",
+  "day": 14,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 4080588,
+  "mindStats": {
+    "calls": 265,
+    "byStatus": {
+      "ok": 263,
+      "timeout": 2
+    },
+    "totalMs": 6806873,
+    "avgMs": 25686,
+    "tokens": 38172186,
+    "memoryChangedRuns": 111,
+    "used": {
+      "total": 265,
+      "decide": 113,
+      "reflect": 112,
+      "speak": 40
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 265,
+  "memory": {
+    "day": 14,
+    "at": "2026-12-02T12:05:33.400Z",
+    "totalBytes": 39088,
+    "npcs": {
+      "pierre": {
+        "bytes": 2907,
+        "files": {
+          "memories.md": 1023,
+          "profile.md": 528,
+          "relationships.md": 1356
+        }
+      },
+      "marnie": {
+        "bytes": 4861,
+        "files": {
+          "memories.md": 2861,
+          "profile.md": 592,
+          "relationships.md": 1408
+        }
+      },
+      "shane": {
+        "bytes": 5614,
+        "files": {
+          "memories.md": 3922,
+          "profile.md": 508,
+          "relationships.md": 1184
+        }
+      },
+      "gus": {
+        "bytes": 4762,
+        "files": {
+          "memories.md": 2763,
+          "profile.md": 513,
+          "relationships.md": 1486
+        }
+      },
+      "clint": {
+        "bytes": 4799,
+        "files": {
+          "memories.md": 3233,
+          "profile.md": 522,
+          "relationships.md": 1044
+        }
+      },
+      "leah": {
+        "bytes": 5160,
+        "files": {
+          "memories.md": 3425,
+          "profile.md": 517,
+          "relationships.md": 1218
+        }
+      },
+      "penny": {
+        "bytes": 4912,
+        "files": {
+          "memories.md": 3776,
+          "profile.md": 495,
+          "relationships.md": 641
+        }
+      },
+      "lewis": {
+        "bytes": 6073,
+        "files": {
+          "memories.md": 3978,
+          "profile.md": 531,
+          "relationships.md": 1564
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 10,
+    "persuade_refused": 9,
+    "invite_declined": 7,
+    "invite_accepted": 19,
+    "invite_missed": 3,
+    "meeting_arranged": 5,
+    "art_bought": 4,
+    "lesson_taken": 4,
+    "drink_together": 10,
+    "secret_meeting": 4,
+    "ranch_neglected": 7,
+    "drinking_streak": 9,
+    "exhibit_attended": 2,
+    "shifts_cut": 2,
+    "sell_refused": 1,
+    "rumor_started": 1,
+    "gossip": 7,
+    "tab_given": 1,
+    "shifts_resumed": 2,
+    "goods_accepted": 2,
+    "tab_repaid": 1,
+    "sale_refused": 1,
+    "secret_witnessed": 1,
+    "secret_promised": 1
+  },
+  "lastIntents": [
+    {
+      "day": 14,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "连着守店货不动。大公司的事今天得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "格斯知道了。今天少出门，少说话，这事瞒着。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "堵是轻了点。酒在手里，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "答应了的话烂在肚子里。今天店照开，不找人说话。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "答应了也没松。今天不硬守，也不硬出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "镇长又看了，心里亮着。佩妮还没看过，今天给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天他没钱没应下，我不追问，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 14,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "酒馆那场得装作没有。口袋空，今天少冒险。",
+      "source": "cursor"
+    }
+  ]
+}

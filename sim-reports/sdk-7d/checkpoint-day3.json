@@ -1,0 +1,187 @@
+{
+  "note": "day finished",
+  "day": 3,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 1,
+  "wallMsSoFar": 494472,
+  "mindStats": {
+    "calls": 56,
+    "byStatus": {
+      "ok": 56
+    },
+    "totalMs": 875710,
+    "avgMs": 15638,
+    "tokens": 2967127,
+    "memoryChangedRuns": 24,
+    "used": {
+      "total": 56,
+      "decide": 24,
+      "reflect": 24,
+      "speak": 8
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 56,
+  "memory": {
+    "day": 3,
+    "at": "2026-12-02T10:30:21.429Z",
+    "totalBytes": 20565,
+    "npcs": {
+      "pierre": {
+        "bytes": 2406,
+        "files": {
+          "memories.md": 488,
+          "profile.md": 567,
+          "relationships.md": 1351
+        }
+      },
+      "marnie": {
+        "bytes": 3005,
+        "files": {
+          "memories.md": 1048,
+          "profile.md": 553,
+          "relationships.md": 1404
+        }
+      },
+      "shane": {
+        "bytes": 2201,
+        "files": {
+          "memories.md": 515,
+          "profile.md": 508,
+          "relationships.md": 1178
+        }
+      },
+      "gus": {
+        "bytes": 2883,
+        "files": {
+          "memories.md": 862,
+          "profile.md": 540,
+          "relationships.md": 1481
+        }
+      },
+      "clint": {
+        "bytes": 2254,
+        "files": {
+          "memories.md": 679,
+          "profile.md": 534,
+          "relationships.md": 1041
+        }
+      },
+      "leah": {
+        "bytes": 2452,
+        "files": {
+          "memories.md": 706,
+          "profile.md": 532,
+          "relationships.md": 1214
+        }
+      },
+      "penny": {
+        "bytes": 2270,
+        "files": {
+          "memories.md": 1124,
+          "profile.md": 507,
+          "relationships.md": 639
+        }
+      },
+      "lewis": {
+        "bytes": 3094,
+        "files": {
+          "memories.md": 1013,
+          "profile.md": 522,
+          "relationships.md": 1559
+        }
+      }
+    }
+  },
+  "kinds": {
+    "persuade_refused": 1,
+    "invite_accepted": 4,
+    "meeting_arranged": 1,
+    "exhibit_attended": 1,
+    "wander": 3,
+    "drink_together": 2,
+    "secret_meeting": 1,
+    "persuade_accepted": 1,
+    "invite_declined": 5,
+    "invite_missed": 1,
+    "promise_kept": 1,
+    "goods_accepted": 1
+  },
+  "lastIntents": [
+    {
+      "day": 3,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "守了两天货没动。客人不是守出来的，今天去找镇长。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋攒到八只，钱更紧，今天得卖出去。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "昨晚忍完更闷，不是不想喝，今晚还想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨天场子冷，账也没动。先把店做热，他来了有地方坐。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "昨天推了格斯和刘易斯，今天想出去露个面。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "leah",
+      "id": "keep_to_self",
+      "reason": "镇长拒了，格斯的约也没去，今天想躲开人。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天被镇长婉拒，脸还热着，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "lewis",
+      "id": "patronize_arts",
+      "reason": "昨天推了莉亚的展示，今天该捧一捧她的作品。",
+      "source": "cursor"
+    }
+  ]
+}

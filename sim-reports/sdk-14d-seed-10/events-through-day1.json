@@ -1,0 +1,182 @@
+{
+  "day": 1,
+  "kinds": {
+    "invite_declined": 1,
+    "invite_accepted": 3,
+    "wander": 1,
+    "lesson_taken": 1,
+    "drink_together": 1
+  },
+  "events": [
+    {
+      "id": "ev_1",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "invite_declined",
+      "actors": [
+        "leah",
+        "penny"
+      ],
+      "text": "莉亚邀佩妮看她的作品展示，佩妮婉拒了。",
+      "p": 0.715,
+      "roll": 0.957,
+      "outcome": "exhibit",
+      "line": "没关系。不看也好，我自己还没看顺。"
+    },
+    {
+      "id": "ev_4",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.653,
+      "roll": 0.437,
+      "outcome": "lesson",
+      "line": "谢谢镇长。我……会准备好的。"
+    },
+    {
+      "id": "ev_7",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔答应了。",
+      "p": 0.653,
+      "roll": 0.607,
+      "outcome": "drink",
+      "line": "成，门开着，来了就有位子。"
+    },
+    {
+      "id": "ev_9",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "wander",
+      "actors": [
+        "lewis"
+      ],
+      "text": "刘易斯没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_12",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮答应了。",
+      "p": 0.54,
+      "roll": 0.376,
+      "outcome": "drink",
+      "line": "好，位子给你留着，慢慢来。"
+    },
+    {
+      "id": "ev_14",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_16",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "皮埃尔被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    }
+  ],
+  "intentLog": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "早上店里没人，种子和面包还在，先守柜台。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "谢恩就在牧场，他那样子我放心不下。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "心情差、压得慌，只想熬到晚上喝酒。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "早上店空、货齐，先把酒馆做热闹。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "早上铺里有铜矿，没人来，还是守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "不敢先摆出来给人看，卖木雕才是今天的底气。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "钱不多，只能靠教课，得找学生。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "patronize_arts",
+      "reason": "莉亚就在广场，正好体面地给镇上添点艺术气。",
+      "source": "cursor"
+    }
+  ],
+  "gold": {
+    "pierre": 2000,
+    "marnie": 620,
+    "shane": 20,
+    "gus": 980,
+    "clint": 500,
+    "leah": 180,
+    "penny": 75,
+    "lewis": 300
+  }
+}

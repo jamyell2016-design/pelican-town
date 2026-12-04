@@ -1,0 +1,730 @@
+[
+  {
+    "day": 1,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.06, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.90, court_the_mayor=0.03）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "marnie",
+    "id": "routine",
+    "reason": "Jev 概率采样（routine=0.16, seek_company=0.00, keep_to_self=0.01, watch_over_shane=0.50, meet_lewis=0.04, sell_eggs=0.29）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.30, seek_company=0.00, keep_to_self=0.06, dry_out=0.01, drown_sorrows=0.63, avoid_marnie=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.74, seek_company=0.02, keep_to_self=0.01, look_after_shane=0.15, keep_bar_lively=0.08）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "Jev 概率采样（routine=0.13, seek_company=0.00, keep_to_self=0.19, come_out_of_the_forge=0.01, stay_in_forge=0.67）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.42, seek_company=0.01, keep_to_self=0.07, show_her_work=0.01, sell_carvings=0.49）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.33, seek_company=0.01, keep_to_self=0.09, find_students=0.57）",
+    "source": "jev"
+  },
+  {
+    "day": 1,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.30, seek_company=0.01, keep_to_self=0.01, meet_marnie=0.10, keep_face=0.51, patronize_arts=0.07）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.02, keep_to_self=0.01, mind_the_shop=0.96, court_the_mayor=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.60, seek_company=0.00, keep_to_self=0.01, watch_over_shane=0.30, meet_lewis=0.01, sell_eggs=0.08）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=1.00, avoid_marnie=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, come_out_of_the_forge=0.01, stay_in_forge=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.02, sell_carvings=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, find_students=0.99）",
+    "source": "jev"
+  },
+  {
+    "day": 2,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.98, patronize_arts=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.00, keep_to_self=0.94, watch_over_shane=0.03, meet_lewis=0.01, sell_eggs=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.98, avoid_marnie=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, come_out_of_the_forge=0.01, stay_in_forge=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.08, sell_carvings=0.91）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 3,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.01, keep_face=0.90, patronize_arts=0.09）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.00, keep_to_self=0.94, watch_over_shane=0.04, meet_lewis=0.00, sell_eggs=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=1.00, avoid_marnie=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.02, keep_to_self=0.00, look_after_shane=0.02, keep_bar_lively=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, come_out_of_the_forge=0.01, stay_in_forge=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.00, keep_to_self=0.05, show_her_work=0.01, sell_carvings=0.93）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, find_students=0.99）",
+    "source": "jev"
+  },
+  {
+    "day": 4,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.98, patronize_arts=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.00, keep_to_self=0.97, watch_over_shane=0.01, meet_lewis=0.00, sell_eggs=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.97, avoid_marnie=0.03）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.02, come_out_of_the_forge=0.02, stay_in_forge=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.04, show_her_work=0.01, sell_carvings=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 5,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.98, patronize_arts=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.98, watch_over_shane=0.02, meet_lewis=0.00, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.02, keep_bar_lively=0.96）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.02, come_out_of_the_forge=0.02, stay_in_forge=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.04, show_her_work=0.01, sell_carvings=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.03, find_students=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 6,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.96, patronize_arts=0.03）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.97, watch_over_shane=0.03, meet_lewis=0.00, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.97, stay_in_forge=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, show_her_work=0.01, sell_carvings=0.99）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, find_students=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 7,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.99, patronize_arts=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.95, watch_over_shane=0.04, meet_lewis=0.01, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.97, stay_in_forge=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, show_her_work=0.01, sell_carvings=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 8,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.99, patronize_arts=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.91, watch_over_shane=0.09, meet_lewis=0.00, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.01, drown_sorrows=0.98, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.01, come_out_of_the_forge=0.97, stay_in_forge=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.02, sell_carvings=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 9,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.99, patronize_arts=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.96, watch_over_shane=0.04, meet_lewis=0.00, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.03, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.00, keep_bar_lively=0.96）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.98, stay_in_forge=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.02, sell_carvings=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 10,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.97, patronize_arts=0.03）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, mind_the_shop=1.00, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.98, watch_over_shane=0.02, meet_lewis=0.00, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.00, keep_to_self=0.00, look_after_shane=0.00, keep_bar_lively=0.99）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.98, stay_in_forge=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.02, sell_carvings=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, find_students=1.00）",
+    "source": "jev"
+  },
+  {
+    "day": 11,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.98, patronize_arts=0.02）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.95, watch_over_shane=0.03, meet_lewis=0.02, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.00, keep_bar_lively=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.98, stay_in_forge=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.01, sell_carvings=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, find_students=0.98）",
+    "source": "jev"
+  },
+  {
+    "day": 12,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, meet_marnie=0.05, keep_face=0.94, patronize_arts=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "marnie",
+    "id": "keep_to_self",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.94, watch_over_shane=0.05, meet_lewis=0.01, sell_eggs=0.00）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "clint",
+    "id": "come_out_of_the_forge",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.98, stay_in_forge=0.01）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.04, show_her_work=0.01, sell_carvings=0.95）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, find_students=0.99）",
+    "source": "jev"
+  },
+  {
+    "day": 13,
+    "npc": "lewis",
+    "id": "keep_face",
+    "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=1.00, patronize_arts=0.00）",
+    "source": "jev"
+  }
+]

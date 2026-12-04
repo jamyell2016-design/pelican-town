@@ -1,0 +1,197 @@
+{
+  "note": "day finished",
+  "day": 11,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 2980705,
+  "mindStats": {
+    "calls": 212,
+    "byStatus": {
+      "ok": 212
+    },
+    "totalMs": 4703009,
+    "avgMs": 22184,
+    "tokens": 25375967,
+    "memoryChangedRuns": 88,
+    "used": {
+      "total": 212,
+      "decide": 88,
+      "reflect": 88,
+      "speak": 36
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 212,
+  "memory": {
+    "day": 11,
+    "at": "2026-12-02T11:47:13.517Z",
+    "totalBytes": 35293,
+    "npcs": {
+      "pierre": {
+        "bytes": 2753,
+        "files": {
+          "memories.md": 854,
+          "profile.md": 543,
+          "relationships.md": 1356
+        }
+      },
+      "marnie": {
+        "bytes": 4461,
+        "files": {
+          "memories.md": 2479,
+          "profile.md": 574,
+          "relationships.md": 1408
+        }
+      },
+      "shane": {
+        "bytes": 5226,
+        "files": {
+          "memories.md": 3531,
+          "profile.md": 511,
+          "relationships.md": 1184
+        }
+      },
+      "gus": {
+        "bytes": 4170,
+        "files": {
+          "memories.md": 2171,
+          "profile.md": 513,
+          "relationships.md": 1486
+        }
+      },
+      "clint": {
+        "bytes": 4388,
+        "files": {
+          "memories.md": 2816,
+          "profile.md": 528,
+          "relationships.md": 1044
+        }
+      },
+      "leah": {
+        "bytes": 4543,
+        "files": {
+          "memories.md": 2823,
+          "profile.md": 502,
+          "relationships.md": 1218
+        }
+      },
+      "penny": {
+        "bytes": 4460,
+        "files": {
+          "memories.md": 3312,
+          "profile.md": 507,
+          "relationships.md": 641
+        }
+      },
+      "lewis": {
+        "bytes": 5292,
+        "files": {
+          "memories.md": 3212,
+          "profile.md": 516,
+          "relationships.md": 1564
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 9,
+    "persuade_refused": 8,
+    "invite_declined": 6,
+    "invite_accepted": 15,
+    "invite_missed": 2,
+    "meeting_arranged": 4,
+    "art_bought": 4,
+    "lesson_taken": 4,
+    "drink_together": 8,
+    "secret_meeting": 3,
+    "ranch_neglected": 6,
+    "drinking_streak": 8,
+    "exhibit_attended": 1,
+    "shifts_cut": 2,
+    "sell_refused": 1,
+    "rumor_started": 1,
+    "gossip": 7,
+    "tab_given": 1,
+    "shifts_resumed": 1,
+    "goods_accepted": 1,
+    "tab_repaid": 1,
+    "sale_refused": 1
+  },
+  "lastIntents": [
+    {
+      "day": 11,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "蛋摆了一天没卖出。大公司的事得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "嘴又漏了。谢恩歇班在家，我今天少出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "又停班了。忍了也没用，心里堵，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "木雕摆上了。今天还是开门，婉拒的不拉。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "昨天答应了就松了。今天照旧，话还是不外传。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "格斯买走一件，心里松了。手里这件，今天也拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "歇了一天有点空，对着肯来的朋友，还想再教一节。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "昨天杂货店太险。今天少冒险，别再被人撞见。",
+      "source": "cursor"
+    }
+  ]
+}

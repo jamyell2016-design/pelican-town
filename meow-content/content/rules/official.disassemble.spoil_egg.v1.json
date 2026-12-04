@@ -1,0 +1,32 @@
+{
+  "version": "1",
+  "layer": "official",
+  "inputs": [
+    {
+      "selector": {
+        "class": "official.substance.egg",
+        "count": "1"
+      },
+      "role": "material"
+    }
+  ],
+  "entity_provides": [],
+  "outputs": [
+    {
+      "class": "official.substance.spoiled_egg",
+      "count": "1"
+    }
+  ],
+  "guards": [
+    {
+      "kind": "age_over",
+      "ticks": "32"
+    }
+  ],
+  "effects": [],
+  "params": {},
+  "required_context": [],
+  "rule_id": "official.disassemble.spoil_egg.v1",
+  "verb": "disassemble",
+  "mounted_on": "portable"
+}

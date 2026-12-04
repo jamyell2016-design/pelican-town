@@ -1,0 +1,2 @@
+seed14: wage_unpaid+wage_paid_late (only seed with late pay), plus witnessed/betrayed/broken/rumors
+seed10: only seed with rumor_reached_subject (Lewis+Marnie hear the secret), contrast axis

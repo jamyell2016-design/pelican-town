@@ -1,0 +1,7 @@
+{
+  "wander": 1,
+  "persuade_refused": 1,
+  "invite_declined": 1,
+  "invite_accepted": 2,
+  "invite_missed": 1
+}

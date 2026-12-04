@@ -1,0 +1,200 @@
+{
+  "note": "day finished",
+  "day": 7,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 802833,
+  "mindStats": {
+    "calls": 84,
+    "byStatus": {
+      "ok": 84
+    },
+    "totalMs": 83952,
+    "fallbacks": 0,
+    "text": {
+      "calls": 72,
+      "byStatus": {
+        "ok": 72
+      },
+      "totalMs": 1342055,
+      "avgMs": 18640,
+      "tokens": 5786172,
+      "memoryChangedRuns": 56,
+      "used": {
+        "total": 72,
+        "decide": 0,
+        "reflect": 56,
+        "speak": 16
+      },
+      "agents": [
+        "marnie",
+        "penny",
+        "gus",
+        "pierre",
+        "shane",
+        "clint",
+        "leah",
+        "lewis"
+      ]
+    }
+  },
+  "callCount": 84,
+  "memory": {
+    "day": 7,
+    "at": "2026-12-02T13:38:33.109Z",
+    "totalBytes": 29276,
+    "npcs": {
+      "pierre": {
+        "bytes": 2743,
+        "files": {
+          "memories.md": 843,
+          "profile.md": 549,
+          "relationships.md": 1351
+        }
+      },
+      "marnie": {
+        "bytes": 3863,
+        "files": {
+          "memories.md": 1861,
+          "profile.md": 598,
+          "relationships.md": 1404
+        }
+      },
+      "shane": {
+        "bytes": 3504,
+        "files": {
+          "memories.md": 1805,
+          "profile.md": 520,
+          "relationships.md": 1179
+        }
+      },
+      "gus": {
+        "bytes": 4281,
+        "files": {
+          "memories.md": 2242,
+          "profile.md": 558,
+          "relationships.md": 1481
+        }
+      },
+      "clint": {
+        "bytes": 3530,
+        "files": {
+          "memories.md": 1964,
+          "profile.md": 525,
+          "relationships.md": 1041
+        }
+      },
+      "leah": {
+        "bytes": 4023,
+        "files": {
+          "memories.md": 2265,
+          "profile.md": 544,
+          "relationships.md": 1214
+        }
+      },
+      "penny": {
+        "bytes": 3350,
+        "files": {
+          "memories.md": 2091,
+          "profile.md": 522,
+          "relationships.md": 737
+        }
+      },
+      "lewis": {
+        "bytes": 3982,
+        "files": {
+          "memories.md": 1886,
+          "profile.md": 537,
+          "relationships.md": 1559
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 2,
+    "persuade_refused": 5,
+    "invite_declined": 7,
+    "invite_accepted": 12,
+    "invite_missed": 3,
+    "lesson_taken": 2,
+    "drink_together": 4,
+    "rumor_started": 1,
+    "meeting_arranged": 1,
+    "goods_accepted": 2,
+    "secret_meeting": 1,
+    "ranch_neglected": 2,
+    "sell_refused": 1,
+    "art_bought": 1,
+    "exhibit_attended": 1,
+    "drinking_streak": 2,
+    "shifts_cut": 1
+  },
+  "lastIntents": [
+    {
+      "day": 7,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.99, court_the_mayor=0.00）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.97, watch_over_shane=0.03, meet_lewis=0.00, sell_eggs=0.00）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=0.99, avoid_marnie=0.01）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, come_out_of_the_forge=0.97, stay_in_forge=0.02）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, show_her_work=0.01, sell_carvings=0.99）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, find_students=0.98）",
+      "source": "jev"
+    },
+    {
+      "day": 7,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.01, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.99, patronize_arts=0.00）",
+      "source": "jev"
+    }
+  ]
+}

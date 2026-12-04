@@ -1,0 +1,2983 @@
+{
+  "day": 9,
+  "kinds": {
+    "invite_accepted": 13,
+    "wander": 6,
+    "lesson_taken": 3,
+    "meeting_declined": 2,
+    "drink_together": 6,
+    "persuade_accepted": 3,
+    "help_accepted": 3,
+    "exhibit_attended": 4,
+    "promise_broken": 2,
+    "rumor_started": 1,
+    "art_bought": 3,
+    "invite_declined": 6,
+    "gossip": 6,
+    "came_clean": 2,
+    "ranch_neglected": 5,
+    "drinking_streak": 4,
+    "goods_accepted": 1,
+    "betrayed_reaction": 1,
+    "covered_for": 5,
+    "persuade_refused": 2,
+    "reconciled": 1,
+    "covered": 1,
+    "denied_accepted": 5,
+    "denied_rejected": 1,
+    "promise_kept": 1,
+    "sell_refused": 1,
+    "meeting_arranged": 2,
+    "meeting_missed": 1,
+    "confronted": 1,
+    "help_refused": 1,
+    "secret_meeting": 1
+  },
+  "events": [
+    {
+      "id": "ev_2",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚答应了。",
+      "p": 0.745,
+      "roll": 0.148,
+      "outcome": "lesson",
+      "line": "谢谢你，莉亚。我会认真准备这节课。"
+    },
+    {
+      "id": "ev_5",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔答应了。",
+      "p": 0.653,
+      "roll": 0.479,
+      "outcome": "drink",
+      "line": "太好了，坐吧，这杯我请你。"
+    },
+    {
+      "id": "ev_7",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "wander",
+      "actors": [
+        "marnie"
+      ],
+      "text": "玛妮没按平常的路线走，临时拐去了广场。",
+      "outcome": "square"
+    },
+    {
+      "id": "ev_10",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.753,
+      "roll": 0.11,
+      "outcome": "lesson",
+      "line": "谢谢您，镇长。我会认真准备这节课。"
+    },
+    {
+      "id": "ev_13",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.322,
+      "roll": 0.13,
+      "outcome": "drink",
+      "line": "克林特，来坐，今晚这杯算我的。"
+    },
+    {
+      "id": "ev_15",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "莉亚付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_17",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "meeting_declined",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯想约玛妮私下见面，玛妮这回没答应。",
+      "p": 0.64,
+      "roll": 0.807,
+      "outcome": "declined"
+    },
+    {
+      "id": "ev_20",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮答应了。",
+      "p": 0.543,
+      "roll": 0.218,
+      "outcome": "drink",
+      "line": "佩妮，坐吧，我去给你倒杯热茶。"
+    },
+    {
+      "id": "ev_22",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "皮埃尔被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_24",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_26",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "克林特被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_29",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.761,
+      "roll": 0.364,
+      "outcome": "exhibit",
+      "line": "那就说定了。我很少展示，您来我很在意。"
+    },
+    {
+      "id": "ev_32",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "persuade_accepted",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩今晚别去喝，谢恩答应了今晚不喝。玛妮顺口托格斯晚上留意。",
+      "p": 0.399,
+      "roll": 0.259,
+      "outcome": "promise",
+      "line": "格斯，他答应今晚不喝了，你帮我留意着。"
+    },
+    {
+      "id": "ev_34",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "help_accepted",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩向玛妮求了个帮忙，玛妮应了，对方心里松一点。",
+      "p": 0.88,
+      "roll": 0.749,
+      "outcome": "accepted",
+      "line": "哼。知道了，别念叨。"
+    },
+    {
+      "id": "ev_36",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_38",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "meeting_declined",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯想约玛妮私下见面，玛妮这回没答应。",
+      "p": 0.644,
+      "roll": 0.873,
+      "outcome": "declined"
+    },
+    {
+      "id": "ev_40",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "promise_broken",
+      "actors": [
+        "shane",
+        "marnie",
+        "gus"
+      ],
+      "text": "谢恩答应过玛妮今晚不喝，还是喝了。",
+      "outcome": "broken",
+      "line": "哼。喝都喝了，别站那儿。"
+    },
+    {
+      "id": "ev_43",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "rumor_started",
+      "actors": [
+        "gus",
+        "marnie"
+      ],
+      "text": "格斯把看到的事说了出去：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒。",
+      "outcome": "spread"
+    },
+    {
+      "id": "ev_45",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "佩妮被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_47",
+      "day": 3,
+      "period": "morning",
+      "tick": 8,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯买下了莉亚的一件木雕。",
+      "p": 0.382,
+      "roll": 0.259,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_50",
+      "day": 3,
+      "period": "afternoon",
+      "tick": 9,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "penny"
+      ],
+      "text": "莉亚邀佩妮看她的作品展示，佩妮答应了。",
+      "p": 0.768,
+      "roll": 0.366,
+      "outcome": "exhibit",
+      "line": "嗯，谢谢。你来的话，我没那么怕。"
+    },
+    {
+      "id": "ev_52",
+      "day": 3,
+      "period": "afternoon",
+      "tick": 9,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔婉拒了。",
+      "p": 0.668,
+      "roll": 0.737,
+      "outcome": "drink",
+      "line": "皮埃尔，没事，忙完再来坐。"
+    },
+    {
+      "id": "ev_54",
+      "day": 3,
+      "period": "afternoon",
+      "tick": 9,
+      "kind": "gossip",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯把一件事告诉了谢恩：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.61）。",
+      "p": 0.315,
+      "roll": 0.192,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_58",
+      "day": 3,
+      "period": "evening",
+      "tick": 10,
+      "kind": "came_clean",
+      "actors": [
+        "shane",
+        "gus"
+      ],
+      "text": "谢恩向格斯把话摊开，说最近有些事不想再藏着，也没把详情说成定论。格斯听着，答应不张扬。",
+      "p": 0.85,
+      "roll": 0.328,
+      "outcome": "accepted",
+      "line": "……行。听到就行，别往外说。"
+    },
+    {
+      "id": "ev_61",
+      "day": 3,
+      "period": "evening",
+      "tick": 10,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "格斯邀莉亚去酒馆坐坐，莉亚答应了。",
+      "p": 0.772,
+      "roll": 0.678,
+      "outcome": "drink",
+      "line": "莉亚，来坐，今天想喝点什么？"
+    },
+    {
+      "id": "ev_63",
+      "day": 3,
+      "period": "evening",
+      "tick": 10,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "penny"
+      ],
+      "text": "佩妮来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_65",
+      "day": 3,
+      "period": "evening",
+      "tick": 10,
+      "kind": "gossip",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯把一件事告诉了皮埃尔：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.61）。",
+      "p": 0.75,
+      "roll": 0.523,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_68",
+      "day": 3,
+      "period": "night",
+      "tick": 11,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 1 枚鸡蛋。",
+      "outcome": "1"
+    },
+    {
+      "id": "ev_70",
+      "day": 3,
+      "period": "night",
+      "tick": 11,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着3天去喝酒了。",
+      "outcome": "3"
+    },
+    {
+      "id": "ev_73",
+      "day": 4,
+      "period": "morning",
+      "tick": 12,
+      "kind": "came_clean",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮向谢恩把话摊开，说最近有些事不想再藏着，也没把详情说成定论。谢恩听着，答应不张扬。",
+      "p": 0.85,
+      "roll": 0.75,
+      "outcome": "accepted",
+      "line": "谢恩，有些事我不想再藏着，你知道就行，别外传。"
+    },
+    {
+      "id": "ev_75",
+      "day": 4,
+      "period": "morning",
+      "tick": 12,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯买下了莉亚的一件木雕。",
+      "p": 0.405,
+      "roll": 0.09,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_77",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特婉拒了。",
+      "p": 0.557,
+      "roll": 0.869,
+      "outcome": "drink",
+      "line": "克林特，没事，忙完再来坐。"
+    },
+    {
+      "id": "ev_79",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "goods_accepted",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮把8个蛋卖给了皮埃尔，换回 320 金。",
+      "p": 0.94,
+      "roll": 0.173,
+      "outcome": "8"
+    },
+    {
+      "id": "ev_81",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "gossip",
+      "actors": [
+        "pierre",
+        "marnie"
+      ],
+      "text": "皮埃尔把一件事告诉了玛妮：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.39）。",
+      "p": 0.285,
+      "roll": 0.008,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_84",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "betrayed_reaction",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮听说谢恩违约，打算见到他当面谈一谈。",
+      "outcome": "confront"
+    },
+    {
+      "id": "ev_86",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "covered_for",
+      "actors": [
+        "marnie",
+        "shane",
+        "pierre"
+      ],
+      "text": "玛妮跟皮埃尔把关于谢恩的话往轻处说，替对方圆了过去。",
+      "p": 0.711,
+      "roll": 0.249,
+      "outcome": "eased",
+      "line": "皮埃尔，谢恩挺好的，就是这两天累。"
+    },
+    {
+      "id": "ev_89",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.812,
+      "roll": 0.017,
+      "outcome": "exhibit",
+      "line": "又说定了。您来看，我比上次踏实一点。"
+    },
+    {
+      "id": "ev_91",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "persuade_refused",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯劝谢恩少喝点，谢恩没接话。",
+      "p": 0.172,
+      "roll": 0.215,
+      "outcome": "refused",
+      "line": "谢恩，不接话也行。话我放到这儿。"
+    },
+    {
+      "id": "ev_93",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "莉亚被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_95",
+      "day": 4,
+      "period": "night",
+      "tick": 15,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 2 枚鸡蛋。",
+      "outcome": "2"
+    },
+    {
+      "id": "ev_97",
+      "day": 4,
+      "period": "night",
+      "tick": 15,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着4天去喝酒了。",
+      "outcome": "4"
+    },
+    {
+      "id": "ev_99",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.291,
+      "roll": 0.672,
+      "outcome": "refused",
+      "line": "谢恩，少喝点，我看着心里慌。"
+    },
+    {
+      "id": "ev_102",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.777,
+      "roll": 0.422,
+      "outcome": "lesson",
+      "line": "镇长您肯再来，我会认真备好这一课。"
+    },
+    {
+      "id": "ev_104",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "reconciled",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩想跟玛妮把过节翻过去，玛妮答应和解。",
+      "p": 0.85,
+      "roll": 0.811,
+      "outcome": "accepted",
+      "line": "……行。翻篇。别再提了。"
+    },
+    {
+      "id": "ev_106",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_109",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "covered",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮说愿意帮谢恩把外面那些话按下，谢恩领了这份情。",
+      "p": 0.9,
+      "roll": 0.097,
+      "outcome": "accepted",
+      "line": "谢恩，外面的闲话我帮你压着。"
+    },
+    {
+      "id": "ev_112",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮答应了。",
+      "p": 0.556,
+      "roll": 0.479,
+      "outcome": "drink",
+      "line": "佩妮，来坐，热茶我给你备着。"
+    },
+    {
+      "id": "ev_114",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "wander",
+      "actors": [
+        "marnie"
+      ],
+      "text": "玛妮没按平常的路线走，临时拐去了农场。",
+      "outcome": "farm"
+    },
+    {
+      "id": "ev_116",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_118",
+      "day": 5,
+      "period": "evening",
+      "tick": 18,
+      "kind": "covered_for",
+      "actors": [
+        "shane",
+        "marnie",
+        "gus"
+      ],
+      "text": "谢恩跟格斯把关于玛妮的话往轻处说，替对方圆了过去。",
+      "p": 0.802,
+      "roll": 0.568,
+      "outcome": "eased",
+      "line": "……没那么回事。到此为止。"
+    },
+    {
+      "id": "ev_120",
+      "day": 5,
+      "period": "evening",
+      "tick": 18,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "佩妮被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_122",
+      "day": 5,
+      "period": "evening",
+      "tick": 18,
+      "kind": "gossip",
+      "actors": [
+        "pierre",
+        "penny"
+      ],
+      "text": "皮埃尔把一件事告诉了佩妮：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.19）。",
+      "p": 0.375,
+      "roll": 0.16,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_125",
+      "day": 5,
+      "period": "evening",
+      "tick": 18,
+      "kind": "gossip",
+      "actors": [
+        "gus",
+        "lewis"
+      ],
+      "text": "格斯把一件事告诉了刘易斯：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.30）。",
+      "p": 0.446,
+      "roll": 0.113,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_128",
+      "day": 5,
+      "period": "night",
+      "tick": 19,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 2 枚鸡蛋。",
+      "outcome": "2"
+    },
+    {
+      "id": "ev_130",
+      "day": 5,
+      "period": "night",
+      "tick": 19,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着5天去喝酒了。",
+      "outcome": "5"
+    },
+    {
+      "id": "ev_133",
+      "day": 6,
+      "period": "morning",
+      "tick": 20,
+      "kind": "persuade_accepted",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩今晚别去喝，谢恩答应了今晚不喝。",
+      "p": 0.293,
+      "roll": 0.026,
+      "outcome": "promise",
+      "line": "谢恩，今晚别去喝，你答应了我就安心。"
+    },
+    {
+      "id": "ev_135",
+      "day": 6,
+      "period": "morning",
+      "tick": 20,
+      "kind": "invite_declined",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚婉拒了。",
+      "p": 0.698,
+      "roll": 0.977,
+      "outcome": "lesson",
+      "line": "……好的，莉亚。我不勉强你。"
+    },
+    {
+      "id": "ev_137",
+      "day": 6,
+      "period": "morning",
+      "tick": 20,
+      "kind": "denied_accepted",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩向玛妮否认了刚才传到耳朵里的话，说不是那么回事。玛妮先信了这一回。",
+      "p": 0.8,
+      "roll": 0.547,
+      "outcome": "accepted",
+      "line": "……都说了不是。别问了。"
+    },
+    {
+      "id": "ev_139",
+      "day": 6,
+      "period": "afternoon",
+      "tick": 21,
+      "kind": "denied_accepted",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮向谢恩否认了刚才传到耳朵里的话，说不是那么回事。谢恩先信了这一回。",
+      "p": 0.8,
+      "roll": 0.248,
+      "outcome": "accepted",
+      "line": "谢恩，刚才那些话不是那么回事。"
+    },
+    {
+      "id": "ev_141",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "covered_for",
+      "actors": [
+        "lewis",
+        "marnie",
+        "leah"
+      ],
+      "text": "刘易斯跟莉亚把关于玛妮的话往轻处说，替对方圆了过去。",
+      "p": 0.798,
+      "roll": 0.298,
+      "outcome": "eased",
+      "line": "闲话而已，莉亚，咱们不必张扬。"
+    },
+    {
+      "id": "ev_143",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "denied_rejected",
+      "actors": [
+        "shane",
+        "gus"
+      ],
+      "text": "谢恩向格斯否认刚才那些话，格斯心里还是存疑。",
+      "p": 0.746,
+      "roll": 0.868,
+      "outcome": "rejected",
+      "line": "……不信拉倒。别盯着我。"
+    },
+    {
+      "id": "ev_145",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔婉拒了。",
+      "p": 0.666,
+      "roll": 0.938,
+      "outcome": "drink",
+      "line": "皮埃尔，你忙。想坐的时候再来。"
+    },
+    {
+      "id": "ev_147",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "promise_kept",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩答应了玛妮今晚不喝，真的忍住没买。",
+      "p": 0.268,
+      "roll": 0.013,
+      "outcome": "kept",
+      "line": "哼。忍住了。别看着我。"
+    },
+    {
+      "id": "ev_149",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "gus"
+      ],
+      "text": "格斯买下了莉亚的一件木雕。",
+      "p": 0.385,
+      "roll": 0.181,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_151",
+      "day": 6,
+      "period": "night",
+      "tick": 23,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 2 枚鸡蛋。",
+      "outcome": "2"
+    },
+    {
+      "id": "ev_153",
+      "day": 7,
+      "period": "morning",
+      "tick": 24,
+      "kind": "covered_for",
+      "actors": [
+        "lewis",
+        "marnie",
+        "penny"
+      ],
+      "text": "刘易斯跟佩妮把关于玛妮的话往轻处说，替对方圆了过去。",
+      "p": 0.839,
+      "roll": 0.378,
+      "outcome": "eased",
+      "line": "佩妮，都是闲话，不必往外传。"
+    },
+    {
+      "id": "ev_155",
+      "day": 7,
+      "period": "morning",
+      "tick": 24,
+      "kind": "help_accepted",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩向玛妮求了个帮忙，玛妮应了，对方心里松一点。",
+      "p": 0.88,
+      "roll": 0.068,
+      "outcome": "accepted",
+      "line": "……行。你应了就别问了。"
+    },
+    {
+      "id": "ev_157",
+      "day": 7,
+      "period": "morning",
+      "tick": 24,
+      "kind": "gossip",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮把一件事告诉了莉亚：听说谢恩答应了玛妮今晚不喝，结果还是在酒馆买了酒（可信度 0.06）。",
+      "p": 0.33,
+      "roll": 0.027,
+      "outcome": "shane_broke_promise"
+    },
+    {
+      "id": "ev_160",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "denied_accepted",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮向皮埃尔否认了刚才传到耳朵里的话，说不是那么回事。皮埃尔先信了这一回。",
+      "p": 0.57,
+      "roll": 0.514,
+      "outcome": "accepted",
+      "line": "皮埃尔，刚才那些话不是那么回事。"
+    },
+    {
+      "id": "ev_162",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "help_accepted",
+      "actors": [
+        "lewis",
+        "leah"
+      ],
+      "text": "刘易斯向莉亚求了个帮忙，莉亚应了，对方心里松一点。",
+      "p": 0.773,
+      "roll": 0.128,
+      "outcome": "accepted",
+      "line": "那就拜托你了，这份情我记着。"
+    },
+    {
+      "id": "ev_164",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "sell_refused",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮带着蛋去杂货店，皮埃尔库房放不下了，没收。",
+      "p": 0.942,
+      "roll": 0,
+      "outcome": "库房放不下了",
+      "line": "皮埃尔，放不下就罢，这些蛋我拿回去。"
+    },
+    {
+      "id": "ev_167",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "wander",
+      "actors": [
+        "marnie"
+      ],
+      "text": "玛妮没按平常的路线走，临时拐去了农场。",
+      "outcome": "farm"
+    },
+    {
+      "id": "ev_170",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "meeting_arranged",
+      "actors": [
+        "marnie",
+        "lewis"
+      ],
+      "text": "玛妮递了话，约刘易斯到杂货店私下见一面，刘易斯应了。",
+      "p": 0.674,
+      "roll": 0.273,
+      "outcome": "store"
+    },
+    {
+      "id": "ev_172",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "wander",
+      "actors": [
+        "leah"
+      ],
+      "text": "莉亚没按平常的路线走，临时拐去了牧场。",
+      "outcome": "ranch"
+    },
+    {
+      "id": "ev_174",
+      "day": 8,
+      "period": "morning",
+      "tick": 28,
+      "kind": "meeting_missed",
+      "actors": [
+        "marnie",
+        "lewis"
+      ],
+      "text": "原定的私下见面没有成行。",
+      "outcome": "missed"
+    },
+    {
+      "id": "ev_176",
+      "day": 8,
+      "period": "morning",
+      "tick": 28,
+      "kind": "invite_declined",
+      "actors": [
+        "leah",
+        "penny"
+      ],
+      "text": "莉亚邀佩妮看她的作品展示，佩妮婉拒了。",
+      "p": 0.762,
+      "roll": 0.869,
+      "outcome": "exhibit",
+      "line": "没关系。你不想看，我不勉强。"
+    },
+    {
+      "id": "ev_178",
+      "day": 8,
+      "period": "morning",
+      "tick": 28,
+      "kind": "denied_accepted",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩向玛妮否认了刚才传到耳朵里的话，说不是那么回事。玛妮先信了这一回。",
+      "p": 0.8,
+      "roll": 0.211,
+      "outcome": "accepted",
+      "line": "哼。不是那么回事。别盯着。"
+    },
+    {
+      "id": "ev_181",
+      "day": 8,
+      "period": "afternoon",
+      "tick": 29,
+      "kind": "persuade_accepted",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩今晚别去喝，谢恩答应了今晚不喝。玛妮顺口托格斯晚上留意。",
+      "p": 0.489,
+      "roll": 0.432,
+      "outcome": "promise",
+      "line": "格斯，谢恩答应今晚不喝，你帮我留意着。"
+    },
+    {
+      "id": "ev_183",
+      "day": 8,
+      "period": "afternoon",
+      "tick": 29,
+      "kind": "wander",
+      "actors": [
+        "clint"
+      ],
+      "text": "克林特没按平常的路线走，临时拐去了杂货店。",
+      "outcome": "store"
+    },
+    {
+      "id": "ev_186",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "meeting_arranged",
+      "actors": [
+        "marnie",
+        "lewis"
+      ],
+      "text": "玛妮递了话，约刘易斯到农场私下见一面，刘易斯应了。",
+      "p": 0.672,
+      "roll": 0.489,
+      "outcome": "farm"
+    },
+    {
+      "id": "ev_189",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.455,
+      "roll": 0.151,
+      "outcome": "drink",
+      "line": "克林特，坐吧，老位子还热着。"
+    },
+    {
+      "id": "ev_191",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "wander",
+      "actors": [
+        "leah"
+      ],
+      "text": "莉亚没按平常的路线走，临时拐去了酒馆。",
+      "outcome": "saloon"
+    },
+    {
+      "id": "ev_193",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "promise_broken",
+      "actors": [
+        "shane",
+        "marnie",
+        "gus"
+      ],
+      "text": "谢恩答应过玛妮今晚不喝，还是喝了。",
+      "outcome": "broken",
+      "line": "……喝了就是喝了。别念叨。"
+    },
+    {
+      "id": "ev_195",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "confronted",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯当面说了谢恩违约的事。",
+      "outcome": "confront"
+    },
+    {
+      "id": "ev_198",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.834,
+      "roll": 0.562,
+      "outcome": "exhibit",
+      "line": "又说定了。您肯来，我心里轻一点。"
+    },
+    {
+      "id": "ev_200",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "invite_declined",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚婉拒了。",
+      "p": 0.567,
+      "roll": 0.871,
+      "outcome": "lesson",
+      "line": "……好吧。那我就不耽误你了，莉亚。"
+    },
+    {
+      "id": "ev_202",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "help_refused",
+      "actors": [
+        "lewis",
+        "penny"
+      ],
+      "text": "刘易斯向佩妮求了个帮忙，佩妮这回帮不上。",
+      "p": 0.684,
+      "roll": 0.955,
+      "outcome": "refused",
+      "line": "佩妮，这回就算了，别放在心上。"
+    },
+    {
+      "id": "ev_204",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "secret_meeting",
+      "actors": [
+        "marnie",
+        "lewis"
+      ],
+      "text": "刘易斯和玛妮在农场私下见了一面。",
+      "outcome": "farm",
+      "line": "你来了。农场上没外人，我们小声说。"
+    },
+    {
+      "id": "ev_207",
+      "day": 9,
+      "period": "afternoon",
+      "tick": 33,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_209",
+      "day": 9,
+      "period": "evening",
+      "tick": 34,
+      "kind": "covered_for",
+      "actors": [
+        "lewis",
+        "marnie",
+        "penny"
+      ],
+      "text": "刘易斯跟佩妮把关于玛妮的话往轻处说，替对方圆了过去。",
+      "p": 0.833,
+      "roll": 0.613,
+      "outcome": "eased",
+      "line": "佩妮，这点闲话，笑笑就过去了。"
+    },
+    {
+      "id": "ev_211",
+      "day": 9,
+      "period": "evening",
+      "tick": 34,
+      "kind": "denied_accepted",
+      "actors": [
+        "shane",
+        "gus"
+      ],
+      "text": "谢恩向格斯否认了刚才传到耳朵里的话，说不是那么回事。格斯先信了这一回。",
+      "p": 0.718,
+      "roll": 0.221,
+      "outcome": "accepted",
+      "line": "……行。信了就别外传。"
+    },
+    {
+      "id": "ev_213",
+      "day": 9,
+      "period": "evening",
+      "tick": 34,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "克林特被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_215",
+      "day": 9,
+      "period": "night",
+      "tick": 35,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 1 枚鸡蛋。",
+      "outcome": "1"
+    },
+    {
+      "id": "ev_217",
+      "day": 9,
+      "period": "night",
+      "tick": 35,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着3天去喝酒了。",
+      "outcome": "3"
+    }
+  ],
+  "intentLog": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.85,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3973509933774835,
+        "seek_company": 0.1589403973509934,
+        "keep_to_self": 0.11258278145695365,
+        "mind_the_shop": 0.26490066225165565,
+        "court_the_mayor": 0.06622516556291391
+      }
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.9,
+        "watch_over_shane": 2,
+        "meet_lewis": 0.6,
+        "sell_eggs": 0.2
+      },
+      "probabilities": {
+        "routine": 0.3773584905660377,
+        "seek_company": 0.15723270440251572,
+        "keep_to_self": 0.11320754716981132,
+        "watch_over_shane": 0.25157232704402516,
+        "meet_lewis": 0.07547169811320754,
+        "sell_eggs": 0.025157232704402517
+      }
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "规则权重抽样（心里堵，想借酒浇愁，权重 1.42）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.05,
+        "dry_out": 1.3,
+        "drown_sorrows": 1.4166666666666665,
+        "avoid_marnie": 0.5
+      },
+      "probabilities": {
+        "routine": 0.36072144288577157,
+        "seek_company": 0.12625250501002006,
+        "keep_to_self": 0.12625250501002006,
+        "dry_out": 0.15631262525050102,
+        "drown_sorrows": 0.17034068136272543,
+        "avoid_marnie": 0.06012024048096193
+      }
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "规则权重抽样（把酒馆做热闹，权重 1.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8,
+        "look_after_shane": 1,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.4109589041095891,
+        "seek_company": 0.20547945205479454,
+        "keep_to_self": 0.10958904109589042,
+        "look_after_shane": 0.136986301369863,
+        "keep_bar_lively": 0.136986301369863
+      }
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.90）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.9,
+        "come_out_of_the_forge": 0.6333333333333333,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4008908685968819,
+        "seek_company": 0.12694877505567928,
+        "keep_to_self": 0.12026726057906457,
+        "come_out_of_the_forge": 0.08463251670378617,
+        "stay_in_forge": 0.26726057906458794
+      }
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.85,
+        "show_her_work": 0.9,
+        "sell_carvings": 0.3
+      },
+      "probabilities": {
+        "routine": 0.48,
+        "seek_company": 0.19200000000000003,
+        "keep_to_self": 0.136,
+        "show_her_work": 0.14400000000000002,
+        "sell_carvings": 0.048
+      }
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "规则权重抽样（找人来上课，权重 1.70）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 1.7
+      },
+      "probabilities": {
+        "routine": 0.3870967741935484,
+        "seek_company": 0.14193548387096774,
+        "keep_to_self": 0.12903225806451613,
+        "find_students": 0.21935483870967742
+      }
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.35）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.9,
+        "meet_marnie": 1.15,
+        "keep_face": 1.5,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.35294117647058826,
+        "seek_company": 0.15882352941176472,
+        "keep_to_self": 0.10588235294117647,
+        "meet_marnie": 0.13529411764705881,
+        "keep_face": 0.17647058823529413,
+        "patronize_arts": 0.07058823529411765
+      }
+    },
+    {
+      "day": 2,
+      "npc": "pierre",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.82）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8200000000000001,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.39893617021276595,
+        "seek_company": 0.1595744680851064,
+        "keep_to_self": 0.10904255319148937,
+        "mind_the_shop": 0.26595744680851063,
+        "court_the_mayor": 0.06648936170212766
+      }
+    },
+    {
+      "day": 2,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.9,
+        "watch_over_shane": 2.5,
+        "meet_lewis": 0.72,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.3102378490175801,
+        "seek_company": 0.1292657704239917,
+        "keep_to_self": 0.09307135470527403,
+        "watch_over_shane": 0.2585315408479834,
+        "meet_lewis": 0.07445708376421922,
+        "sell_eggs": 0.13443640124095138
+      }
+    },
+    {
+      "day": 2,
+      "npc": "shane",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.06,
+        "dry_out": 1.3,
+        "drown_sorrows": 1.6833333333333333,
+        "avoid_marnie": 0.486
+      },
+      "probabilities": {
+        "routine": 0.3496775196207942,
+        "seek_company": 0.12238713186727797,
+        "keep_to_self": 0.12355272359934728,
+        "dry_out": 0.1515269251690108,
+        "drown_sorrows": 0.19620794156500118,
+        "avoid_marnie": 0.05664775817856866
+      }
+    },
+    {
+      "day": 2,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "规则权重抽样（把酒馆做热闹，权重 1.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8,
+        "look_after_shane": 1.3,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.39473684210526316,
+        "seek_company": 0.19736842105263158,
+        "keep_to_self": 0.10526315789473685,
+        "look_after_shane": 0.17105263157894737,
+        "keep_bar_lively": 0.13157894736842105
+      }
+    },
+    {
+      "day": 2,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.87,
+        "come_out_of_the_forge": 0.6083333333333334,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.40385909804801434,
+        "seek_company": 0.12788871438187122,
+        "keep_to_self": 0.11711913843392416,
+        "come_out_of_the_forge": 0.08189365043751402,
+        "stay_in_forge": 0.26923939869867625
+      }
+    },
+    {
+      "day": 2,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.85,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.40816326530612246,
+        "seek_company": 0.16326530612244902,
+        "keep_to_self": 0.11564625850340136,
+        "show_her_work": 0.12244897959183675,
+        "sell_carvings": 0.19047619047619047
+      }
+    },
+    {
+      "day": 2,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "规则权重抽样（找人来上课，权重 0.70）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.44742729306487694,
+        "seek_company": 0.16405667412378824,
+        "keep_to_self": 0.14914243102162564,
+        "find_students": 0.10439970171513795
+      }
+    },
+    {
+      "day": 2,
+      "npc": "lewis",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.9225,
+        "meet_marnie": 1.4500000000000002,
+        "keep_face": 1.42,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3431512725193023,
+        "seek_company": 0.15441807263368604,
+        "keep_to_self": 0.10551901629968545,
+        "meet_marnie": 0.16585644838432945,
+        "keep_face": 0.1624249356591364,
+        "patronize_arts": 0.06863025450386046
+      }
+    },
+    {
+      "day": 3,
+      "npc": "pierre",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8275,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3985386914646297,
+        "seek_company": 0.1594154765858519,
+        "keep_to_self": 0.10993025572899369,
+        "mind_the_shop": 0.2656924609764198,
+        "court_the_mayor": 0.06642311524410495
+      }
+    },
+    {
+      "day": 3,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.89）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.885,
+        "watch_over_shane": 2.975,
+        "meet_lewis": 0.8400000000000001,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.2926829268292683,
+        "seek_company": 0.12195121951219512,
+        "keep_to_self": 0.08634146341463415,
+        "watch_over_shane": 0.2902439024390244,
+        "meet_lewis": 0.08195121951219513,
+        "sell_eggs": 0.12682926829268293
+      }
+    },
+    {
+      "day": 3,
+      "npc": "shane",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.0625,
+        "dry_out": 1.594,
+        "drown_sorrows": 1.9375,
+        "avoid_marnie": 0.4728
+      },
+      "probabilities": {
+        "routine": 0.3290628290628291,
+        "seek_company": 0.11517199017199019,
+        "keep_to_self": 0.1165430852930853,
+        "dry_out": 0.17484204984204985,
+        "drown_sorrows": 0.21251974376974378,
+        "avoid_marnie": 0.05186030186030186
+      }
+    },
+    {
+      "day": 3,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8,
+        "look_after_shane": 1.6,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.37974683544303794,
+        "seek_company": 0.18987341772151897,
+        "keep_to_self": 0.10126582278481013,
+        "look_after_shane": 0.20253164556962025,
+        "keep_bar_lively": 0.12658227848101264
+      }
+    },
+    {
+      "day": 3,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8775,
+        "come_out_of_the_forge": 0.6145833333333333,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.40311292760763673,
+        "seek_company": 0.12765242707575164,
+        "keep_to_self": 0.11791053132523374,
+        "come_out_of_the_forge": 0.08258216225295335,
+        "stay_in_forge": 0.26874195173842447
+      }
+    },
+    {
+      "day": 3,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8275,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.4094165813715455,
+        "seek_company": 0.16376663254861823,
+        "keep_to_self": 0.11293074036165131,
+        "show_her_work": 0.12282497441146366,
+        "sell_carvings": 0.19106107130672123
+      }
+    },
+    {
+      "day": 3,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "规则权重抽样（找人来上课，权重 0.70）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.448681996634885,
+        "seek_company": 0.16451673209945786,
+        "keep_to_self": 0.14956066554496167,
+        "find_students": 0.10469246588147316
+      }
+    },
+    {
+      "day": 3,
+      "npc": "lewis",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.94）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.9393750000000001,
+        "meet_marnie": 1.75,
+        "keep_face": 1.3399999999999999,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3340989768218835,
+        "seek_company": 0.15034453956984759,
+        "keep_to_self": 0.10461474211735228,
+        "meet_marnie": 0.19489106981276538,
+        "keep_face": 0.14923087631377463,
+        "patronize_arts": 0.0668197953643767
+      }
+    },
+    {
+      "day": 4,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "规则权重抽样（守好店，权重 2.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.833125,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.39824110180038164,
+        "seek_company": 0.15929644072015267,
+        "keep_to_self": 0.11059487264581432,
+        "mind_the_shop": 0.2654940678669211,
+        "court_the_mayor": 0.06637351696673027
+      }
+    },
+    {
+      "day": 4,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "规则权重抽样（多留意谢恩，必要时劝他，权重 3.50）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.8887499999999999,
+        "watch_over_shane": 3.5,
+        "meet_lewis": 0.96,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.27526092441793787,
+        "seek_company": 0.11469205184080744,
+        "keep_to_self": 0.08154604885881409,
+        "watch_over_shane": 0.3211377451542608,
+        "meet_lewis": 0.0880834958137401,
+        "sell_eggs": 0.11927973391443973
+      }
+    },
+    {
+      "day": 4,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 1.08）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.0818750000000001,
+        "dry_out": 1.6191200000000001,
+        "drown_sorrows": 2.2197916666666666,
+        "avoid_marnie": 0.4608
+      },
+      "probabilities": {
+        "routine": 0.3180800968094446,
+        "seek_company": 0.11132803388330562,
+        "keep_to_self": 0.11470763491190597,
+        "dry_out": 0.17166994878203598,
+        "drown_sorrows": 0.23535718274337722,
+        "avoid_marnie": 0.04885710286993069
+      }
+    },
+    {
+      "day": 4,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.815,
+        "look_after_shane": 1.9,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.36518563603164944,
+        "seek_company": 0.18259281801582472,
+        "keep_to_self": 0.09920876445526476,
+        "look_after_shane": 0.23128423615337795,
+        "keep_bar_lively": 0.12172854534388314
+      }
+    },
+    {
+      "day": 4,
+      "npc": "clint",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 0.95）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8831249999999999,
+        "come_out_of_the_forge": 0.6192708333333333,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4025551067190361,
+        "seek_company": 0.12747578379436145,
+        "keep_to_self": 0.11850215954041625,
+        "come_out_of_the_forge": 0.08309687880016214,
+        "stay_in_forge": 0.26837007114602407
+      }
+    },
+    {
+      "day": 4,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "规则权重抽样（把木雕卖出去，权重 1.40）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.788125,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.4116285052739902,
+        "seek_company": 0.16465140210959608,
+        "keep_to_self": 0.10813823857302117,
+        "show_her_work": 0.12348855158219706,
+        "sell_carvings": 0.1920933024611954
+      }
+    },
+    {
+      "day": 4,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.4476150510560918,
+        "seek_company": 0.164125518720567,
+        "keep_to_self": 0.14920501701869726,
+        "find_students": 0.10444351191308807
+      }
+    },
+    {
+      "day": 4,
+      "npc": "lewis",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.9295312499999999,
+        "meet_marnie": 2.0500000000000003,
+        "keep_face": 1.26,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.32645843606005476,
+        "seek_company": 0.14690629622702464,
+        "keep_to_self": 0.10115110604798258,
+        "meet_marnie": 0.22307993130770412,
+        "keep_face": 0.137112543145223,
+        "patronize_arts": 0.06529168721201095
+      }
+    },
+    {
+      "day": 5,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "规则权重抽样（守好店，权重 2.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.83734375,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3980182010406518,
+        "seek_company": 0.15920728041626073,
+        "keep_to_self": 0.11109268434254442,
+        "mind_the_shop": 0.2653454673604345,
+        "court_the_mayor": 0.06633636684010863
+      }
+    },
+    {
+      "day": 5,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "规则权重抽样（多留意谢恩，必要时劝他，权重 4.04）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.8615625,
+        "watch_over_shane": 4.041666666666667,
+        "meet_lewis": 1.08,
+        "sell_eggs": 0.2
+      },
+      "probabilities": {
+        "routine": 0.28754280693697026,
+        "seek_company": 0.11980950289040428,
+        "keep_to_self": 0.08257869986721114,
+        "watch_over_shane": 0.3873840593456405,
+        "meet_lewis": 0.1035154104973093,
+        "sell_eggs": 0.019169520462464684
+      }
+    },
+    {
+      "day": 5,
+      "npc": "shane",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.05）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.16640625,
+        "dry_out": 1.760924266666667,
+        "drown_sorrows": 2.610677083333333,
+        "avoid_marnie": 0.4784
+      },
+      "probabilities": {
+        "routine": 0.2980209146309553,
+        "seek_company": 0.10430732012083435,
+        "keep_to_self": 0.1158711524854209,
+        "dry_out": 0.17493075351594808,
+        "drown_sorrows": 0.2593454573936915,
+        "avoid_marnie": 0.04752440185314967
+      }
+    },
+    {
+      "day": 5,
+      "npc": "gus",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.50）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.84875,
+        "look_after_shane": 2.2,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.3509284983184676,
+        "seek_company": 0.1754642491592338,
+        "keep_to_self": 0.0992835209825998,
+        "look_after_shane": 0.2573475654335429,
+        "keep_bar_lively": 0.11697616610615587
+      }
+    },
+    {
+      "day": 5,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.88734375,
+        "come_out_of_the_forge": 0.6227864583333333,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.40213775312511996,
+        "seek_company": 0.12734362182295467,
+        "keep_to_self": 0.11894480729153939,
+        "come_out_of_the_forge": 0.08348198234363927,
+        "stay_in_forge": 0.26809183541674664
+      }
+    },
+    {
+      "day": 5,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.75109375,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.4137306871808132,
+        "seek_company": 0.1654922748723253,
+        "keep_to_self": 0.10358351110823798,
+        "show_her_work": 0.12411920615424396,
+        "sell_carvings": 0.1930743206843795
+      }
+    },
+    {
+      "day": 5,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.44681816595105944,
+        "seek_company": 0.16383332751538848,
+        "keep_to_self": 0.14893938865035317,
+        "find_students": 0.1042575720552472
+      }
+    },
+    {
+      "day": 5,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.35）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.9221484375,
+        "meet_marnie": 2.35,
+        "keep_face": 1.1800000000000002,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3190760090571055,
+        "seek_company": 0.14358420407569747,
+        "keep_to_self": 0.09807848106524855,
+        "meet_marnie": 0.24994287376139931,
+        "keep_face": 0.12550323022912818,
+        "patronize_arts": 0.0638152018114211
+      }
+    },
+    {
+      "day": 6,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "规则权重抽样（守好店，权重 2.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8405078125000001,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3978511891502665,
+        "seek_company": 0.1591404756601066,
+        "keep_to_self": 0.11146567756440476,
+        "mind_the_shop": 0.26523412610017766,
+        "court_the_mayor": 0.06630853152504441
+      }
+    },
+    {
+      "day": 6,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "规则权重抽样（多留意谢恩，必要时劝他，权重 4.57）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.886171875,
+        "watch_over_shane": 4.566666666666666,
+        "meet_lewis": 1.2,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.24584443937010897,
+        "seek_company": 0.10243518307087875,
+        "keep_to_self": 0.07262014259831111,
+        "watch_over_shane": 0.37422986881894366,
+        "meet_lewis": 0.09833777574804359,
+        "sell_eggs": 0.10653259039371389
+      }
+    },
+    {
+      "day": 6,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 1.19）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.1873046875,
+        "dry_out": 1.8831666666666667,
+        "drown_sorrows": 2.8955078125,
+        "avoid_marnie": 0.3
+      },
+      "probabilities": {
+        "routine": 0.29081097892226254,
+        "seek_company": 0.10178384262279189,
+        "keep_to_self": 0.11509374615028867,
+        "dry_out": 0.18254851393570246,
+        "drown_sorrows": 0.280681820476728,
+        "avoid_marnie": 0.02908109789222625
+      }
+    },
+    {
+      "day": 6,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "规则权重抽样（看着谢恩，必要时劝/请他，权重 2.50）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8365625,
+        "look_after_shane": 2.5,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.3394985323761361,
+        "seek_company": 0.16974926618806804,
+        "keep_to_self": 0.09467058033030379,
+        "look_after_shane": 0.28291544364678006,
+        "keep_bar_lively": 0.11316617745871203
+      }
+    },
+    {
+      "day": 6,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8905078125,
+        "come_out_of_the_forge": 0.6254231770833334,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.40182530540205635,
+        "seek_company": 0.12724468004398454,
+        "keep_to_self": 0.11927619124024322,
+        "come_out_of_the_forge": 0.08377028637901161,
+        "stay_in_forge": 0.26788353693470424
+      }
+    },
+    {
+      "day": 6,
+      "npc": "leah",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.7533203125,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.4136036836578076,
+        "seek_company": 0.16544147346312307,
+        "keep_to_self": 0.10385868540808359,
+        "show_her_work": 0.12408110509734228,
+        "sell_carvings": 0.19301505237364353
+      }
+    },
+    {
+      "day": 6,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "规则权重抽样（找人来上课，权重 0.70）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.44973428784751196,
+        "seek_company": 0.1649025722107544,
+        "keep_to_self": 0.149911429282504,
+        "find_students": 0.10493800049775279
+      }
+    },
+    {
+      "day": 6,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "规则权重抽样（保住体面，少冒险，权重 1.10）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.916611328125,
+        "meet_marnie": 2.65,
+        "keep_face": 1.1,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3119602007025198,
+        "seek_company": 0.1403820903161339,
+        "keep_to_self": 0.09531541796269274,
+        "meet_marnie": 0.27556484395389247,
+        "keep_face": 0.11438540692425728,
+        "patronize_arts": 0.06239204014050396
+      }
+    },
+    {
+      "day": 7,
+      "npc": "pierre",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.842880859375,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3977260221830653,
+        "seek_company": 0.15909040887322615,
+        "keep_to_self": 0.11174521712448747,
+        "mind_the_shop": 0.2651506814553769,
+        "court_the_mayor": 0.06628767036384423
+      }
+    },
+    {
+      "day": 7,
+      "npc": "marnie",
+      "id": "meet_lewis",
+      "reason": "规则权重抽样（想私下见刘易斯，权重 1.32）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.84462890625,
+        "watch_over_shane": 2.0149999999999997,
+        "meet_lewis": 1.32,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.308336528443844,
+        "seek_company": 0.12847355351826834,
+        "keep_to_self": 0.08680998159214866,
+        "watch_over_shane": 0.20709936827144854,
+        "meet_lewis": 0.13566807251529137,
+        "sell_eggs": 0.13361249565899908
+      }
+    },
+    {
+      "day": 7,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 1.17）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.167978515625,
+        "dry_out": 1.866866666666667,
+        "drown_sorrows": 1.6132975260416667,
+        "avoid_marnie": 0.3
+      },
+      "probabilities": {
+        "routine": 0.3334021361121166,
+        "seek_company": 0.11669074763924081,
+        "keep_to_self": 0.12980217734747806,
+        "dry_out": 0.20747244483439117,
+        "drown_sorrows": 0.1792922804555616,
+        "avoid_marnie": 0.03334021361121166
+      }
+    },
+    {
+      "day": 7,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.842421875,
+        "look_after_shane": 1,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.4085845312450124,
+        "seek_company": 0.2042922656225062,
+        "keep_to_self": 0.11473351563580647,
+        "look_after_shane": 0.13619484374833746,
+        "keep_bar_lively": 0.13619484374833746
+      }
+    },
+    {
+      "day": 7,
+      "npc": "clint",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 0.95）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.892880859375,
+        "come_out_of_the_forge": 0.6274007161458333,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4015912880487156,
+        "seek_company": 0.12717057454875993,
+        "keep_to_self": 0.11952439146348344,
+        "come_out_of_the_forge": 0.08398622057323059,
+        "stay_in_forge": 0.2677275253658104
+      }
+    },
+    {
+      "day": 7,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "规则权重抽样（把木雕卖出去，权重 1.40）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.754990234375,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.41350848217350394,
+        "seek_company": 0.1654033928694016,
+        "keep_to_self": 0.10406495529074142,
+        "show_her_work": 0.12405254465205118,
+        "sell_carvings": 0.19297062501430182
+      }
+    },
+    {
+      "day": 7,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.4473969927407217,
+        "seek_company": 0.1640455640049313,
+        "keep_to_self": 0.1491323309135739,
+        "find_students": 0.10439263163950172
+      }
+    },
+    {
+      "day": 7,
+      "npc": "lewis",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.91995849609375,
+        "meet_marnie": 2.9,
+        "keep_face": 1.02,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3064364370080851,
+        "seek_company": 0.13789639665363831,
+        "keep_to_self": 0.09396960124609505,
+        "meet_marnie": 0.2962218891078156,
+        "keep_face": 0.10418838858274894,
+        "patronize_arts": 0.06128728740161702
+      }
+    },
+    {
+      "day": 8,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "规则权重抽样（守好店，权重 2.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.84466064453125,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3976321986297092,
+        "seek_company": 0.1590528794518837,
+        "keep_to_self": 0.11195475639364941,
+        "mind_the_shop": 0.26508813241980617,
+        "court_the_mayor": 0.06627203310495154
+      }
+    },
+    {
+      "day": 8,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "规则权重抽样（多留意谢恩，必要时劝他，权重 2.51）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.8659716796875,
+        "watch_over_shane": 2.5135,
+        "meet_lewis": 1.4400000000000002,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.28931078580180947,
+        "seek_company": 0.12054616075075396,
+        "keep_to_self": 0.08351164904416783,
+        "watch_over_shane": 0.24239422003761607,
+        "meet_lewis": 0.13886917718486858,
+        "sell_eggs": 0.1253680071807841
+      }
+    },
+    {
+      "day": 8,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 1.11）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.11098388671875,
+        "dry_out": 1.8706666666666667,
+        "drown_sorrows": 1.7683064778645834,
+        "avoid_marnie": 0.3
+      },
+      "probabilities": {
+        "routine": 0.3296718863284468,
+        "seek_company": 0.11538516021495639,
+        "keep_to_self": 0.12208671787169326,
+        "dry_out": 0.2055687362305826,
+        "drown_sorrows": 0.19432031072147635,
+        "avoid_marnie": 0.032967188632844674
+      }
+    },
+    {
+      "day": 8,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "规则权重抽样（看着谢恩，必要时劝/请他，权重 1.30）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.83181640625,
+        "look_after_shane": 1.3,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.39309121712403616,
+        "seek_company": 0.19654560856201808,
+        "keep_to_self": 0.10899324118551808,
+        "look_after_shane": 0.17033952742041567,
+        "keep_bar_lively": 0.13103040570801205
+      }
+    },
+    {
+      "day": 8,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8946606445312499,
+        "come_out_of_the_forge": 0.6288838704427083,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4014159538341164,
+        "seek_company": 0.1271150520474702,
+        "keep_to_self": 0.119710351994119,
+        "come_out_of_the_forge": 0.08414800623488354,
+        "stay_in_forge": 0.2676106358894109
+      }
+    },
+    {
+      "day": 8,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.78624267578125,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.41173484517221787,
+        "seek_company": 0.16469393806888719,
+        "keep_to_self": 0.10790783546019442,
+        "show_her_work": 0.12352045355166537,
+        "sell_carvings": 0.192142927747035
+      }
+    },
+    {
+      "day": 8,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.44665518405170557,
+        "seek_company": 0.1637735674856254,
+        "keep_to_self": 0.14888506135056853,
+        "find_students": 0.10421954294539797
+      }
+    },
+    {
+      "day": 8,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "规则权重抽样（想私下见玛妮，权重 2.90）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.8849688720703125,
+        "meet_marnie": 2.9,
+        "keep_face": 0.94,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3100785170131551,
+        "seek_company": 0.1395353326559198,
+        "keep_to_self": 0.09146994515145569,
+        "meet_marnie": 0.2997425664460499,
+        "keep_face": 0.09715793533078859,
+        "patronize_arts": 0.06201570340263102
+      }
+    },
+    {
+      "day": 9,
+      "npc": "pierre",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8459954833984376,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.39756186000908006,
+        "seek_company": 0.15902474400363206,
+        "keep_to_self": 0.11211184597972122,
+        "mind_the_shop": 0.2650412400060534,
+        "court_the_mayor": 0.06626031000151335
+      }
+    },
+    {
+      "day": 9,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.851978759765625,
+        "watch_over_shane": 2.9885,
+        "meet_lewis": 1.5600000000000003,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.27396062453658504,
+        "seek_company": 0.11415026022357709,
+        "keep_to_self": 0.07780287770576524,
+        "watch_over_shane": 0.27291044214252813,
+        "meet_lewis": 0.14245952475902424,
+        "sell_eggs": 0.11871627063252017
+      }
+    },
+    {
+      "day": 9,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "规则权重抽样（试着少喝/今晚忍一忍，权重 1.89）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.1382379150390625,
+        "dry_out": 1.8862000000000003,
+        "drown_sorrows": 2.0637298583984376,
+        "avoid_marnie": 0.3
+      },
+      "probabilities": {
+        "routine": 0.3178583038588391,
+        "seek_company": 0.11125040635059369,
+        "keep_to_self": 0.12059945768737927,
+        "dry_out": 0.19984811091284746,
+        "drown_sorrows": 0.21865789080445652,
+        "avoid_marnie": 0.03178583038588391
+      }
+    },
+    {
+      "day": 9,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8238623046875,
+        "look_after_shane": 1.6,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.37860324733625134,
+        "seek_company": 0.18930162366812567,
+        "keep_to_self": 0.10397231463753853,
+        "look_after_shane": 0.20192173191266738,
+        "keep_bar_lively": 0.1262010824454171
+      }
+    },
+    {
+      "day": 9,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8959954833984375,
+        "come_out_of_the_forge": 0.6299962361653646,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4012845536130475,
+        "seek_company": 0.12707344197746506,
+        "keep_to_self": 0.11984971586494957,
+        "come_out_of_the_forge": 0.08426925280250613,
+        "stay_in_forge": 0.2675230357420317
+      }
+    },
+    {
+      "day": 9,
+      "npc": "leah",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.82）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.8171820068359374,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.4099939016410015,
+        "seek_company": 0.16399756065640064,
+        "keep_to_self": 0.11167987977782985,
+        "show_her_work": 0.12299817049230045,
+        "sell_carvings": 0.19133048743246736
+      }
+    },
+    {
+      "day": 9,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.92）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.4461004398516575,
+        "seek_company": 0.16357016127894108,
+        "keep_to_self": 0.14870014661721914,
+        "find_students": 0.1040901026320534
+      }
+    },
+    {
+      "day": 9,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "规则权重抽样（保住体面，少冒险，权重 0.86）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.8887266540527343,
+        "meet_marnie": 2.9,
+        "keep_face": 0.86,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.31254145556206175,
+        "seek_company": 0.1406436550029278,
+        "keep_to_self": 0.0925879740181475,
+        "meet_marnie": 0.30212340704332635,
+        "keep_face": 0.08959521726112436,
+        "patronize_arts": 0.06250829111241235
+      }
+    }
+  ],
+  "gold": {
+    "pierre": 1680,
+    "marnie": 380,
+    "shane": 100,
+    "gus": 1360,
+    "clint": 500,
+    "leah": 430,
+    "penny": 175,
+    "lewis": 50
+  }
+}

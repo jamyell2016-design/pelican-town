@@ -1,0 +1,330 @@
+{
+  "day": 2,
+  "kinds": {
+    "wander": 1,
+    "persuade_refused": 1,
+    "invite_declined": 1,
+    "invite_accepted": 6,
+    "invite_missed": 2,
+    "lesson_taken": 1,
+    "drink_together": 1
+  },
+  "events": [
+    {
+      "id": "ev_1",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "wander",
+      "actors": [
+        "penny"
+      ],
+      "text": "佩妮没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_3",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.31,
+      "roll": 0.505,
+      "outcome": "refused",
+      "line": "唉，不接话也罢。少喝点，阿姨求你。"
+    },
+    {
+      "id": "ev_5",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_declined",
+      "actors": [
+        "penny",
+        "clint"
+      ],
+      "text": "佩妮邀克林特来上一节课，克林特婉拒了。",
+      "p": 0.267,
+      "roll": 0.325,
+      "outcome": "lesson",
+      "line": "没关系……你有空的时候再来就好。"
+    },
+    {
+      "id": "ev_8",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔答应了。",
+      "p": 0.653,
+      "roll": 0.11,
+      "outcome": "drink",
+      "line": "太好了，今晚我给你留个靠窗的位子。"
+    },
+    {
+      "id": "ev_10",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_missed",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "皮埃尔答应了格斯的邀请，却没有出现。",
+      "outcome": "drink"
+    },
+    {
+      "id": "ev_13",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.442,
+      "roll": 0.284,
+      "outcome": "drink",
+      "line": "好，今晚来坐，我给你留个安静的位子。"
+    },
+    {
+      "id": "ev_16",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.653,
+      "roll": 0.364,
+      "outcome": "lesson",
+      "line": "谢谢您答应。我会好好准备这一课。"
+    },
+    {
+      "id": "ev_19",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "格斯邀莉亚去酒馆坐坐，莉亚答应了。",
+      "p": 0.667,
+      "roll": 0.148,
+      "outcome": "drink",
+      "line": "好，莉亚，位子我留着，你来了就坐。"
+    },
+    {
+      "id": "ev_21",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_23",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "invite_missed",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "莉亚答应了格斯的邀请，却没有出现。",
+      "outcome": "drink"
+    },
+    {
+      "id": "ev_26",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.763,
+      "roll": 0.579,
+      "outcome": "exhibit",
+      "line": "镇长肯来看，我就把最好的拿出来。"
+    },
+    {
+      "id": "ev_29",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "invite_accepted",
+      "actors": [
+        "shane",
+        "clint"
+      ],
+      "text": "谢恩邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.352,
+      "roll": 0.382,
+      "outcome": "drink",
+      "line": "行。走吧，少废话。"
+    },
+    {
+      "id": "ev_31",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "克林特被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    }
+  ],
+  "intentLog": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "Jev 概率采样（routine=0.06, seek_company=0.00, keep_to_self=0.01, mind_the_shop=0.90, court_the_mayor=0.03）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "Jev 概率采样（routine=0.16, seek_company=0.00, keep_to_self=0.01, watch_over_shane=0.50, meet_lewis=0.04, sell_eggs=0.29）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "Jev 概率采样（routine=0.30, seek_company=0.00, keep_to_self=0.06, dry_out=0.01, drown_sorrows=0.63, avoid_marnie=0.00）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "Jev 概率采样（routine=0.74, seek_company=0.02, keep_to_self=0.01, look_after_shane=0.15, keep_bar_lively=0.08）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "Jev 概率采样（routine=0.13, seek_company=0.00, keep_to_self=0.19, come_out_of_the_forge=0.01, stay_in_forge=0.67）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "Jev 概率采样（routine=0.42, seek_company=0.01, keep_to_self=0.07, show_her_work=0.01, sell_carvings=0.49）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "Jev 概率采样（routine=0.33, seek_company=0.01, keep_to_self=0.09, find_students=0.57）",
+      "source": "jev"
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "Jev 概率采样（routine=0.30, seek_company=0.01, keep_to_self=0.01, meet_marnie=0.10, keep_face=0.51, patronize_arts=0.07）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.02, keep_to_self=0.01, mind_the_shop=0.96, court_the_mayor=0.01）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "Jev 概率采样（routine=0.60, seek_company=0.00, keep_to_self=0.01, watch_over_shane=0.30, meet_lewis=0.01, sell_eggs=0.08）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, dry_out=0.00, drown_sorrows=1.00, avoid_marnie=0.00）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "Jev 概率采样（routine=0.01, seek_company=0.01, keep_to_self=0.00, look_after_shane=0.01, keep_bar_lively=0.97）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.02, come_out_of_the_forge=0.01, stay_in_forge=0.97）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, show_her_work=0.02, sell_carvings=0.97）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.01, find_students=0.99）",
+      "source": "jev"
+    },
+    {
+      "day": 2,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "Jev 概率采样（routine=0.00, seek_company=0.00, keep_to_self=0.00, meet_marnie=0.00, keep_face=0.98, patronize_arts=0.02）",
+      "source": "jev"
+    }
+  ],
+  "gold": {
+    "pierre": 2000,
+    "marnie": 540,
+    "shane": 20,
+    "gus": 1060,
+    "clint": 500,
+    "leah": 180,
+    "penny": 75,
+    "lewis": 300
+  }
+}

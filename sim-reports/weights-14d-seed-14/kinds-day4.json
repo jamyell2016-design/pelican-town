@@ -1,0 +1,19 @@
+{
+  "wander": 1,
+  "persuade_refused": 2,
+  "invite_declined": 2,
+  "invite_accepted": 7,
+  "invite_missed": 2,
+  "lesson_taken": 3,
+  "drink_together": 2,
+  "persuade_accepted": 1,
+  "meeting_arranged": 1,
+  "promise_broken": 1,
+  "rumor_started": 2,
+  "secret_meeting": 1,
+  "gossip": 6,
+  "ranch_neglected": 2,
+  "drinking_streak": 2,
+  "art_bought": 1,
+  "betrayed_reaction": 1
+}

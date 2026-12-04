@@ -1,0 +1,2269 @@
+{
+  "day": 13,
+  "kinds": {
+    "wander": 10,
+    "persuade_refused": 8,
+    "invite_declined": 7,
+    "invite_accepted": 17,
+    "invite_missed": 2,
+    "meeting_arranged": 5,
+    "art_bought": 4,
+    "lesson_taken": 4,
+    "drink_together": 8,
+    "secret_meeting": 4,
+    "ranch_neglected": 6,
+    "drinking_streak": 8,
+    "exhibit_attended": 2,
+    "shifts_cut": 2,
+    "sell_refused": 1,
+    "rumor_started": 1,
+    "gossip": 7,
+    "tab_given": 1,
+    "shifts_resumed": 2,
+    "goods_accepted": 2,
+    "tab_repaid": 1,
+    "sale_refused": 1,
+    "secret_witnessed": 1,
+    "secret_promised": 1
+  },
+  "events": [
+    {
+      "id": "ev_1",
+      "day": 1,
+      "period": "morning",
+      "tick": 0,
+      "kind": "wander",
+      "actors": [
+        "penny"
+      ],
+      "text": "佩妮没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_3",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.41,
+      "roll": 0.505,
+      "outcome": "refused",
+      "line": "好吧，当我多嘴。晚饭记得吃。"
+    },
+    {
+      "id": "ev_5",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_declined",
+      "actors": [
+        "penny",
+        "clint"
+      ],
+      "text": "佩妮邀克林特来上一节课，克林特婉拒了。",
+      "p": 0.267,
+      "roll": 0.325,
+      "outcome": "lesson",
+      "line": "没关系……是我唐突了。"
+    },
+    {
+      "id": "ev_8",
+      "day": 1,
+      "period": "afternoon",
+      "tick": 1,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔答应了。",
+      "p": 0.653,
+      "roll": 0.11,
+      "outcome": "drink",
+      "line": "好，门开着。你来了，热汤给你留着。"
+    },
+    {
+      "id": "ev_10",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_missed",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "皮埃尔答应了格斯的邀请，却没有出现。",
+      "outcome": "drink"
+    },
+    {
+      "id": "ev_13",
+      "day": 1,
+      "period": "evening",
+      "tick": 2,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.442,
+      "roll": 0.284,
+      "outcome": "drink",
+      "line": "克林特，位子给你留着，来了就喝一杯。"
+    },
+    {
+      "id": "ev_16",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.653,
+      "roll": 0.364,
+      "outcome": "lesson",
+      "line": "谢谢您……我会好好准备的。"
+    },
+    {
+      "id": "ev_19",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "meeting_arranged",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯递了话，约玛妮到牧场私下见一面，玛妮应了。",
+      "p": 0.636,
+      "roll": 0.467,
+      "outcome": "ranch"
+    },
+    {
+      "id": "ev_21",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮婉拒了。",
+      "p": 0.419,
+      "roll": 0.933,
+      "outcome": "drink",
+      "line": "没关系，佩妮。想来的时候，门开着。"
+    },
+    {
+      "id": "ev_23",
+      "day": 2,
+      "period": "morning",
+      "tick": 4,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯买下了莉亚的一件木雕。",
+      "p": 0.57,
+      "roll": 0.208,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_25",
+      "day": 2,
+      "period": "afternoon",
+      "tick": 5,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_27",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "invite_declined",
+      "actors": [
+        "lewis",
+        "clint"
+      ],
+      "text": "刘易斯邀克林特去酒馆坐坐，克林特婉拒了。",
+      "p": 0.38,
+      "roll": 0.382,
+      "outcome": "drink",
+      "line": "无妨。克林特向来实在，改日再说便是。"
+    },
+    {
+      "id": "ev_29",
+      "day": 2,
+      "period": "evening",
+      "tick": 6,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "克林特被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_32",
+      "day": 3,
+      "period": "morning",
+      "tick": 8,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚答应了。",
+      "p": 0.647,
+      "roll": 0.575,
+      "outcome": "lesson",
+      "line": "谢谢你肯来……我会认真教的。"
+    },
+    {
+      "id": "ev_35",
+      "day": 3,
+      "period": "morning",
+      "tick": 8,
+      "kind": "meeting_arranged",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯递了话，约玛妮到农场私下见一面，玛妮应了。",
+      "p": 0.637,
+      "roll": 0.326,
+      "outcome": "farm"
+    },
+    {
+      "id": "ev_37",
+      "day": 3,
+      "period": "morning",
+      "tick": 8,
+      "kind": "wander",
+      "actors": [
+        "penny"
+      ],
+      "text": "佩妮没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_39",
+      "day": 3,
+      "period": "morning",
+      "tick": 8,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯买下了莉亚的一件木雕。",
+      "p": 0.394,
+      "roll": 0.366,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_41",
+      "day": 3,
+      "period": "afternoon",
+      "tick": 9,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "莉亚付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_43",
+      "day": 3,
+      "period": "afternoon",
+      "tick": 9,
+      "kind": "secret_meeting",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯和玛妮在农场私下见了一面。",
+      "outcome": "farm",
+      "line": "能私下见你就好。出了这门，谁也别提。"
+    },
+    {
+      "id": "ev_46",
+      "day": 3,
+      "period": "evening",
+      "tick": 10,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.818,
+      "roll": 0.68,
+      "outcome": "drink",
+      "line": "那就好，克林特。老位子给你留着。"
+    },
+    {
+      "id": "ev_48",
+      "day": 3,
+      "period": "night",
+      "tick": 11,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 1 枚鸡蛋。",
+      "outcome": "1"
+    },
+    {
+      "id": "ev_50",
+      "day": 3,
+      "period": "night",
+      "tick": 11,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着3天去喝酒了。",
+      "outcome": "3"
+    },
+    {
+      "id": "ev_52",
+      "day": 4,
+      "period": "morning",
+      "tick": 12,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.395,
+      "roll": 0.901,
+      "outcome": "refused",
+      "line": "又没接话。你歇着，我去喂鸡。"
+    },
+    {
+      "id": "ev_55",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.806,
+      "roll": 0.09,
+      "outcome": "exhibit",
+      "line": "……谢谢。那我把作品摆出来给你看。"
+    },
+    {
+      "id": "ev_57",
+      "day": 4,
+      "period": "afternoon",
+      "tick": 13,
+      "kind": "wander",
+      "actors": [
+        "marnie"
+      ],
+      "text": "玛妮没按平常的路线走，临时拐去了酒馆。",
+      "outcome": "saloon"
+    },
+    {
+      "id": "ev_59",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "克林特被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_61",
+      "day": 4,
+      "period": "evening",
+      "tick": 14,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_63",
+      "day": 4,
+      "period": "night",
+      "tick": 15,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 2 枚鸡蛋。",
+      "outcome": "2"
+    },
+    {
+      "id": "ev_65",
+      "day": 4,
+      "period": "night",
+      "tick": 15,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着4天去喝酒了。",
+      "outcome": "4"
+    },
+    {
+      "id": "ev_68",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮邀刘易斯来上一节课，刘易斯答应了。",
+      "p": 0.681,
+      "roll": 0.541,
+      "outcome": "lesson",
+      "line": "谢谢您还愿意来……我会认真教。"
+    },
+    {
+      "id": "ev_71",
+      "day": 5,
+      "period": "morning",
+      "tick": 16,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "格斯邀莉亚去酒馆坐坐，莉亚答应了。",
+      "p": 0.672,
+      "roll": 0.555,
+      "outcome": "drink",
+      "line": "那就好，莉亚。门开着，你来了有位子。"
+    },
+    {
+      "id": "ev_73",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "invite_missed",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "刘易斯答应了佩妮的邀请，却没有出现。",
+      "outcome": "lesson"
+    },
+    {
+      "id": "ev_75",
+      "day": 5,
+      "period": "afternoon",
+      "tick": 17,
+      "kind": "wander",
+      "actors": [
+        "clint"
+      ],
+      "text": "克林特没按平常的路线走，临时拐去了广场。",
+      "outcome": "square"
+    },
+    {
+      "id": "ev_77",
+      "day": 5,
+      "period": "evening",
+      "tick": 18,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "leah"
+      ],
+      "text": "莉亚被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_79",
+      "day": 5,
+      "period": "night",
+      "tick": 19,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 2 枚鸡蛋。",
+      "outcome": "2"
+    },
+    {
+      "id": "ev_81",
+      "day": 5,
+      "period": "night",
+      "tick": 19,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着5天去喝酒了。",
+      "outcome": "5"
+    },
+    {
+      "id": "ev_84",
+      "day": 6,
+      "period": "morning",
+      "tick": 20,
+      "kind": "meeting_arranged",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯递了话，约玛妮到牧场私下见一面，玛妮应了。",
+      "p": 0.658,
+      "roll": 0.568,
+      "outcome": "ranch"
+    },
+    {
+      "id": "ev_86",
+      "day": 6,
+      "period": "afternoon",
+      "tick": 21,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.116,
+      "roll": 0.921,
+      "outcome": "refused",
+      "line": "你不接话。我在，也不问了。"
+    },
+    {
+      "id": "ev_89",
+      "day": 6,
+      "period": "afternoon",
+      "tick": 21,
+      "kind": "invite_accepted",
+      "actors": [
+        "lewis",
+        "clint"
+      ],
+      "text": "刘易斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.743,
+      "roll": 0.659,
+      "outcome": "drink",
+      "line": "好。克林特肯来，今晚酒馆见。"
+    },
+    {
+      "id": "ev_92",
+      "day": 6,
+      "period": "afternoon",
+      "tick": 21,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮答应了。",
+      "p": 0.42,
+      "roll": 0.08,
+      "outcome": "drink",
+      "line": "那就好。门还开着，佩妮，你来了有位子。"
+    },
+    {
+      "id": "ev_94",
+      "day": 6,
+      "period": "afternoon",
+      "tick": 21,
+      "kind": "secret_meeting",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯和玛妮在牧场私下见了一面。",
+      "outcome": "ranch",
+      "line": "又见着你了。这事还是只留在牧场。"
+    },
+    {
+      "id": "ev_96",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "persuade_refused",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯劝谢恩少喝点，谢恩没接话。",
+      "p": 0.03,
+      "roll": 0.459,
+      "outcome": "refused",
+      "line": "行，谢恩。不想说就不说，汤还热着。"
+    },
+    {
+      "id": "ev_98",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "drink_together",
+      "actors": [
+        "lewis",
+        "clint"
+      ],
+      "text": "克林特被刘易斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_100",
+      "day": 6,
+      "period": "evening",
+      "tick": 22,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "佩妮被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_102",
+      "day": 6,
+      "period": "night",
+      "tick": 23,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 3 枚鸡蛋。",
+      "outcome": "3"
+    },
+    {
+      "id": "ev_104",
+      "day": 6,
+      "period": "night",
+      "tick": 23,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着6天去喝酒了。",
+      "outcome": "6"
+    },
+    {
+      "id": "ev_106",
+      "day": 7,
+      "period": "morning",
+      "tick": 24,
+      "kind": "shifts_cut",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮这两天没给谢恩排班（看谢恩连着喝酒不放心）。",
+      "outcome": "看谢恩连着喝酒不放心"
+    },
+    {
+      "id": "ev_108",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "sell_refused",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮带着蛋去杂货店，皮埃尔今天不想收，没收。",
+      "p": 0.94,
+      "roll": 0.961,
+      "outcome": "今天不想收",
+      "line": "今天不收。蛋我先拎回去。"
+    },
+    {
+      "id": "ev_111",
+      "day": 7,
+      "period": "afternoon",
+      "tick": 25,
+      "kind": "rumor_started",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮开始念叨：听说皮埃尔拒收了玛妮的货。",
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_113",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "persuade_refused",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯劝谢恩少喝点，谢恩没接话。",
+      "p": 0.03,
+      "roll": 0.405,
+      "outcome": "refused",
+      "line": "好，谢恩。这句我说完了，你坐着吧。"
+    },
+    {
+      "id": "ev_115",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "wander",
+      "actors": [
+        "lewis"
+      ],
+      "text": "刘易斯没按平常的路线走，临时拐去了杂货店。",
+      "outcome": "store"
+    },
+    {
+      "id": "ev_117",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "gossip",
+      "actors": [
+        "marnie",
+        "leah"
+      ],
+      "text": "玛妮把一件事告诉了莉亚：听说皮埃尔拒收了玛妮的货（可信度 0.60）。",
+      "p": 0.309,
+      "roll": 0.068,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_119",
+      "day": 7,
+      "period": "evening",
+      "tick": 26,
+      "kind": "gossip",
+      "actors": [
+        "marnie",
+        "penny"
+      ],
+      "text": "玛妮把一件事告诉了佩妮：听说皮埃尔拒收了玛妮的货（可信度 0.60）。",
+      "p": 0.309,
+      "roll": 0.225,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_121",
+      "day": 7,
+      "period": "night",
+      "tick": 27,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着7天去喝酒了。",
+      "outcome": "7"
+    },
+    {
+      "id": "ev_123",
+      "day": 8,
+      "period": "morning",
+      "tick": 28,
+      "kind": "wander",
+      "actors": [
+        "lewis"
+      ],
+      "text": "刘易斯没按平常的路线走，临时拐去了农场。",
+      "outcome": "farm"
+    },
+    {
+      "id": "ev_125",
+      "day": 8,
+      "period": "afternoon",
+      "tick": 29,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.03,
+      "roll": 0.513,
+      "outcome": "refused",
+      "line": "嘴又没管住。你歇着吧。"
+    },
+    {
+      "id": "ev_128",
+      "day": 8,
+      "period": "afternoon",
+      "tick": 29,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮答应了。",
+      "p": 0.435,
+      "roll": 0.273,
+      "outcome": "drink",
+      "line": "好，佩妮。老位子还在，来了就坐。"
+    },
+    {
+      "id": "ev_131",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "tab_given",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "谢恩身上不够，格斯把酒记在账上，说明天傍晚结。",
+      "p": 0.475,
+      "roll": 0.386,
+      "outcome": "tab",
+      "line": "谢恩，这杯先记账。明天傍晚结就行。"
+    },
+    {
+      "id": "ev_133",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "佩妮被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_135",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "gossip",
+      "actors": [
+        "leah",
+        "shane"
+      ],
+      "text": "莉亚把一件事告诉了谢恩：听说皮埃尔拒收了玛妮的货（可信度 0.37）。",
+      "p": 0.438,
+      "roll": 0.322,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_137",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "gossip",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚把一件事告诉了刘易斯：听说皮埃尔拒收了玛妮的货（可信度 0.38）。",
+      "p": 0.628,
+      "roll": 0.151,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_139",
+      "day": 8,
+      "period": "evening",
+      "tick": 30,
+      "kind": "gossip",
+      "actors": [
+        "penny",
+        "gus"
+      ],
+      "text": "佩妮把一件事告诉了格斯：听说皮埃尔拒收了玛妮的货（可信度 0.38）。",
+      "p": 0.448,
+      "roll": 0.284,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_141",
+      "day": 8,
+      "period": "night",
+      "tick": 31,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着8天去喝酒了。",
+      "outcome": "8"
+    },
+    {
+      "id": "ev_143",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "shifts_resumed",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮恢复了谢恩的排班。",
+      "outcome": "resumed"
+    },
+    {
+      "id": "ev_146",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚答应了。",
+      "p": 0.672,
+      "roll": 0.149,
+      "outcome": "lesson",
+      "line": "谢谢你肯再来……我会认真教。"
+    },
+    {
+      "id": "ev_149",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "格斯邀皮埃尔去酒馆坐坐，皮埃尔答应了。",
+      "p": 0.653,
+      "roll": 0.366,
+      "outcome": "drink",
+      "line": "那就好，皮埃尔。位子给你留着。"
+    },
+    {
+      "id": "ev_151",
+      "day": 9,
+      "period": "morning",
+      "tick": 32,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯买下了莉亚的一件木雕。",
+      "p": 0.423,
+      "roll": 0.393,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_153",
+      "day": 9,
+      "period": "afternoon",
+      "tick": 33,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特婉拒了。",
+      "p": 0.47,
+      "roll": 0.656,
+      "outcome": "drink",
+      "line": "没关系，克林特。想坐的时候，位子还在。"
+    },
+    {
+      "id": "ev_155",
+      "day": 9,
+      "period": "afternoon",
+      "tick": 33,
+      "kind": "goods_accepted",
+      "actors": [
+        "marnie",
+        "pierre"
+      ],
+      "text": "玛妮把8个蛋卖给了皮埃尔，换回 320 金。",
+      "p": 0.94,
+      "roll": 0.858,
+      "outcome": "8"
+    },
+    {
+      "id": "ev_157",
+      "day": 9,
+      "period": "afternoon",
+      "tick": 33,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "莉亚付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_159",
+      "day": 9,
+      "period": "evening",
+      "tick": 34,
+      "kind": "tab_repaid",
+      "actors": [
+        "shane",
+        "gus"
+      ],
+      "text": "谢恩把昨天的酒钱还给了格斯。",
+      "p": 0.526,
+      "roll": 0.151,
+      "outcome": "paid",
+      "line": "……还清了。别提了。"
+    },
+    {
+      "id": "ev_161",
+      "day": 9,
+      "period": "evening",
+      "tick": 34,
+      "kind": "drink_together",
+      "actors": [
+        "gus",
+        "pierre"
+      ],
+      "text": "皮埃尔被格斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_163",
+      "day": 9,
+      "period": "night",
+      "tick": 35,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 3 枚鸡蛋。",
+      "outcome": "3"
+    },
+    {
+      "id": "ev_165",
+      "day": 9,
+      "period": "night",
+      "tick": 35,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着9天去喝酒了。",
+      "outcome": "9"
+    },
+    {
+      "id": "ev_168",
+      "day": 10,
+      "period": "morning",
+      "tick": 36,
+      "kind": "meeting_arranged",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯递了话，约玛妮到杂货店私下见一面，玛妮应了。",
+      "p": 0.669,
+      "roll": 0.346,
+      "outcome": "store"
+    },
+    {
+      "id": "ev_170",
+      "day": 10,
+      "period": "afternoon",
+      "tick": 37,
+      "kind": "persuade_refused",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮劝谢恩少喝点，谢恩没接话。",
+      "p": 0.214,
+      "roll": 0.498,
+      "outcome": "refused",
+      "line": "又不吭声。鸡我去看，你在就行。"
+    },
+    {
+      "id": "ev_173",
+      "day": 10,
+      "period": "afternoon",
+      "tick": 37,
+      "kind": "invite_accepted",
+      "actors": [
+        "lewis",
+        "clint"
+      ],
+      "text": "刘易斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.395,
+      "roll": 0.027,
+      "outcome": "drink",
+      "line": "说定了。克林特，今晚我在酒馆等你。"
+    },
+    {
+      "id": "ev_175",
+      "day": 10,
+      "period": "afternoon",
+      "tick": 37,
+      "kind": "secret_meeting",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯和玛妮在杂货店私下见了一面。",
+      "outcome": "store",
+      "line": "这地方不稳当。见过就走，别让人撞见。"
+    },
+    {
+      "id": "ev_177",
+      "day": 10,
+      "period": "evening",
+      "tick": 38,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "penny"
+      ],
+      "text": "格斯邀佩妮去酒馆坐坐，佩妮婉拒了。",
+      "p": 0.451,
+      "roll": 0.501,
+      "outcome": "drink",
+      "line": "没关系，佩妮。不想来就不来，门还开着。"
+    },
+    {
+      "id": "ev_179",
+      "day": 10,
+      "period": "evening",
+      "tick": 38,
+      "kind": "wander",
+      "actors": [
+        "penny"
+      ],
+      "text": "佩妮没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_181",
+      "day": 10,
+      "period": "evening",
+      "tick": 38,
+      "kind": "art_bought",
+      "actors": [
+        "leah",
+        "gus"
+      ],
+      "text": "格斯买下了莉亚的一件木雕。",
+      "p": 0.384,
+      "roll": 0.009,
+      "outcome": "bought"
+    },
+    {
+      "id": "ev_183",
+      "day": 10,
+      "period": "evening",
+      "tick": 38,
+      "kind": "drink_together",
+      "actors": [
+        "lewis",
+        "clint"
+      ],
+      "text": "克林特被刘易斯拉去酒馆坐了一会儿。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_185",
+      "day": 10,
+      "period": "evening",
+      "tick": 38,
+      "kind": "gossip",
+      "actors": [
+        "marnie",
+        "clint"
+      ],
+      "text": "玛妮把一件事告诉了克林特：听说皮埃尔拒收了玛妮的货（可信度 0.60）。",
+      "p": 0.258,
+      "roll": 0.124,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_187",
+      "day": 10,
+      "period": "night",
+      "tick": 39,
+      "kind": "ranch_neglected",
+      "actors": [
+        "shane",
+        "marnie"
+      ],
+      "text": "谢恩带着宿醉上工，做事心不在焉，少产了 3 枚鸡蛋。",
+      "outcome": "3"
+    },
+    {
+      "id": "ev_189",
+      "day": 10,
+      "period": "night",
+      "tick": 39,
+      "kind": "drinking_streak",
+      "actors": [
+        "shane"
+      ],
+      "text": "谢恩已经连着10天去喝酒了。",
+      "outcome": "10"
+    },
+    {
+      "id": "ev_191",
+      "day": 11,
+      "period": "morning",
+      "tick": 40,
+      "kind": "shifts_cut",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮这两天没给谢恩排班（看谢恩连着喝酒不放心）。",
+      "outcome": "看谢恩连着喝酒不放心"
+    },
+    {
+      "id": "ev_194",
+      "day": 11,
+      "period": "afternoon",
+      "tick": 41,
+      "kind": "invite_accepted",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "佩妮邀莉亚来上一节课，莉亚答应了。",
+      "p": 0.7,
+      "roll": 0.498,
+      "outcome": "lesson",
+      "line": "谢谢你……有你来，我就安心些。"
+    },
+    {
+      "id": "ev_196",
+      "day": 11,
+      "period": "afternoon",
+      "tick": 41,
+      "kind": "invite_declined",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特婉拒了。",
+      "p": 0.47,
+      "roll": 0.668,
+      "outcome": "drink",
+      "line": "没关系。不想来就不拉你，克林特。"
+    },
+    {
+      "id": "ev_198",
+      "day": 11,
+      "period": "afternoon",
+      "tick": 41,
+      "kind": "wander",
+      "actors": [
+        "pierre"
+      ],
+      "text": "皮埃尔没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_200",
+      "day": 11,
+      "period": "afternoon",
+      "tick": 41,
+      "kind": "wander",
+      "actors": [
+        "lewis"
+      ],
+      "text": "刘易斯没按平常的路线走，临时拐去了铁匠铺。",
+      "outcome": "forge"
+    },
+    {
+      "id": "ev_202",
+      "day": 11,
+      "period": "evening",
+      "tick": 42,
+      "kind": "persuade_refused",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "格斯劝谢恩少喝点，谢恩没接话。",
+      "p": 0.03,
+      "roll": 0.624,
+      "outcome": "refused",
+      "line": "行，谢恩。我闭嘴，位子还是你的。"
+    },
+    {
+      "id": "ev_204",
+      "day": 11,
+      "period": "evening",
+      "tick": 42,
+      "kind": "sale_refused",
+      "actors": [
+        "gus",
+        "shane"
+      ],
+      "text": "谢恩想买啤酒，格斯摇头没卖。",
+      "p": 0.21,
+      "roll": 0.062,
+      "outcome": "too_much",
+      "line": "谢恩，啤酒这回不卖。要汤跟我说。"
+    },
+    {
+      "id": "ev_206",
+      "day": 11,
+      "period": "evening",
+      "tick": 42,
+      "kind": "lesson_taken",
+      "actors": [
+        "penny",
+        "leah"
+      ],
+      "text": "莉亚付了课酬，在广场上了佩妮的一堂课。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_208",
+      "day": 11,
+      "period": "evening",
+      "tick": 42,
+      "kind": "gossip",
+      "actors": [
+        "shane",
+        "pierre"
+      ],
+      "text": "谢恩把一件事告诉了皮埃尔：听说皮埃尔拒收了玛妮的货（可信度 0.23）。",
+      "p": 0.143,
+      "roll": 0.076,
+      "outcome": "pierre_refused_goods"
+    },
+    {
+      "id": "ev_210",
+      "day": 12,
+      "period": "afternoon",
+      "tick": 45,
+      "kind": "wander",
+      "actors": [
+        "clint"
+      ],
+      "text": "克林特没按平常的路线走，临时拐去了酒馆。",
+      "outcome": "saloon"
+    },
+    {
+      "id": "ev_212",
+      "day": 12,
+      "period": "afternoon",
+      "tick": 45,
+      "kind": "goods_accepted",
+      "actors": [
+        "leah",
+        "pierre"
+      ],
+      "text": "莉亚把1个木雕卖给了皮埃尔，换回 100 金。",
+      "p": 0.933,
+      "roll": 0.404,
+      "outcome": "1"
+    },
+    {
+      "id": "ev_215",
+      "day": 12,
+      "period": "evening",
+      "tick": 46,
+      "kind": "meeting_arranged",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯递了话，约玛妮到酒馆私下见一面，玛妮应了。",
+      "p": 0.691,
+      "roll": 0.394,
+      "outcome": "saloon"
+    },
+    {
+      "id": "ev_217",
+      "day": 13,
+      "period": "morning",
+      "tick": 48,
+      "kind": "shifts_resumed",
+      "actors": [
+        "marnie",
+        "shane"
+      ],
+      "text": "玛妮恢复了谢恩的排班。",
+      "outcome": "resumed"
+    },
+    {
+      "id": "ev_220",
+      "day": 13,
+      "period": "morning",
+      "tick": 48,
+      "kind": "invite_accepted",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "莉亚邀刘易斯看她的作品展示，刘易斯答应了。",
+      "p": 0.828,
+      "roll": 0.141,
+      "outcome": "exhibit",
+      "line": "你又答应了。那我把这件摆出来。"
+    },
+    {
+      "id": "ev_222",
+      "day": 13,
+      "period": "morning",
+      "tick": 48,
+      "kind": "invite_declined",
+      "actors": [
+        "penny",
+        "lewis"
+      ],
+      "text": "佩妮想请刘易斯上课，对方囊中羞涩，没有应下。",
+      "p": 0,
+      "roll": 0.875,
+      "outcome": "lesson",
+      "line": "没关系……您不必为这个为难。"
+    },
+    {
+      "id": "ev_224",
+      "day": 13,
+      "period": "morning",
+      "tick": 48,
+      "kind": "secret_meeting",
+      "actors": [
+        "lewis",
+        "marnie"
+      ],
+      "text": "刘易斯和玛妮在酒馆私下见了一面。",
+      "outcome": "saloon",
+      "line": "这地方我就不该约。见过了，快分开。"
+    },
+    {
+      "id": "ev_226",
+      "day": 13,
+      "period": "morning",
+      "tick": 48,
+      "kind": "secret_witnessed",
+      "actors": [
+        "gus",
+        "lewis",
+        "marnie"
+      ],
+      "text": "格斯撞见了这件事，装作什么也没看见。",
+      "outcome": "keep_quiet|mind:cursor"
+    },
+    {
+      "id": "ev_229",
+      "day": 13,
+      "period": "afternoon",
+      "tick": 49,
+      "kind": "secret_promised",
+      "actors": [
+        "marnie",
+        "gus"
+      ],
+      "text": "玛妮拜托格斯别把看到的事说出去，格斯答应了。",
+      "p": 0.503,
+      "roll": 0.094,
+      "outcome": "promised"
+    },
+    {
+      "id": "ev_231",
+      "day": 13,
+      "period": "afternoon",
+      "tick": 49,
+      "kind": "exhibit_attended",
+      "actors": [
+        "leah",
+        "lewis"
+      ],
+      "text": "刘易斯来看了莉亚的作品，莉亚心里亮了一点。",
+      "outcome": "done"
+    },
+    {
+      "id": "ev_234",
+      "day": 13,
+      "period": "evening",
+      "tick": 50,
+      "kind": "invite_accepted",
+      "actors": [
+        "gus",
+        "clint"
+      ],
+      "text": "格斯邀克林特去酒馆坐坐，克林特答应了。",
+      "p": 0.467,
+      "roll": 0.287,
+      "outcome": "drink",
+      "line": "好，克林特。老位子还在，来了就坐。"
+    }
+  ],
+  "intentLog": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "第一天早上店里没人，先守柜台、盘点货。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "谢恩就在牧场，今早先盯着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "人就在牧场，不想跟玛妮多话，干活就行。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "早上店里空着，存货齐，先把酒馆撑热闹。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "早上铺里有铜矿，就该守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "不敢公开展，靠卖木雕过日子，先把作品卖出去。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "钱不多，靠教课过活，得找人来上课。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "一天才起头，想找空私下见玛妮。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "pierre",
+      "id": "seek_company",
+      "reason": "昨天答应格斯没去，今天得找他把话圆上。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋攒了五枚，手头又紧，今天先拿去换成钱。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "她昨天劝过酒，今天更不想开口，干活就行。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨天有人爽约，店还是得开口邀人，先把位子坐满。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "铜矿还在手里，人多的地方昨天就够了。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两件木雕还攥在手里，钱没动，今天得卖出去。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天邀课被拒，今天先别张罗，一个人待着。",
+      "source": "cursor"
+    },
+    {
+      "day": 2,
+      "npc": "lewis",
+      "id": "patronize_arts",
+      "reason": "广场上有莉亚，买件木雕也算给镇上长脸。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "pierre",
+      "id": "seek_company",
+      "reason": "昨天没碰上格斯，欠的话今天还得当面说。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆到八枚，钱更紧，今天先拿去卖掉。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "少说话昨天就过了，今天还是自己干活。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨天克林特肯坐，今天还是开门邀人，婉拒就不勉强。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "昨天被拉去，自己说不清。今天想自己走出铺子。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "镇长买走一件，手里还有两件，今天继续卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "课酬到手，心里踏实些，可还得再找人上课。",
+      "source": "cursor"
+    },
+    {
+      "day": 3,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "她应了牧场的约，得找没人的时候去。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "连着两天没见着格斯，货和钱没动，今天先守店。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "他昨夜宿醉上工，少了一枚蛋，今早我看着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "蛋少了一枚。不认错，但今晚想忍一忍。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "连着几天先顾店，谢恩的事挂着，今天看着他，汤也备着。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天没自己走成，今天还是守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "手里还剩一件，卖得动，今天再拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课酬够几天，朋友刚上过课，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 4,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "出了农场就该当没这回事，今天少冒险。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "店空着，怕大公司抢客人，得找镇长说上话。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆了十一枚，钱只剩三百八，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "昨晚没忍住，她又劝。心里堵，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "昨天汤没送出去，谢恩的事不能只搁心里，今天还看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "自己走不出去。守着炉子，格斯来拉再说。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "镇长看过，心里亮了一点，今天还想让人看见。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "昨天没上课，心里有点空，今天想再找人来学。",
+      "source": "cursor"
+    },
+    {
+      "day": 5,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "农场的事搁着。今天照旧少冒险，当个寻常镇长。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天没见着镇长，货还压着，今天先把店守住。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十二枚蛋堆着，钱只剩三百，今天得卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "连着五天了，堵没散。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "店昨晚热闹了，汤还没给谢恩。今天还是先看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "昨晚没人来拉，铺子空了一晚。今天想自己走到门口。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "昨天没看成。佩妮在，作品还在手里，想给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天答应了却没来，今天不想追问，也不再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 6,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "爽约比冒险更丢面子。佩妮在，我今天该露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "守店没人来，大公司的事得当面跟镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十二枚蛋还在，钱只剩二百二，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "这两天没班，人更堵。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "昨晚话已点到，今天不追。店照开，人来了就招呼。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天步子还是别人的。今天守着炉子就好。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两天没看成，心里淡了。两件还在手里，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课约不敢再当真，人就在眼前，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 7,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "佩妮的课还没补上。她在广场，我今天该露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天蛋没收成，货还压着，今天守柜台看收什么。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "蛋堆到十五枚，钱还是二百二，再去试试。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "钱少了，班也停着。堵着，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "少喝的话两回了，到此为止。今天只把店招呼热闹。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "又空了一晚，松快没留住。今天想自己走到门口。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "两件还在手里。传闻只半信，今天还是拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "课约不敢当真，闲话也不想讲，今天还是不张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 8,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "光想没用。佩妮就在广场，今天得真露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "门没响，货没动。大公司的事今天得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "marnie",
+      "id": "sell_eggs",
+      "reason": "十八枚蛋堆着，钱还停在二百二，今天再卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "班恢复了，账今晚要结。想忍一忍，别再记账。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "谢恩的账今天傍晚到期，话已说清。店照开，少喝的事不提。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天说要出门，脚没动，更空。今天守着炉子。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "传闻说过了。两件还在手里，今天专心拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天不该讲那句话，今天想少见人、少开口。",
+      "source": "cursor"
+    },
+    {
+      "day": 9,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "玛妮的名字进了传闻。今天少说话，绝不能附和。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "昨天花了钱，多了八个蛋，今天守店把货看住。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "夜里他又宿醉，少了三枚蛋。今早我看着他。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "shane",
+      "id": "dry_out",
+      "reason": "昨晚没忍住。身上没酒，账刚清，今晚再忍忍。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "账清了。今天还是开门邀人，婉拒就放过。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "昨天推了格斯，人更紧。今天别特意守，也别硬出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "还剩一件。昨天卖得出去，今天把这件也拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天刚上完课，课酬也够，今天不想再张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 10,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "口袋空了，木雕不能再买。佩妮的课还欠着，今天得露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "pierre",
+      "id": "court_the_mayor",
+      "reason": "蛋摆了一天没卖出。大公司的事得找镇长说。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "嘴又漏了。谢恩歇班在家，我今天少出门。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "又停班了。忍了也没用，心里堵，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "木雕摆上了。今天还是开门，婉拒的不拉。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "昨天答应了就松了。今天照旧，话还是不外传。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "格斯买走一件，心里松了。手里这件，今天也拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "歇了一天有点空，对着肯来的朋友，还想再教一节。",
+      "source": "cursor"
+    },
+    {
+      "day": 11,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "昨天杂货店太险。今天少冒险，别再被人撞见。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "谢恩在传拒货的话。今天守柜台，少出去添嘴。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "谢恩还歇着，蛋只有三枚。今天照常过。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "班还停着。格斯不卖也堵。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "话他不接，啤酒我没卖。今天看着他，汤备着，少念。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "格斯的邀推了两次。今天别死守在炉后。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "昨天没卖成，课酬付了。手里两件，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天莉亚刚上过课，课酬够用，今天先不张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "安稳不等于补课。佩妮在广场，今天得真露面。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "木雕和蛋都压着，钱又少了。今天继续守柜台。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "marnie",
+      "id": "meet_lewis",
+      "reason": "刘易斯约在酒馆，我应了，想私下见他，得瞒着。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "班恢复了，也不谢。堵还在，今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "昨天想看着他，硬凑不上。今天店照开，不特意找人。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "昨天说要出门，脚还在炉边。今天守着。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "手里还剩一件。佩妮还没看过，今天想给她看。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "昨天没上课有点空，对着肯来的朋友，还想再教一节。",
+      "source": "cursor"
+    },
+    {
+      "day": 13,
+      "npc": "lewis",
+      "id": "keep_face",
+      "reason": "酒馆太敞，不该私下见。今天少冒险，别被人撞见。",
+      "source": "cursor"
+    }
+  ],
+  "gold": {
+    "pierre": 1580,
+    "marnie": 300,
+    "shane": 20,
+    "gus": 1520,
+    "clint": 500,
+    "leah": 530,
+    "penny": 225,
+    "lewis": 0
+  }
+}

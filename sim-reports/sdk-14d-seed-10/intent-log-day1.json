@@ -1,0 +1,58 @@
+[
+  {
+    "day": 1,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "早上店里没人，种子和面包还在，先守柜台。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "marnie",
+    "id": "watch_over_shane",
+    "reason": "谢恩就在牧场，他那样子我放心不下。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "shane",
+    "id": "drown_sorrows",
+    "reason": "心情差、压得慌，只想熬到晚上喝酒。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "早上店空、货齐，先把酒馆做热闹。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "早上铺里有铜矿，没人来，还是守着炉子。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "不敢先摆出来给人看，卖木雕才是今天的底气。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "钱不多，只能靠教课，得找学生。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "lewis",
+    "id": "patronize_arts",
+    "reason": "莉亚就在广场，正好体面地给镇上添点艺术气。",
+    "source": "cursor"
+  }
+]

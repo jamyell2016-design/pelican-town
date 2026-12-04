@@ -1,0 +1,198 @@
+{
+  "note": "day finished",
+  "day": 12,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 3403866,
+  "mindStats": {
+    "calls": 228,
+    "byStatus": {
+      "ok": 226,
+      "timeout": 2
+    },
+    "totalMs": 5532457,
+    "avgMs": 24265,
+    "tokens": 28740081,
+    "memoryChangedRuns": 95,
+    "used": {
+      "total": 228,
+      "decide": 96,
+      "reflect": 96,
+      "speak": 36
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 228,
+  "memory": {
+    "day": 12,
+    "at": "2026-12-02T11:54:16.678Z",
+    "totalBytes": 35823,
+    "npcs": {
+      "pierre": {
+        "bytes": 2762,
+        "files": {
+          "memories.md": 839,
+          "profile.md": 567,
+          "relationships.md": 1356
+        }
+      },
+      "marnie": {
+        "bytes": 4556,
+        "files": {
+          "memories.md": 2580,
+          "profile.md": 568,
+          "relationships.md": 1408
+        }
+      },
+      "shane": {
+        "bytes": 5291,
+        "files": {
+          "memories.md": 3614,
+          "profile.md": 493,
+          "relationships.md": 1184
+        }
+      },
+      "gus": {
+        "bytes": 4158,
+        "files": {
+          "memories.md": 2159,
+          "profile.md": 513,
+          "relationships.md": 1486
+        }
+      },
+      "clint": {
+        "bytes": 4361,
+        "files": {
+          "memories.md": 2795,
+          "profile.md": 522,
+          "relationships.md": 1044
+        }
+      },
+      "leah": {
+        "bytes": 4592,
+        "files": {
+          "memories.md": 2872,
+          "profile.md": 502,
+          "relationships.md": 1218
+        }
+      },
+      "penny": {
+        "bytes": 4582,
+        "files": {
+          "memories.md": 3425,
+          "profile.md": 516,
+          "relationships.md": 641
+        }
+      },
+      "lewis": {
+        "bytes": 5521,
+        "files": {
+          "memories.md": 3435,
+          "profile.md": 522,
+          "relationships.md": 1564
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 10,
+    "persuade_refused": 8,
+    "invite_declined": 6,
+    "invite_accepted": 15,
+    "invite_missed": 2,
+    "meeting_arranged": 5,
+    "art_bought": 4,
+    "lesson_taken": 4,
+    "drink_together": 8,
+    "secret_meeting": 3,
+    "ranch_neglected": 6,
+    "drinking_streak": 8,
+    "exhibit_attended": 1,
+    "shifts_cut": 2,
+    "sell_refused": 1,
+    "rumor_started": 1,
+    "gossip": 7,
+    "tab_given": 1,
+    "shifts_resumed": 1,
+    "goods_accepted": 2,
+    "tab_repaid": 1,
+    "sale_refused": 1
+  },
+  "lastIntents": [
+    {
+      "day": 12,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "谢恩在传拒货的话。今天守柜台，少出去添嘴。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "marnie",
+      "id": "routine",
+      "reason": "谢恩还歇着，蛋只有三枚。今天照常过。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "班还停着。格斯不卖也堵。今晚还是想喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "话他不接，啤酒我没卖。今天看着他，汤备着，少念。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "clint",
+      "id": "come_out_of_the_forge",
+      "reason": "格斯的邀推了两次。今天别死守在炉后。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "昨天没卖成，课酬付了。手里两件，今天拿去卖。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "penny",
+      "id": "keep_to_self",
+      "reason": "昨天莉亚刚上过课，课酬够用，今天先不张罗。",
+      "source": "cursor"
+    },
+    {
+      "day": 12,
+      "npc": "lewis",
+      "id": "seek_company",
+      "reason": "安稳不等于补课。佩妮在广场，今天得真露面。",
+      "source": "cursor"
+    }
+  ]
+}

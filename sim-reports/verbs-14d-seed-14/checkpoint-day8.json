@@ -1,0 +1,324 @@
+{
+  "note": "day finished",
+  "day": 8,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 969848,
+  "mindStats": {
+    "name": "WeightedMind",
+    "decide": "rule-weights",
+    "text": {
+      "calls": 106,
+      "byStatus": {
+        "ok": 106
+      },
+      "totalMs": 1639668,
+      "avgMs": 15469,
+      "tokens": 9369886,
+      "memoryChangedRuns": 64,
+      "used": {
+        "total": 106,
+        "decide": 0,
+        "reflect": 64,
+        "speak": 42
+      },
+      "agents": [
+        "penny",
+        "gus",
+        "pierre",
+        "marnie",
+        "shane",
+        "clint",
+        "leah",
+        "lewis"
+      ]
+    }
+  },
+  "callCount": 106,
+  "memory": {
+    "day": 8,
+    "at": "2026-12-04T03:48:41.899Z",
+    "totalBytes": 34208,
+    "npcs": {
+      "pierre": {
+        "bytes": 4677,
+        "files": {
+          "memories.md": 2804,
+          "profile.md": 522,
+          "relationships.md": 1351
+        }
+      },
+      "marnie": {
+        "bytes": 5324,
+        "files": {
+          "memories.md": 3331,
+          "profile.md": 589,
+          "relationships.md": 1404
+        }
+      },
+      "shane": {
+        "bytes": 4849,
+        "files": {
+          "memories.md": 3145,
+          "profile.md": 526,
+          "relationships.md": 1178
+        }
+      },
+      "gus": {
+        "bytes": 4423,
+        "files": {
+          "memories.md": 2390,
+          "profile.md": 552,
+          "relationships.md": 1481
+        }
+      },
+      "clint": {
+        "bytes": 3134,
+        "files": {
+          "memories.md": 1577,
+          "profile.md": 516,
+          "relationships.md": 1041
+        }
+      },
+      "leah": {
+        "bytes": 3427,
+        "files": {
+          "memories.md": 1702,
+          "profile.md": 511,
+          "relationships.md": 1214
+        }
+      },
+      "penny": {
+        "bytes": 2906,
+        "files": {
+          "memories.md": 1763,
+          "profile.md": 504,
+          "relationships.md": 639
+        }
+      },
+      "lewis": {
+        "bytes": 5468,
+        "files": {
+          "memories.md": 3366,
+          "profile.md": 543,
+          "relationships.md": 1559
+        }
+      }
+    }
+  },
+  "kinds": {
+    "invite_accepted": 12,
+    "wander": 6,
+    "lesson_taken": 3,
+    "meeting_declined": 2,
+    "drink_together": 5,
+    "persuade_accepted": 3,
+    "help_accepted": 3,
+    "exhibit_attended": 3,
+    "promise_broken": 2,
+    "rumor_started": 1,
+    "art_bought": 3,
+    "invite_declined": 5,
+    "gossip": 6,
+    "came_clean": 2,
+    "ranch_neglected": 4,
+    "drinking_streak": 3,
+    "goods_accepted": 1,
+    "betrayed_reaction": 1,
+    "covered_for": 4,
+    "persuade_refused": 2,
+    "reconciled": 1,
+    "covered": 1,
+    "denied_accepted": 4,
+    "denied_rejected": 1,
+    "promise_kept": 1,
+    "sell_refused": 1,
+    "meeting_arranged": 2,
+    "meeting_missed": 1,
+    "confronted": 1
+  },
+  "lastIntents": [
+    {
+      "day": 8,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "规则权重抽样（守好店，权重 2.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.84466064453125,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3976321986297092,
+        "seek_company": 0.1590528794518837,
+        "keep_to_self": 0.11195475639364941,
+        "mind_the_shop": 0.26508813241980617,
+        "court_the_mayor": 0.06627203310495154
+      }
+    },
+    {
+      "day": 8,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "规则权重抽样（多留意谢恩，必要时劝他，权重 2.51）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.8659716796875,
+        "watch_over_shane": 2.5135,
+        "meet_lewis": 1.4400000000000002,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.28931078580180947,
+        "seek_company": 0.12054616075075396,
+        "keep_to_self": 0.08351164904416783,
+        "watch_over_shane": 0.24239422003761607,
+        "meet_lewis": 0.13886917718486858,
+        "sell_eggs": 0.1253680071807841
+      }
+    },
+    {
+      "day": 8,
+      "npc": "shane",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 1.11）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.11098388671875,
+        "dry_out": 1.8706666666666667,
+        "drown_sorrows": 1.7683064778645834,
+        "avoid_marnie": 0.3
+      },
+      "probabilities": {
+        "routine": 0.3296718863284468,
+        "seek_company": 0.11538516021495639,
+        "keep_to_self": 0.12208671787169326,
+        "dry_out": 0.2055687362305826,
+        "drown_sorrows": 0.19432031072147635,
+        "avoid_marnie": 0.032967188632844674
+      }
+    },
+    {
+      "day": 8,
+      "npc": "gus",
+      "id": "look_after_shane",
+      "reason": "规则权重抽样（看着谢恩，必要时劝/请他，权重 1.30）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.83181640625,
+        "look_after_shane": 1.3,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.39309121712403616,
+        "seek_company": 0.19654560856201808,
+        "keep_to_self": 0.10899324118551808,
+        "look_after_shane": 0.17033952742041567,
+        "keep_bar_lively": 0.13103040570801205
+      }
+    },
+    {
+      "day": 8,
+      "npc": "clint",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8946606445312499,
+        "come_out_of_the_forge": 0.6288838704427083,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.4014159538341164,
+        "seek_company": 0.1271150520474702,
+        "keep_to_self": 0.119710351994119,
+        "come_out_of_the_forge": 0.08414800623488354,
+        "stay_in_forge": 0.2676106358894109
+      }
+    },
+    {
+      "day": 8,
+      "npc": "leah",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 1.20）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.78624267578125,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.41173484517221787,
+        "seek_company": 0.16469393806888719,
+        "keep_to_self": 0.10790783546019442,
+        "show_her_work": 0.12352045355166537,
+        "sell_carvings": 0.192142927747035
+      }
+    },
+    {
+      "day": 8,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.44665518405170557,
+        "seek_company": 0.1637735674856254,
+        "keep_to_self": 0.14888506135056853,
+        "find_students": 0.10421954294539797
+      }
+    },
+    {
+      "day": 8,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "规则权重抽样（想私下见玛妮，权重 2.90）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.8849688720703125,
+        "meet_marnie": 2.9,
+        "keep_face": 0.94,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.3100785170131551,
+        "seek_company": 0.1395353326559198,
+        "keep_to_self": 0.09146994515145569,
+        "meet_marnie": 0.2997425664460499,
+        "keep_face": 0.09715793533078859,
+        "patronize_arts": 0.06201570340263102
+      }
+    }
+  ]
+}

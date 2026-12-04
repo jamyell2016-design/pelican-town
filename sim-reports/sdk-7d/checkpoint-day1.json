@@ -1,0 +1,182 @@
+{
+  "note": "day finished",
+  "day": 1,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 1,
+  "wallMsSoFar": 208446,
+  "mindStats": {
+    "calls": 22,
+    "byStatus": {
+      "ok": 22
+    },
+    "totalMs": 355773,
+    "avgMs": 16172,
+    "tokens": 816101,
+    "memoryChangedRuns": 8,
+    "used": {
+      "total": 22,
+      "decide": 8,
+      "reflect": 8,
+      "speak": 6
+    },
+    "agents": [
+      "pierre",
+      "marnie",
+      "shane",
+      "gus",
+      "clint",
+      "leah",
+      "penny",
+      "lewis"
+    ]
+  },
+  "callCount": 22,
+  "memory": {
+    "day": 1,
+    "at": "2026-12-02T10:25:35.403Z",
+    "totalBytes": 18350,
+    "npcs": {
+      "pierre": {
+        "bytes": 2390,
+        "files": {
+          "memories.md": 490,
+          "profile.md": 549,
+          "relationships.md": 1351
+        }
+      },
+      "marnie": {
+        "bytes": 2550,
+        "files": {
+          "memories.md": 560,
+          "profile.md": 586,
+          "relationships.md": 1404
+        }
+      },
+      "shane": {
+        "bytes": 2022,
+        "files": {
+          "memories.md": 348,
+          "profile.md": 496,
+          "relationships.md": 1178
+        }
+      },
+      "gus": {
+        "bytes": 2712,
+        "files": {
+          "memories.md": 709,
+          "profile.md": 522,
+          "relationships.md": 1481
+        }
+      },
+      "clint": {
+        "bytes": 1879,
+        "files": {
+          "memories.md": 295,
+          "profile.md": 543,
+          "relationships.md": 1041
+        }
+      },
+      "leah": {
+        "bytes": 2348,
+        "files": {
+          "memories.md": 593,
+          "profile.md": 541,
+          "relationships.md": 1214
+        }
+      },
+      "penny": {
+        "bytes": 1824,
+        "files": {
+          "memories.md": 675,
+          "profile.md": 510,
+          "relationships.md": 639
+        }
+      },
+      "lewis": {
+        "bytes": 2625,
+        "files": {
+          "memories.md": 484,
+          "profile.md": 582,
+          "relationships.md": 1559
+        }
+      }
+    }
+  },
+  "kinds": {
+    "persuade_refused": 1,
+    "invite_accepted": 4,
+    "meeting_arranged": 1,
+    "exhibit_attended": 1,
+    "wander": 1,
+    "drink_together": 2,
+    "secret_meeting": 1
+  },
+  "lastIntents": [
+    {
+      "day": 1,
+      "npc": "pierre",
+      "id": "mind_the_shop",
+      "reason": "早上店里没人，种子和面包还在，先把店守好。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "marnie",
+      "id": "watch_over_shane",
+      "reason": "谢恩就在牧场，我放心不下他。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "shane",
+      "id": "drown_sorrows",
+      "reason": "心情差，心里发闷，晚上想去酒馆喝。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "gus",
+      "id": "keep_bar_lively",
+      "reason": "早上店空、存货够，先把场子热起来。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "clint",
+      "id": "stay_in_forge",
+      "reason": "早上没人，铜矿还在，守着炉子就好。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "leah",
+      "id": "sell_carvings",
+      "reason": "手里有木头，日子还是靠卖木雕。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "penny",
+      "id": "find_students",
+      "reason": "钱不多，靠教课才体面，今天想找学生。",
+      "source": "cursor"
+    },
+    {
+      "day": 1,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "头一天清静，最想找玛妮私下见一面。",
+      "source": "cursor"
+    }
+  ]
+}

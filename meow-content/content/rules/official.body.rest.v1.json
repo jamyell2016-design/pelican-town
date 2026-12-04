@@ -1,0 +1,22 @@
+{
+  "version": "1",
+  "layer": "official",
+  "inputs": [],
+  "entity_provides": [],
+  "outputs": [],
+  "guards": [],
+  "effects": [
+    {
+      "kind": "mint",
+      "class": "official.substance.stamina",
+      "count": "100"
+    }
+  ],
+  "params": {
+    "duration_ticks": "1"
+  },
+  "required_context": [],
+  "rule_id": "official.body.rest.v1",
+  "verb": "transfer",
+  "mounted_on": "portable"
+}

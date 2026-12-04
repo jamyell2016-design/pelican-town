@@ -1,0 +1,58 @@
+[
+  {
+    "day": 1,
+    "npc": "pierre",
+    "id": "mind_the_shop",
+    "reason": "第一天早上店里没人，先守柜台、盘点货。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "marnie",
+    "id": "watch_over_shane",
+    "reason": "谢恩就在牧场，今早先盯着他。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "shane",
+    "id": "keep_to_self",
+    "reason": "人就在牧场，不想跟玛妮多话，干活就行。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "gus",
+    "id": "keep_bar_lively",
+    "reason": "早上店里空着，存货齐，先把酒馆撑热闹。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "clint",
+    "id": "stay_in_forge",
+    "reason": "早上铺里有铜矿，就该守着炉子。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "leah",
+    "id": "sell_carvings",
+    "reason": "不敢公开展，靠卖木雕过日子，先把作品卖出去。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "penny",
+    "id": "find_students",
+    "reason": "钱不多，靠教课过活，得找人来上课。",
+    "source": "cursor"
+  },
+  {
+    "day": 1,
+    "npc": "lewis",
+    "id": "meet_marnie",
+    "reason": "一天才起头，想找空私下见玛妮。",
+    "source": "cursor"
+  }
+]

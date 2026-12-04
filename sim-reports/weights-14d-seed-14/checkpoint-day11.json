@@ -1,0 +1,322 @@
+{
+  "note": "day finished",
+  "day": 11,
+  "model": "grok-4.7",
+  "driven": [
+    "pierre",
+    "marnie",
+    "shane",
+    "gus",
+    "clint",
+    "leah",
+    "penny",
+    "lewis"
+  ],
+  "seed": 14,
+  "wallMsSoFar": 1174453,
+  "mindStats": {
+    "name": "WeightedMind",
+    "decide": "rule-weights",
+    "text": {
+      "calls": 112,
+      "byStatus": {
+        "ok": 112
+      },
+      "totalMs": 1994302,
+      "avgMs": 17806,
+      "tokens": 12922084,
+      "memoryChangedRuns": 88,
+      "used": {
+        "total": 112,
+        "decide": 0,
+        "reflect": 88,
+        "speak": 24
+      },
+      "agents": [
+        "marnie",
+        "penny",
+        "gus",
+        "pierre",
+        "shane",
+        "clint",
+        "leah",
+        "lewis"
+      ]
+    }
+  },
+  "callCount": 112,
+  "memory": {
+    "day": 11,
+    "at": "2026-12-04T03:13:35.801Z",
+    "totalBytes": 40684,
+    "npcs": {
+      "pierre": {
+        "bytes": 4223,
+        "files": {
+          "memories.md": 2294,
+          "profile.md": 573,
+          "relationships.md": 1356
+        }
+      },
+      "marnie": {
+        "bytes": 5712,
+        "files": {
+          "memories.md": 3682,
+          "profile.md": 622,
+          "relationships.md": 1408
+        }
+      },
+      "shane": {
+        "bytes": 5834,
+        "files": {
+          "memories.md": 4154,
+          "profile.md": 496,
+          "relationships.md": 1184
+        }
+      },
+      "gus": {
+        "bytes": 3798,
+        "files": {
+          "memories.md": 1784,
+          "profile.md": 528,
+          "relationships.md": 1486
+        }
+      },
+      "clint": {
+        "bytes": 3845,
+        "files": {
+          "memories.md": 2282,
+          "profile.md": 519,
+          "relationships.md": 1044
+        }
+      },
+      "leah": {
+        "bytes": 5899,
+        "files": {
+          "memories.md": 4167,
+          "profile.md": 514,
+          "relationships.md": 1218
+        }
+      },
+      "penny": {
+        "bytes": 4093,
+        "files": {
+          "memories.md": 2918,
+          "profile.md": 534,
+          "relationships.md": 641
+        }
+      },
+      "lewis": {
+        "bytes": 7280,
+        "files": {
+          "memories.md": 5164,
+          "profile.md": 552,
+          "relationships.md": 1564
+        }
+      }
+    }
+  },
+  "kinds": {
+    "wander": 5,
+    "persuade_refused": 7,
+    "invite_declined": 8,
+    "invite_accepted": 12,
+    "invite_missed": 2,
+    "lesson_taken": 3,
+    "drink_together": 2,
+    "persuade_accepted": 3,
+    "meeting_arranged": 3,
+    "promise_broken": 3,
+    "rumor_started": 2,
+    "secret_meeting": 2,
+    "gossip": 6,
+    "ranch_neglected": 5,
+    "drinking_streak": 6,
+    "art_bought": 3,
+    "betrayed_reaction": 1,
+    "shifts_cut": 1,
+    "exhibit_attended": 5,
+    "secret_witnessed": 1,
+    "meeting_missed": 1,
+    "shifts_resumed": 1,
+    "sale_refused": 1,
+    "observation": 3,
+    "secret_promised": 1,
+    "wage_unpaid": 1,
+    "meeting_declined": 1
+  },
+  "lastIntents": [
+    {
+      "day": 11,
+      "npc": "pierre",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.85,
+        "mind_the_shop": 2,
+        "court_the_mayor": 0.5
+      },
+      "probabilities": {
+        "routine": 0.3973509933774835,
+        "seek_company": 0.1589403973509934,
+        "keep_to_self": 0.11258278145695365,
+        "mind_the_shop": 0.26490066225165565,
+        "court_the_mayor": 0.06622516556291391
+      }
+    },
+    {
+      "day": 11,
+      "npc": "marnie",
+      "id": "keep_to_self",
+      "reason": "规则权重抽样（今天想一个人待着，权重 0.91）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.25,
+        "keep_to_self": 0.905143232345581,
+        "watch_over_shane": 3.58375,
+        "meet_lewis": 0.6599999999999999,
+        "sell_eggs": 1.3
+      },
+      "probabilities": {
+        "routine": 0.28040283558772294,
+        "seek_company": 0.11683451482821788,
+        "keep_to_self": 0.08460157632091268,
+        "watch_over_shane": 0.3349645540125007,
+        "meet_lewis": 0.06168862382929904,
+        "sell_eggs": 0.1215078954213466
+      }
+    },
+    {
+      "day": 11,
+      "npc": "shane",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.05,
+        "keep_to_self": 1.29507568359375,
+        "dry_out": 1.9073683009852624,
+        "drown_sorrows": 2.575126139322917,
+        "avoid_marnie": 1.1272
+      },
+      "probabilities": {
+        "routine": 0.2738533046398096,
+        "seek_company": 0.09584865662393338,
+        "keep_to_self": 0.11822025190360298,
+        "dry_out": 0.1741130374633444,
+        "drown_sorrows": 0.2350689343726452,
+        "avoid_marnie": 0.10289581499666448
+      }
+    },
+    {
+      "day": 11,
+      "npc": "gus",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.5,
+        "keep_to_self": 0.8593017101287842,
+        "look_after_shane": 1.9,
+        "keep_bar_lively": 1
+      },
+      "probabilities": {
+        "routine": 0.363226832641427,
+        "seek_company": 0.1816134163207135,
+        "keep_to_self": 0.10404047948447998,
+        "look_after_shane": 0.23004366067290377,
+        "keep_bar_lively": 0.12107561088047566
+      }
+    },
+    {
+      "day": 11,
+      "npc": "clint",
+      "id": "seek_company",
+      "reason": "规则权重抽样（今天想多找人说说话，权重 0.95）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 0.9500000000000001,
+        "keep_to_self": 0.8969966125488281,
+        "come_out_of_the_forge": 0.6308305104573568,
+        "stay_in_forge": 2
+      },
+      "probabilities": {
+        "routine": 0.40118605988766964,
+        "seek_company": 0.12704225229776206,
+        "keep_to_self": 0.119954178907017,
+        "come_out_of_the_forge": 0.0843601356491048,
+        "stay_in_forge": 0.26745737325844643
+      }
+    },
+    {
+      "day": 11,
+      "npc": "leah",
+      "id": "show_her_work",
+      "reason": "规则权重抽样（想办法让人看到自己的作品，权重 0.90）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.2000000000000002,
+        "keep_to_self": 0.7850213623046876,
+        "show_her_work": 0.9,
+        "sell_carvings": 1.4
+      },
+      "probabilities": {
+        "routine": 0.41180387136859686,
+        "seek_company": 0.16472154854743876,
+        "keep_to_self": 0.1077582787013734,
+        "show_her_work": 0.12354116141057907,
+        "sell_carvings": 0.19217513997201185
+      }
+    },
+    {
+      "day": 11,
+      "npc": "penny",
+      "id": "routine",
+      "reason": "规则权重抽样（照常过日子，权重 3.00）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.1,
+        "keep_to_self": 1,
+        "find_students": 0.7
+      },
+      "probabilities": {
+        "routine": 0.4450467610715386,
+        "seek_company": 0.1631838123928975,
+        "keep_to_self": 0.14834892035717953,
+        "find_students": 0.10384424425002567
+      }
+    },
+    {
+      "day": 11,
+      "npc": "lewis",
+      "id": "meet_marnie",
+      "reason": "规则权重抽样（想私下见玛妮，权重 1.30）",
+      "source": "rule",
+      "weights": {
+        "routine": 3,
+        "seek_company": 1.35,
+        "keep_to_self": 0.8770111083984375,
+        "meet_marnie": 1.2999999999999998,
+        "keep_face": 0.7,
+        "patronize_arts": 0.6
+      },
+      "probabilities": {
+        "routine": 0.38328807234999057,
+        "seek_company": 0.17247963255749577,
+        "keep_to_self": 0.11204929905585526,
+        "meet_marnie": 0.16609149801832923,
+        "keep_face": 0.08943388354833114,
+        "patronize_arts": 0.07665761446999811
+      }
+    }
+  ]
+}
